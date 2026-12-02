@@ -1,8 +1,8 @@
 {
   "title": "IELTS 插画词汇手记",
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "repository": "https://github.com/Eva-Lau/ielts-illustrated-vocabulary-cards",
-  "release_tag": "v2026.11.24-ch16",
+  "release_tag": "v2026.12.02-ch17",
   "chapters": [
     {
       "chapter": 1,
@@ -8174,9 +8174,537 @@
           "preview": "previews/77.webp"
         }
       ]
+    },
+    {
+      "chapter": 17,
+      "title": "法律法规",
+      "status": "chapter_complete",
+      "cards": 57,
+      "headwords": 117,
+      "path": "chapters/ch17-法律法规",
+      "pdf": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch17/ch17-learning-cards.pdf",
+      "download": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch17/ch17-study-pack.zip",
+      "index": [
+        {
+          "number": 1,
+          "title": "法律与法律文件",
+          "words": [
+            "law",
+            "legal"
+          ],
+          "preview": "previews/01.webp"
+        },
+        {
+          "number": 2,
+          "title": "成文规则与社会惯例",
+          "words": [
+            "rule",
+            "regulation",
+            "norm"
+          ],
+          "preview": "previews/02.webp"
+        },
+        {
+          "number": 3,
+          "title": "议程项目与活动规程",
+          "words": [
+            "item",
+            "protocol"
+          ],
+          "preview": "previews/03.webp"
+        },
+        {
+          "number": 4,
+          "title": "条约、协议与章程",
+          "words": [
+            "treaty",
+            "agreement",
+            "charter"
+          ],
+          "preview": "previews/04.webp"
+        },
+        {
+          "number": 5,
+          "title": "怎样评估质量",
+          "words": [
+            "benchmark",
+            "criteria",
+            "standard"
+          ],
+          "preview": "previews/05.webp"
+        },
+        {
+          "number": 6,
+          "title": "获准进入展馆",
+          "words": [
+            "permit",
+            "allow",
+            "admission"
+          ],
+          "preview": "previews/06.webp"
+        },
+        {
+          "number": 7,
+          "title": "履行职责与执行规定",
+          "words": [
+            "perform",
+            "enforce"
+          ],
+          "preview": "previews/07.webp"
+        },
+        {
+          "number": 8,
+          "title": "default",
+          "words": [
+            "default"
+          ],
+          "preview": "previews/08.webp"
+        },
+        {
+          "number": 9,
+          "title": "拒绝提案与条件限制",
+          "words": [
+            "reject",
+            "constraint"
+          ],
+          "preview": "previews/09.webp"
+        },
+        {
+          "number": 10,
+          "title": "官方通知与强制要求",
+          "words": [
+            "official",
+            "mandatory"
+          ],
+          "preview": "previews/10.webp"
+        },
+        {
+          "number": 11,
+          "title": "potent",
+          "words": [
+            "potent"
+          ],
+          "preview": "previews/11.webp"
+        },
+        {
+          "number": 12,
+          "title": "受约束与承担义务",
+          "words": [
+            "bound",
+            "obligation"
+          ],
+          "preview": "previews/12.webp"
+        },
+        {
+          "number": 13,
+          "title": "法院与最高层级",
+          "words": [
+            "court",
+            "supreme"
+          ],
+          "preview": "previews/13.webp"
+        },
+        {
+          "number": 14,
+          "title": "制定与颁布法律",
+          "words": [
+            "enact",
+            "legislate"
+          ],
+          "preview": "previews/14.webp"
+        },
+        {
+          "number": 15,
+          "title": "公平的过程与公正的结果",
+          "words": [
+            "equity",
+            "fair",
+            "just"
+          ],
+          "preview": "previews/15.webp"
+        },
+        {
+          "number": 16,
+          "title": "偏见与歧视行为",
+          "words": [
+            "prejudice",
+            "discrimination"
+          ],
+          "preview": "previews/16.webp"
+        },
+        {
+          "number": 17,
+          "title": "指控、提告与起诉",
+          "words": [
+            "accuse",
+            "sue",
+            "prosecute"
+          ],
+          "preview": "previews/17.webp"
+        },
+        {
+          "number": 18,
+          "title": "谴责、投诉与抵制",
+          "words": [
+            "condemn",
+            "complain",
+            "boycott"
+          ],
+          "preview": "previews/18.webp"
+        },
+        {
+          "number": 19,
+          "title": "在会谈中调解",
+          "words": [
+            "session",
+            "mediate"
+          ],
+          "preview": "previews/19.webp"
+        },
+        {
+          "number": 20,
+          "title": "恳求与呼吁",
+          "words": [
+            "plea",
+            "appeal"
+          ],
+          "preview": "previews/20.webp"
+        },
+        {
+          "number": 21,
+          "title": "有争议的讨论",
+          "words": [
+            "contradict",
+            "persuade",
+            "controversy"
+          ],
+          "preview": "previews/21.webp"
+        },
+        {
+          "number": 22,
+          "title": "低声说话的不同方式",
+          "words": [
+            "whisper",
+            "mutter",
+            "murmur"
+          ],
+          "preview": "previews/22.webp"
+        },
+        {
+          "number": 23,
+          "title": "安静与无声",
+          "words": [
+            "silent",
+            "mute"
+          ],
+          "preview": "previews/23.webp"
+        },
+        {
+          "number": 24,
+          "title": "调查、目击者与线索",
+          "words": [
+            "investigate",
+            "witness",
+            "clue"
+          ],
+          "preview": "previews/24.webp"
+        },
+        {
+          "number": 25,
+          "title": "给出理由与选择合适方案",
+          "words": [
+            "justify",
+            "reasonable",
+            "suitable"
+          ],
+          "preview": "previews/25.webp"
+        },
+        {
+          "number": 26,
+          "title": "审判中的不同角色",
+          "words": [
+            "judge",
+            "jury",
+            "trial"
+          ],
+          "preview": "previews/26.webp"
+        },
+        {
+          "number": 27,
+          "title": "怀疑与逮捕",
+          "words": [
+            "suspect",
+            "arrest"
+          ],
+          "preview": "previews/27.webp"
+        },
+        {
+          "number": 28,
+          "title": "刑罚、处罚与罚款",
+          "words": [
+            "sentence",
+            "penalty",
+            "fine"
+          ],
+          "preview": "previews/28.webp"
+        },
+        {
+          "number": 29,
+          "title": "看守场所与监狱用语",
+          "words": [
+            "jail",
+            "prison"
+          ],
+          "preview": "previews/29.webp"
+        },
+        {
+          "number": 30,
+          "title": "限制范围与克制行为",
+          "words": [
+            "confine",
+            "restrict",
+            "restrain"
+          ],
+          "preview": "previews/30.webp"
+        },
+        {
+          "number": 31,
+          "title": "监督项目与指导现场",
+          "words": [
+            "oversee",
+            "supervise"
+          ],
+          "preview": "previews/31.webp"
+        },
+        {
+          "number": 32,
+          "title": "犯罪这一行为",
+          "words": [
+            "commit",
+            "crime"
+          ],
+          "preview": "previews/32.webp"
+        },
+        {
+          "number": 33,
+          "title": "伦理文本中的过错",
+          "words": [
+            "sin",
+            "vice"
+          ],
+          "preview": "previews/33.webp"
+        },
+        {
+          "number": 34,
+          "title": "bribe",
+          "words": [
+            "bribe"
+          ],
+          "preview": "previews/34.webp"
+        },
+        {
+          "number": 35,
+          "title": "抢劫、偷窃与窃贼",
+          "words": [
+            "rob",
+            "steal",
+            "thief"
+          ],
+          "preview": "previews/35.webp"
+        },
+        {
+          "number": 36,
+          "title": "pirate",
+          "words": [
+            "pirate"
+          ],
+          "preview": "previews/36.webp"
+        },
+        {
+          "number": 37,
+          "title": "murder",
+          "words": [
+            "murder"
+          ],
+          "preview": "previews/37.webp"
+        },
+        {
+          "number": 38,
+          "title": "suicide",
+          "words": [
+            "suicide"
+          ],
+          "preview": "previews/38.webp"
+        },
+        {
+          "number": 39,
+          "title": "欺骗与欺诈",
+          "words": [
+            "deceive",
+            "fraud"
+          ],
+          "preview": "previews/39.webp"
+        },
+        {
+          "number": 40,
+          "title": "作弊与说谎的人",
+          "words": [
+            "cheat",
+            "liar"
+          ],
+          "preview": "previews/40.webp"
+        },
+        {
+          "number": 41,
+          "title": "trap",
+          "words": [
+            "trap"
+          ],
+          "preview": "previews/41.webp"
+        },
+        {
+          "number": 42,
+          "title": "把戏、蒙骗与假扮",
+          "words": [
+            "trick",
+            "fool",
+            "pretend"
+          ],
+          "preview": "previews/42.webp"
+        },
+        {
+          "number": 43,
+          "title": "stigma",
+          "words": [
+            "stigma"
+          ],
+          "preview": "previews/43.webp"
+        },
+        {
+          "number": 44,
+          "title": "承认错误与重归于好",
+          "words": [
+            "confess",
+            "reconcile"
+          ],
+          "preview": "previews/44.webp"
+        },
+        {
+          "number": 45,
+          "title": "符合要求与服从指令",
+          "words": [
+            "conform",
+            "obey"
+          ],
+          "preview": "previews/45.webp"
+        },
+        {
+          "number": 46,
+          "title": "succumb",
+          "words": [
+            "succumb"
+          ],
+          "preview": "previews/46.webp"
+        },
+        {
+          "number": 47,
+          "title": "抵押贷款与所有权",
+          "words": [
+            "mortgage",
+            "ownership"
+          ],
+          "preview": "previews/47.webp"
+        },
+        {
+          "number": 48,
+          "title": "copyright",
+          "words": [
+            "copyright"
+          ],
+          "preview": "previews/48.webp"
+        },
+        {
+          "number": 49,
+          "title": "accredit",
+          "words": [
+            "accredit"
+          ],
+          "preview": "previews/49.webp"
+        },
+        {
+          "number": 50,
+          "title": "使用权限与特殊待遇",
+          "words": [
+            "privilege",
+            "access"
+          ],
+          "preview": "previews/50.webp"
+        },
+        {
+          "number": 51,
+          "title": "anonymous",
+          "words": [
+            "anonymous"
+          ],
+          "preview": "previews/51.webp"
+        },
+        {
+          "number": 52,
+          "title": "虚假与真实",
+          "words": [
+            "false",
+            "genuine"
+          ],
+          "preview": "previews/52.webp"
+        },
+        {
+          "number": 53,
+          "title": "操作步骤与日常惯例",
+          "words": [
+            "procedure",
+            "routine"
+          ],
+          "preview": "previews/53.webp"
+        },
+        {
+          "number": 54,
+          "title": "consequence",
+          "words": [
+            "consequence"
+          ],
+          "preview": "previews/54.webp"
+        },
+        {
+          "number": 55,
+          "title": "要求、请求与需要",
+          "words": [
+            "demand",
+            "request",
+            "require"
+          ],
+          "preview": "previews/55.webp"
+        },
+        {
+          "number": 56,
+          "title": "petition",
+          "words": [
+            "petition"
+          ],
+          "preview": "previews/56.webp"
+        },
+        {
+          "number": 57,
+          "title": "下达指令与给予指导",
+          "words": [
+            "command",
+            "instruct"
+          ],
+          "preview": "previews/57.webp"
+        }
+      ]
     }
   ],
-  "total_cards": 764,
-  "chapter_coverage_items": 2487,
-  "counting_note": "2,487 为各章词头覆盖项相加，跨章不去重。第 1–16 章均已完成。"
+  "total_cards": 821,
+  "chapter_coverage_items": 2604,
+  "counting_note": "2,604 为各章词头覆盖项相加，跨章不去重。第 1–17 章均已完成。"
 }

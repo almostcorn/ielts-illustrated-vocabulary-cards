@@ -1,0 +1,3440 @@
+[
+  {
+    "id": "01",
+    "page": 1,
+    "title": "法律与法律文件",
+    "kind": "scene",
+    "targets": [
+      "law",
+      "legal"
+    ],
+    "labels": [
+      {
+        "word": "law",
+        "pos": "n.",
+        "zh": "法律"
+      },
+      {
+        "word": "legal",
+        "pos": "adj.",
+        "zh": "法律的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "law",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "legal",
+        "physical_page": 225,
+        "printed_page": 214
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 01\n场景词群 | 法律法规\n法律与法律文件\nlaw  n.  法律\nlegal  adj.  法律的\n放进句子里\nThe course introduces law and legal documents.\n这门课程介绍法律与法律文件。\n用法提醒\nlaw 是名词；legal 是形容词。\n雅思应用\n阅读 | 识别法律话题中的词性\n轮到你了\n用 legal documents 写一句课程介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题\nLaw\nLegal Documents",
+    "example_en": "The course introduces law and legal documents.",
+    "example_zh": "这门课程介绍法律与法律文件。",
+    "examples": [
+      {
+        "en": "The course introduces law and legal documents.",
+        "zh": "这门课程介绍法律与法律文件。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "law 是名词；legal 是形容词。",
+    "scene": "A community law class in a sunlit library: law leader brackets a large law book open beside a balance scale; legal leader points to a document used for a legal matter, held by the tutor. One coherent generous scene, labels embedded at their referents; no duplicated word row.",
+    "palette": "书册深蓝、法务文件紫灰和暖木色，突出法律及其相关事物。",
+    "ielts": "阅读 | 识别法律话题中的词性",
+    "practice": "用 legal documents 写一句课程介绍。",
+    "answer": "The workshop explains common legal documents.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/law",
+      "https://dictionary.cambridge.org/dictionary/english/legal"
+    ],
+    "image": "previews/01.webp"
+  },
+  {
+    "id": "02",
+    "page": 2,
+    "title": "成文规则与社会惯例",
+    "kind": "contrast",
+    "targets": [
+      "rule",
+      "regulation",
+      "norm"
+    ],
+    "labels": [
+      {
+        "word": "rule",
+        "pos": "n.",
+        "zh": "规则"
+      },
+      {
+        "word": "regulation",
+        "pos": "n.",
+        "zh": "规章"
+      },
+      {
+        "word": "norm",
+        "pos": "n.",
+        "zh": "惯例"
+      }
+    ],
+    "sources": [
+      {
+        "word": "rule",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "regulation",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "norm",
+        "physical_page": 225,
+        "printed_page": 214
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 02\n词义辨析 | 法律法规\n成文规则与社会惯例\nrule  n.  规则\nregulation  n.  规章\nnorm  n.  惯例\n放进句子里\nThe class compared written rules, regulations and social norms.\n课堂比较了成文规则、规章与社会惯例。\n用法提醒\nnorm 常指社会惯例；regulation 常指正式规章。\n雅思应用\n阅读 | 区分规定与社会习惯\n轮到你了\n用 social norms 描述一种公共场所习惯。\n第17章 法律法规 · 原创例句与练习 · 非真题\n图书馆",
+    "example_en": "The class compared written rules, regulations and social norms.",
+    "example_zh": "课堂比较了成文规则、规章与社会惯例。",
+    "examples": [
+      {
+        "en": "The class compared written rules, regulations and social norms.",
+        "zh": "课堂比较了成文规则、规章与社会惯例。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "norm 常指社会惯例；regulation 常指正式规章。",
+    "scene": "One library entrance scene: posted written rule about returning books; official venue regulation booklet at reception; spontaneous orderly queue showing social norm. Three leaders attach to their exact whole referents. Documents only unlettered lines, no made-up rules.",
+    "palette": "图书馆暖木、成文规定靛蓝，排队惯例柔绿。",
+    "ielts": "阅读 | 区分规定与社会习惯",
+    "practice": "用 social norms 描述一种公共场所习惯。",
+    "answer": "Queuing is a social norm in many settings.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/rule",
+      "https://dictionary.cambridge.org/dictionary/english/regulation",
+      "https://dictionary.cambridge.org/dictionary/english/norm"
+    ],
+    "image": "previews/02.webp"
+  },
+  {
+    "id": "03",
+    "page": 3,
+    "title": "议程项目与活动规程",
+    "kind": "scene",
+    "targets": [
+      "item",
+      "protocol"
+    ],
+    "labels": [
+      {
+        "word": "item",
+        "pos": "n.",
+        "zh": "项目"
+      },
+      {
+        "word": "protocol",
+        "pos": "n.",
+        "zh": "规程"
+      }
+    ],
+    "sources": [
+      {
+        "word": "item",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "protocol",
+        "physical_page": 225,
+        "printed_page": 214
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 03\n场景词群 | 法律法规\n议程项目与活动规程\nitem  n.  项目\nprotocol  n.  规程\nThe first item was the protocol for the event.\n第一项议题是活动规程。\n用法提醒\nitem 可指清单中的一项；此处 protocol 指规程。\n雅思应用\n听力 Part 3 | 跟进会议安排\n轮到你了\n用 the first item 写一句会议安排。\n第17章 法律法规 · 原创例句与练习 · 非真题\nAgenda\n1. Protocol for the event\n2. Venue setup\n3. Volunteer arrangement\n4. Other matters\nProtocol (Agreed Event Procedure)\nReception\nSeating\nSpeaking",
+    "example_en": "The first item was the protocol for the event.",
+    "example_zh": "第一项议题是活动规程。",
+    "examples": [
+      {
+        "en": "The first item was the protocol for the event.",
+        "zh": "第一项议题是活动规程。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "item 可指清单中的一项；此处 protocol 指规程。",
+    "scene": "Community event planning: item label points at one circled line of agenda in chairperson hand; protocol leader brackets agreed event procedure diagram of reception, seating and speaking. Main scene people organize event; paperwork legible motifs without extra words.",
+    "palette": "会议木色、议程青蓝，活动步骤用琥珀色串联。",
+    "ielts": "听力 Part 3 | 跟进会议安排",
+    "practice": "用 the first item 写一句会议安排。",
+    "answer": "The first item was the seating plan.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/item",
+      "https://dictionary.cambridge.org/dictionary/english/protocol"
+    ],
+    "image": "previews/03.webp"
+  },
+  {
+    "id": "04",
+    "page": 4,
+    "title": "条约、协议与章程",
+    "kind": "contrast",
+    "targets": [
+      "treaty",
+      "agreement",
+      "charter"
+    ],
+    "labels": [
+      {
+        "word": "treaty",
+        "pos": "n.",
+        "zh": "条约"
+      },
+      {
+        "word": "agreement",
+        "pos": "n.",
+        "zh": "协议"
+      },
+      {
+        "word": "charter",
+        "pos": "n.",
+        "zh": "章程"
+      }
+    ],
+    "sources": [
+      {
+        "word": "treaty",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "agreement",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "charter",
+        "physical_page": 225,
+        "printed_page": 214
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 04\n词义辨析 | 法律法规\n条约、协议与章程\ntreaty  n.  条约\nagreement  n.  协议\ncharter  n.  章程\n放进句子里\nThe exhibition displayed a treaty, an agreement and a charter.\n展览展示了一份条约、一份协议和一份章程。\n用法提醒\n三者均可指正式文书，具体含义看适用场景。\n雅思应用\n阅读 | 理解不同正式文件\n轮到你了\n用 agreement 写一句合作安排。\n第17章 法律法规 · 原创例句与练习 · 非真题\n文书展览馆\n章程",
+    "example_en": "The exhibition displayed a treaty, an agreement and a charter.",
+    "example_zh": "展览展示了一份条约、一份协议和一份章程。",
+    "examples": [
+      {
+        "en": "The exhibition displayed a treaty, an agreement and a charter.",
+        "zh": "展览展示了一份条约、一份协议和一份章程。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "三者均可指正式文书，具体含义看适用场景。",
+    "scene": "Three connected panels within a document museum: fictional diplomats sign a treaty; two partners sign an everyday agreement; a new organization displays its founding charter. Distinct contexts, not exclusive categories. Detailed human actions, no national flags or real names.",
+    "palette": "外交深蓝、合作青绿和章程赭金，与三种文书情境对应。",
+    "ielts": "阅读 | 理解不同正式文件",
+    "practice": "用 agreement 写一句合作安排。",
+    "answer": "The partners signed an agreement.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/treaty",
+      "https://dictionary.cambridge.org/dictionary/english/agreement",
+      "https://dictionary.cambridge.org/dictionary/english/charter"
+    ],
+    "image": "previews/04.webp"
+  },
+  {
+    "id": "05",
+    "page": 5,
+    "title": "怎样评估质量",
+    "kind": "contrast",
+    "targets": [
+      "benchmark",
+      "criteria",
+      "standard"
+    ],
+    "labels": [
+      {
+        "word": "benchmark",
+        "pos": "n.",
+        "zh": "基准"
+      },
+      {
+        "word": "criteria",
+        "pos": "n. pl.",
+        "zh": "标准；准则"
+      },
+      {
+        "word": "standard",
+        "pos": "n.",
+        "zh": "标准"
+      }
+    ],
+    "sources": [
+      {
+        "word": "benchmark",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "criteria",
+        "physical_page": 225,
+        "printed_page": 214
+      },
+      {
+        "word": "standard",
+        "physical_page": 225,
+        "printed_page": 214
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 05\n词义辨析 | 法律法规\n怎样评估质量\nbenchmark  n.  基准\ncriteria  n. pl.  标准；准则\nstandard  n.  标准\nThe team used clear criteria and a benchmark to assess the standard of the work.\n团队用明确准则和参照基准评估作品的水平。\n用法提醒\ncriteria 是 criterion 的复数；三词用法可能重叠。\n雅思应用\n写作 Task 2 | 讨论质量评估\n轮到你了\n用 clear criteria 写一句评估建议。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The team used clear criteria and a benchmark to assess the standard of the work.",
+    "example_zh": "团队用明确准则和参照基准评估作品的水平。",
+    "examples": [
+      {
+        "en": "The team used clear criteria and a benchmark to assess the standard of the work.",
+        "zh": "团队用明确准则和参照基准评估作品的水平。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "criteria 是 criterion 的复数；三词用法可能重叠。",
+    "scene": "Pottery quality workshop: benchmark points at reference model cup used for comparison; criteria points to checklist of several requirements illustrated by shape, finish, handle icons; standard points to acceptable quality threshold on a plain gauge. No numerical claim, all three attached to exact objects.",
+    "palette": "陶器赤陶、检查青绿，金色参照模型突出比较基准。",
+    "ielts": "写作 Task 2 | 讨论质量评估",
+    "practice": "用 clear criteria 写一句评估建议。",
+    "answer": "We need clear criteria to assess quality.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/benchmark",
+      "https://dictionary.cambridge.org/dictionary/english/criteria",
+      "https://dictionary.cambridge.org/dictionary/english/standard"
+    ],
+    "image": "previews/05.webp"
+  },
+  {
+    "id": "06",
+    "page": 6,
+    "title": "获准进入展馆",
+    "kind": "scene",
+    "targets": [
+      "permit",
+      "allow",
+      "admission"
+    ],
+    "labels": [
+      {
+        "word": "permit",
+        "pos": "v.",
+        "zh": "允许"
+      },
+      {
+        "word": "allow",
+        "pos": "v.",
+        "zh": "允许"
+      },
+      {
+        "word": "admission",
+        "pos": "n.",
+        "zh": "准入；入场"
+      }
+    ],
+    "sources": [
+      {
+        "word": "permit",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "allow",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "admission",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 06\n场景词群 | 法律法规\n获准进入展馆\npermit  v.  允许\nallow  v.  允许\nadmission  n.  准入；入场\nThe pass permits admission and allows visitors to enter the gallery.\n这张通行证可供入场，允许参观者进入展厅。\n用法提醒\npermit 较正式；allow 更常见，两者均可表示允许。\n雅思应用\n听力 Part 1 | 听懂入场说明\n轮到你了\n用 allow visitors to 写一句场馆说明。\n第17章 法律法规 · 原创例句与练习 · 非真题\nMuseum\nadmission",
+    "example_en": "The pass permits admission and allows visitors to enter the gallery.",
+    "example_zh": "这张通行证可供入场，允许参观者进入展厅。",
+    "examples": [
+      {
+        "en": "The pass permits admission and allows visitors to enter the gallery.",
+        "zh": "这张通行证可供入场，允许参观者进入展厅。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "permit 较正式；allow 更常见，两者均可表示允许。",
+    "scene": "Museum entry: staff permit a visitor to enter by checking pass, a welcoming gesture allows entry, admission tag brackets the entry event and ticket. permit/allow are overlapping verbs, do not imply two separate mandatory stages.",
+    "palette": "展馆石灰、通行青绿和门票暖橙，体现进入许可。",
+    "ielts": "听力 Part 1 | 听懂入场说明",
+    "practice": "用 allow visitors to 写一句场馆说明。",
+    "answer": "The pass allows visitors to enter the hall.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/permit",
+      "https://dictionary.cambridge.org/dictionary/english/allow",
+      "https://dictionary.cambridge.org/dictionary/english/admission"
+    ],
+    "image": "previews/06.webp"
+  },
+  {
+    "id": "07",
+    "page": 7,
+    "title": "履行职责与执行规定",
+    "kind": "contrast",
+    "targets": [
+      "perform",
+      "enforce"
+    ],
+    "labels": [
+      {
+        "word": "perform",
+        "pos": "v.",
+        "zh": "履行；执行"
+      },
+      {
+        "word": "enforce",
+        "pos": "v.",
+        "zh": "执行；强制实施"
+      }
+    ],
+    "sources": [
+      {
+        "word": "perform",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "enforce",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 07\n词义辨析 | 法律法规\n履行职责与执行规定\nperform  v.  履行；执行\nenforce  v.  执行；强制实施\n放进句子里\nStaff perform their duties and enforce the workshop rules.\n工作人员履行职责，并执行工作坊规定。\n用法提醒\nperform duties 指履行职责；enforce rules 强调使规定得到遵守。\n雅思应用\n阅读 | 理解职责与规则执行\n轮到你了\n用 perform their duties 写一句工作描述。\n第17章 法律法规 · 原创例句与练习 · 非真题\n进入工作坊前请佩戴防护眼镜\n工作人员",
+    "example_en": "Staff perform their duties and enforce the workshop rules.",
+    "example_zh": "工作人员履行职责，并执行工作坊规定。",
+    "examples": [
+      {
+        "en": "Staff perform their duties and enforce the workshop rules.",
+        "zh": "工作人员履行职责，并执行工作坊规定。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "perform duties 指履行职责；enforce rules 强调使规定得到遵守。",
+    "scene": "Fictional workshop: staff perform duties by preparing equipment and checking a task card; venue steward enforces safety rules by stopping entry until a visitor puts on protective goggles. No police violence or actual law claims.",
+    "palette": "工作台暖木、职责青蓝与安全提示橙色。",
+    "ielts": "阅读 | 理解职责与规则执行",
+    "practice": "用 perform their duties 写一句工作描述。",
+    "answer": "The staff perform their duties carefully.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/perform",
+      "https://dictionary.cambridge.org/dictionary/english/enforce"
+    ],
+    "image": "previews/07.webp"
+  },
+  {
+    "id": "08",
+    "page": 8,
+    "title": "default",
+    "kind": "word",
+    "targets": [
+      "default"
+    ],
+    "labels": [
+      {
+        "word": "default",
+        "pos": "n.",
+        "zh": "违约"
+      }
+    ],
+    "sources": [
+      {
+        "word": "default",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 08\n单词精讲 | 法律法规\ndefault\n/dɪ'fɒlt/  n.\n违约\n未履行约定的义务，尤其是未按约偿还借款。\n放进句子里\nThe report explains what default means in a loan agreement.\n报告解释了贷款协议中违约的含义。\n常用搭配\nin default  处于违约状态\ndefault on a loan  未按约偿还贷款\na loan agreement  贷款协议\n用法提醒\n此处指未履行约定义务；也可作动词 default on。\n雅思应用\n阅读 | 理解合同与借贷用语\n轮到你了\n用 in default 写一句文章内容介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题\n借款还款时间表\n第1期 已按约支付\n第2期 已按约支付\n第3期 已按约支付\n第4期 未按约支付\nLoan Agreement 贷款协议\n还款日历",
+    "example_en": "The report explains what default means in a loan agreement.",
+    "example_zh": "报告解释了贷款协议中违约的含义。",
+    "examples": [
+      {
+        "en": "The report explains what default means in a loan agreement.",
+        "zh": "报告解释了贷款协议中违约的含义。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "in default",
+        "处于违约状态"
+      ],
+      [
+        "default on a loan",
+        "未按约偿还贷款"
+      ],
+      [
+        "a loan agreement",
+        "贷款协议"
+      ]
+    ],
+    "notes": "此处指未履行约定义务；也可作动词 default on。",
+    "scene": "Large default headword, exact IPA and Chinese definition left; main illustrated fictional loan timeline right: earlier payments checked off, one due payment unfulfilled, agreement beside calendar, calm adult reviewing. No interest amounts, property seizure or universal legal consequences.",
+    "palette": "合同纸米白、既往履约青绿、未履约处琥珀色，突出缺失义务。",
+    "ielts": "阅读 | 理解合同与借贷用语",
+    "practice": "用 in default 写一句文章内容介绍。",
+    "answer": "The article explains when a borrower is in default.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/default"
+    ],
+    "ipa": "/dɪˈfɒlt/",
+    "definition": "未履行约定的义务，尤其是未按约偿还借款。",
+    "image": "previews/08.webp"
+  },
+  {
+    "id": "09",
+    "page": 9,
+    "title": "拒绝提案与条件限制",
+    "kind": "scene",
+    "targets": [
+      "reject",
+      "constraint"
+    ],
+    "labels": [
+      {
+        "word": "reject",
+        "pos": "v.",
+        "zh": "拒绝"
+      },
+      {
+        "word": "constraint",
+        "pos": "n.",
+        "zh": "限制因素"
+      }
+    ],
+    "sources": [
+      {
+        "word": "reject",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "constraint",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 09\n场景词群 | 法律法规\n拒绝提案与条件限制\nreject  v.  拒绝\nconstraint  n.  限制因素\nThey rejected the proposal because of budget constraints.\n由于预算限制，他们拒绝了这项提案。\n用法提醒\nreject 是拒绝动作；constraint 是限制条件。\n雅思应用\n写作 Task 2 | 讨论方案的可行性\n轮到你了\n用 budget constraints 写一句项目困难。\n第17章 法律法规 · 原创例句与练习 · 非真题\n扩建提案\n预算上限\n¥1,000,000",
+    "example_en": "They rejected the proposal because of budget constraints.",
+    "example_zh": "由于预算限制，他们拒绝了这项提案。",
+    "examples": [
+      {
+        "en": "They rejected the proposal because of budget constraints.",
+        "zh": "由于预算限制，他们拒绝了这项提案。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "reject 是拒绝动作；constraint 是限制条件。",
+    "scene": "Library design meeting: budget limit shown by small bounded budget tray; proposal too large for available space gets gently set aside by reviewer, reject action and constraint referent clearly separate. Not a generic desk-only scene.",
+    "palette": "图书馆木色、预算边界靛蓝、被拒方案橙红。",
+    "ielts": "写作 Task 2 | 讨论方案的可行性",
+    "practice": "用 budget constraints 写一句项目困难。",
+    "answer": "Budget constraints delayed the project.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/reject",
+      "https://dictionary.cambridge.org/dictionary/english/constraint"
+    ],
+    "image": "previews/09.webp"
+  },
+  {
+    "id": "10",
+    "page": 10,
+    "title": "官方通知与强制要求",
+    "kind": "contrast",
+    "targets": [
+      "official",
+      "mandatory"
+    ],
+    "labels": [
+      {
+        "word": "official",
+        "pos": "adj.",
+        "zh": "官方的"
+      },
+      {
+        "word": "mandatory",
+        "pos": "adj.",
+        "zh": "强制的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "official",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "mandatory",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 10\n词义辨析 | 法律法规\n官方通知与强制要求\nofficial  adj.  官方的\nmandatory  adj.  强制的\nThe official notice said that safety training was mandatory.\n官方通知表示安全培训是强制要求。\n用法提醒\nofficial 表示官方的，不自动等于 mandatory。\n雅思应用\n听力 Part 3 | 听懂课程要求\n轮到你了\n用 mandatory 写一句虚构课程要求。\n第17章 法律法规 · 原创例句与练习 · 非真题\n培训场地办公室 Venue Office\n工作坊 Workshop\n官方通知 Official Notice\n安全培训是强制要求。\nSafety training is mandatory.\n必须佩戴护目镜\nGoggles Required",
+    "example_en": "The official notice said that safety training was mandatory.",
+    "example_zh": "官方通知表示安全培训是强制要求。",
+    "examples": [
+      {
+        "en": "The official notice said that safety training was mandatory.",
+        "zh": "官方通知表示安全培训是强制要求。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "official 表示官方的，不自动等于 mandatory。",
+    "scene": "Fictional training venue: official notice issued by venue office at reception; mandatory goggles requirement illustrated by goggles icon at workshop door. Labels point to notice source and required action respectively. Official does not automatically mean compulsory.",
+    "palette": "通知靛蓝、护目镜安全橙与暖纸色。",
+    "ielts": "听力 Part 3 | 听懂课程要求",
+    "practice": "用 mandatory 写一句虚构课程要求。",
+    "answer": "Attendance is mandatory for this workshop.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/official",
+      "https://dictionary.cambridge.org/dictionary/english/mandatory"
+    ],
+    "image": "previews/10.webp"
+  },
+  {
+    "id": "11",
+    "page": 11,
+    "title": "potent",
+    "kind": "word",
+    "targets": [
+      "potent"
+    ],
+    "labels": [
+      {
+        "word": "potent",
+        "pos": "adj.",
+        "zh": "强有力的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "potent",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 11\n单词精讲 | 法律法规\npotent\n/'pəʊ.tənt/  adj.\n强有力的\n具有强大力量或显著影响的。\n放进句子里\nThe report makes a potent argument for better public transport.\n报告为改善公共交通提出了有力论据。\n常用搭配\na potent argument  有力论据\na potent force  强大力量\na potent symbol  有力象征\n用法提醒\npotent 可形容有力的论据，也可表示效力强的。\n雅思应用\n写作 Task 2 | 评价论据力度\n轮到你了\n用 a potent argument 写一句评论。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The report makes a potent argument for better public transport.",
+    "example_zh": "报告为改善公共交通提出了有力论据。",
+    "examples": [
+      {
+        "en": "The report makes a potent argument for better public transport.",
+        "zh": "报告为改善公共交通提出了有力论据。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a potent argument",
+        "有力论据"
+      ],
+      [
+        "a potent force",
+        "强大力量"
+      ],
+      [
+        "a potent symbol",
+        "有力象征"
+      ]
+    ],
+    "notes": "potent 可形容有力的论据，也可表示效力强的。",
+    "scene": "Large word and IPA left. Community presentation: speaker presents convincing evidence for a library, audience engaged; strong coherent beam of attention connects evidence to support. No medicines or fabricated statistics, no extra writing.",
+    "palette": "论据靛蓝、支持目光暖金，表现有力的说服效果。",
+    "ielts": "写作 Task 2 | 评价论据力度",
+    "practice": "用 a potent argument 写一句评论。",
+    "answer": "The study offers a potent argument for change.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/potent"
+    ],
+    "ipa": "/ˈpəʊ.tənt/",
+    "definition": "具有强大力量或显著影响的。",
+    "image": "previews/11.webp"
+  },
+  {
+    "id": "12",
+    "page": 12,
+    "title": "受约束与承担义务",
+    "kind": "scene",
+    "targets": [
+      "bound",
+      "obligation"
+    ],
+    "labels": [
+      {
+        "word": "bound",
+        "pos": "adj.",
+        "zh": "有义务的"
+      },
+      {
+        "word": "obligation",
+        "pos": "n.",
+        "zh": "义务"
+      }
+    ],
+    "sources": [
+      {
+        "word": "bound",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "obligation",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 12\n场景词群 | 法律法规\n受约束与承担义务\nbound  adj.  有义务的\nobligation  n.  义务\nThey are bound by an agreement and have an obligation to deliver the supplies.\n他们受协议约束，有义务交付物资。\n用法提醒\nbe bound by 受……约束；此处不表示“开往”。\n雅思应用\n阅读 | 理解合同中的义务表达\n轮到你了\n用 have an obligation to 说一句承诺。\n第17章 法律法规 · 原创例句与练习 · 非真题\nAgreement\nAgreed duty: to deliver the supplies.",
+    "example_en": "They are bound by an agreement and have an obligation to deliver the supplies.",
+    "example_zh": "他们受协议约束，有义务交付物资。",
+    "examples": [
+      {
+        "en": "They are bound by an agreement and have an obligation to deliver the supplies.",
+        "zh": "他们受协议约束，有义务交付物资。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "be bound by 受……约束；此处不表示“开往”。",
+    "scene": "Two partners reviewing their fictional signed commitment, one highlights agreed duty to deliver supplies and the other prepares promised boxes. bound leader links person to agreement; obligation points to the agreed task line, no real legal advice.",
+    "palette": "协议深蓝、承诺任务青绿，暖赭包裹体现履行。",
+    "ielts": "阅读 | 理解合同中的义务表达",
+    "practice": "用 have an obligation to 说一句承诺。",
+    "answer": "We have an obligation to complete the work.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/bound",
+      "https://dictionary.cambridge.org/dictionary/english/obligation"
+    ],
+    "image": "previews/12.webp"
+  },
+  {
+    "id": "13",
+    "page": 13,
+    "title": "法院与最高层级",
+    "kind": "scene",
+    "targets": [
+      "court",
+      "supreme"
+    ],
+    "labels": [
+      {
+        "word": "court",
+        "pos": "n.",
+        "zh": "法院"
+      },
+      {
+        "word": "supreme",
+        "pos": "adj.",
+        "zh": "最高的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "court",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "supreme",
+        "physical_page": 226,
+        "printed_page": 215
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 13\n场景词群 | 法律法规\n法院与最高层级\ncourt  n.  法院\nsupreme  adj.  最高的\n放进句子里\nThe textbook describes the role of a supreme court.\n教材介绍了最高法院的作用。\n用法提醒\nsupreme 表示最高的；各地法院设置需看具体语境。\n雅思应用\n阅读 | 理解司法机构名称\n轮到你了\n用 court 写一句教材内容介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The textbook describes the role of a supreme court.",
+    "example_zh": "教材介绍了最高法院的作用。",
+    "examples": [
+      {
+        "en": "The textbook describes the role of a supreme court.",
+        "zh": "教材介绍了最高法院的作用。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "supreme 表示最高的；各地法院设置需看具体语境。",
+    "scene": "Civic textbook exhibition with generic court building cutaway beside tiered institutional diagram; court leader to whole building, supreme points to topmost level in illustrative diagram. No real country’s hierarchy or flags, diagram only unlettered boxes.",
+    "palette": "法院砂岩色、层级靛蓝与顶层金色，表现最高层级。",
+    "ielts": "阅读 | 理解司法机构名称",
+    "practice": "用 court 写一句教材内容介绍。",
+    "answer": "The chapter explains the role of the court.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/court",
+      "https://dictionary.cambridge.org/dictionary/english/supreme"
+    ],
+    "image": "previews/13.webp"
+  },
+  {
+    "id": "14",
+    "page": 14,
+    "title": "制定与颁布法律",
+    "kind": "scene",
+    "targets": [
+      "enact",
+      "legislate"
+    ],
+    "labels": [
+      {
+        "word": "enact",
+        "pos": "v.",
+        "zh": "制定；颁布"
+      },
+      {
+        "word": "legislate",
+        "pos": "v.",
+        "zh": "立法"
+      }
+    ],
+    "sources": [
+      {
+        "word": "enact",
+        "physical_page": 226,
+        "printed_page": 215
+      },
+      {
+        "word": "legislate",
+        "physical_page": 227,
+        "printed_page": 216
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 14\n场景词群 | 法律法规\n制定与颁布法律\nenact  v.  制定；颁布\nlegislate  v.  立法\nThe course explains how lawmakers legislate and enact laws.\n课程解释立法者如何立法和制定法律。\n用法提醒\n两词均涉及制定法律，常见搭配 enact a law。\n雅思应用\n阅读 | 理解立法过程相关语言\n轮到你了\n用 enact a law 写一句课程介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The course explains how lawmakers legislate and enact laws.",
+    "example_zh": "课程解释立法者如何立法和制定法律。",
+    "examples": [
+      {
+        "en": "The course explains how lawmakers legislate and enact laws.",
+        "zh": "课程解释立法者如何立法和制定法律。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "两词均涉及制定法律，常见搭配 enact a law。",
+    "scene": "One fictional legislative classroom panorama: adults study a model assembly discussing a bill and a resulting law book. Both target labels bracket law-making actions, not forced distinct universal stages. No country flags, claims of actual procedure, or readable extra text.",
+    "palette": "议事厅木赭、讨论青蓝与法律书册深蓝。",
+    "ielts": "阅读 | 理解立法过程相关语言",
+    "practice": "用 enact a law 写一句课程介绍。",
+    "answer": "The lesson explains how lawmakers enact a law.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/enact",
+      "https://dictionary.cambridge.org/dictionary/english/legislate"
+    ],
+    "image": "previews/14.webp"
+  },
+  {
+    "id": "15",
+    "page": 15,
+    "title": "公平的过程与公正的结果",
+    "kind": "contrast",
+    "targets": [
+      "equity",
+      "fair",
+      "just"
+    ],
+    "labels": [
+      {
+        "word": "equity",
+        "pos": "n.",
+        "zh": "公平"
+      },
+      {
+        "word": "fair",
+        "pos": "adj.",
+        "zh": "公平的"
+      },
+      {
+        "word": "just",
+        "pos": "adj.",
+        "zh": "公正的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "equity",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "fair",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "just",
+        "physical_page": 227,
+        "printed_page": 216
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 15\n词义辨析 | 法律法规\n公平的过程与公正的结果\nequity  n.  公平\nfair  adj.  公平的\njust  adj.  公正的\n放进句子里\nThe group wanted a fair process and a just outcome.\n小组希望过程公平、结果公正。\n用法提醒\nequity 是名词；fair 与 just 在公正义上相近。\n雅思应用\n写作 Task 2 | 讨论机会与公平\n轮到你了\n用 a fair process 写一句建议。\n第17章 法律法规 · 原创例句与练习 · 非真题\n社区资源分配\n匿名申请\n评估标准（透明一致）\n实际需求\n使用效果\n社区影响\n分配结果（有依据）\n居住需求\n学习需求\n生活支持\n就医需求",
+    "example_en": "The group wanted a fair process and a just outcome.",
+    "example_zh": "小组希望过程公平、结果公正。",
+    "examples": [
+      {
+        "en": "The group wanted a fair process and a just outcome.",
+        "zh": "小组希望过程公平、结果公正。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "equity 是名词；fair 与 just 在公正义上相近。",
+    "scene": "Rich community resource allocation scene: anonymous applications assessed by same transparent criteria, different practical needs considered, members discuss a balanced decision. equity tag brackets fair provision, fair points to assessment process, just points to reasoned outcome sheet. No stereotyped identity, no simplistic equity vs equality boxes.",
+    "palette": "社区柔绿、公正判断靛蓝和暖金，表现有依据的公平安排。",
+    "ielts": "写作 Task 2 | 讨论机会与公平",
+    "practice": "用 a fair process 写一句建议。",
+    "answer": "We need a fair process for selecting applicants.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/equity",
+      "https://dictionary.cambridge.org/dictionary/english/fair",
+      "https://dictionary.cambridge.org/dictionary/english/just"
+    ],
+    "image": "previews/15.webp"
+  },
+  {
+    "id": "16",
+    "page": 16,
+    "title": "偏见与歧视行为",
+    "kind": "contrast",
+    "targets": [
+      "prejudice",
+      "discrimination"
+    ],
+    "labels": [
+      {
+        "word": "prejudice",
+        "pos": "n.",
+        "zh": "偏见"
+      },
+      {
+        "word": "discrimination",
+        "pos": "n.",
+        "zh": "歧视"
+      }
+    ],
+    "sources": [
+      {
+        "word": "prejudice",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "discrimination",
+        "physical_page": 227,
+        "printed_page": 216
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 16\n词义辨析 | 法律法规\n偏见与歧视行为\nprejudice  n.  偏见\ndiscrimination  n.  歧视\n放进句子里\nAnonymous applications may help reduce prejudice and discrimination.\n匿名申请可能有助于减少偏见和歧视。\n用法提醒\nprejudice 偏向态度；discrimination 常指不公平区别对待。\n雅思应用\n写作 Task 2 | 讨论公平选拔\n轮到你了\n用 reduce prejudice 写一句建议。\n第17章 法律法规 · 原创例句与练习\n依据不足形成的偏向性判断\n基于偏见而进行的不公平区别排除\n选拔工作坊（匿名评审）\n客观核对与匿名评审\n客观标准\n成绩一致\n经历一致\n条件一致\n申请表（匿名）\n入选\n不入选",
+    "example_en": "Anonymous applications may help reduce prejudice and discrimination.",
+    "example_zh": "匿名申请可能有助于减少偏见和歧视。",
+    "examples": [
+      {
+        "en": "Anonymous applications may help reduce prejudice and discrimination.",
+        "zh": "匿名申请可能有助于减少偏见和歧视。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "prejudice 偏向态度；discrimination 常指不公平区别对待。",
+    "scene": "Fictional selection workshop: reviewer initially forms unsupported judgment shown by cloudy thought bubble over anonymous forms, then unfairly excludes one identical-qualified form; another tutor brings objective criteria and anonymous review to challenge it. No actual ethnic/gender labels or face-based inference. prejudice to biased judgment, discrimination to unequal exclusion.",
+    "palette": "偏见云团灰紫、不公平排除暗橙，客观核对清亮蓝绿。",
+    "ielts": "写作 Task 2 | 讨论公平选拔",
+    "practice": "用 reduce prejudice 写一句建议。",
+    "answer": "Using clear criteria may help reduce prejudice.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/prejudice",
+      "https://dictionary.cambridge.org/dictionary/english/discrimination"
+    ],
+    "image": "previews/16.webp"
+  },
+  {
+    "id": "17",
+    "page": 17,
+    "title": "指控、提告与起诉",
+    "kind": "contrast",
+    "targets": [
+      "accuse",
+      "sue",
+      "prosecute"
+    ],
+    "labels": [
+      {
+        "word": "accuse",
+        "pos": "v.",
+        "zh": "指控"
+      },
+      {
+        "word": "sue",
+        "pos": "v.",
+        "zh": "提起诉讼"
+      },
+      {
+        "word": "prosecute",
+        "pos": "v.",
+        "zh": "起诉"
+      }
+    ],
+    "sources": [
+      {
+        "word": "accuse",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "sue",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "prosecute",
+        "physical_page": 227,
+        "printed_page": 216
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 17\n词义辨析 | 法律法规\n指控、提告与起诉\naccuse  v.  指控\nsue  v.  提起诉讼\nprosecute  v.  起诉\n放进句子里\nThe lesson compared accuse, sue and prosecute.\n课堂比较了指控、提起诉讼与起诉这三个表达。\n用法提醒\nsue 常用于民事诉讼；prosecute 常用于刑事起诉。指控不等于有罪。\n雅思应用\n阅读 | 区分法律文章中的行为\n轮到你了\n用 accuse someone of 描述一项指控。\n第17章 法律法规 · 原创例句与练习 · 非真题\nINVESTIGATOR\nCivil Court\nCompensation Claim\nCriminal Case File",
+    "example_en": "The lesson compared accuse, sue and prosecute.",
+    "example_zh": "课堂比较了指控、提起诉讼与起诉这三个表达。",
+    "examples": [
+      {
+        "en": "The lesson compared accuse, sue and prosecute.",
+        "zh": "课堂比较了指控、提起诉讼与起诉这三个表达。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "sue 常用于民事诉讼；prosecute 常用于刑事起诉。指控不等于有罪。",
+    "scene": "Legal vocabulary exhibit with three separate fictional case scenes: allegation spoken to investigator; civil claimant submits a compensation claim; prosecutor presents a criminal case file to a court. Leaders attach to each action, no guilt verdict, no flow implying every accusation leads to prosecution.",
+    "palette": "指控灰蓝、民事提告青绿、刑事起诉深紫，分开不同情境。",
+    "ielts": "阅读 | 区分法律文章中的行为",
+    "practice": "用 accuse someone of 描述一项指控。",
+    "answer": "The story accuses a character of theft.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/accuse",
+      "https://dictionary.cambridge.org/dictionary/english/sue",
+      "https://dictionary.cambridge.org/dictionary/english/prosecute"
+    ],
+    "image": "previews/17.webp"
+  },
+  {
+    "id": "18",
+    "page": 18,
+    "title": "谴责、投诉与抵制",
+    "kind": "contrast",
+    "targets": [
+      "condemn",
+      "complain",
+      "boycott"
+    ],
+    "labels": [
+      {
+        "word": "condemn",
+        "pos": "v.",
+        "zh": "谴责"
+      },
+      {
+        "word": "complain",
+        "pos": "v.",
+        "zh": "抱怨；投诉"
+      },
+      {
+        "word": "boycott",
+        "pos": "v.",
+        "zh": "抵制"
+      }
+    ],
+    "sources": [
+      {
+        "word": "condemn",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "complain",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "boycott",
+        "physical_page": 227,
+        "printed_page": 216
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 18\n词义辨析 | 法律法规\n谴责、投诉与抵制\ncondemn  v.  谴责\ncomplain  v.  抱怨；投诉\nboycott  v.  抵制\n放进句子里\nResidents condemned the damage and complained about the service.\n居民谴责破坏行为，并对服务提出投诉。\n用法提醒\nboycott 指通过拒绝购买或参与来抵制。\n雅思应用\n口语 Part 3 | 讨论消费者表达意见\n轮到你了\n用 complain about 描述一次投诉。\n第17章 法律法规 · 原创例句与练习 · 非真题\n社区语言展览\n服务台\n某商店",
+    "example_en": "Residents condemned the damage and complained about the service.",
+    "example_zh": "居民谴责破坏行为，并对服务提出投诉。",
+    "examples": [
+      {
+        "en": "Residents condemned the damage and complained about the service.",
+        "zh": "居民谴责破坏行为，并对服务提出投诉。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "boycott 指通过拒绝购买或参与来抵制。",
+    "scene": "Community language exhibition: resident condemns vandalism while pointing at damaged bench; shopper complains about broken product to service desk; unrelated fictional consumer group chooses not to buy from imaginary shop. Three contexts, no real brands, political targets or campaign instructions.",
+    "palette": "谴责砖红、投诉琥珀、停止购买靛蓝，与行为强度对应。",
+    "ielts": "口语 Part 3 | 讨论消费者表达意见",
+    "practice": "用 complain about 描述一次投诉。",
+    "answer": "A customer complained about the delay.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/condemn",
+      "https://dictionary.cambridge.org/dictionary/english/complain",
+      "https://dictionary.cambridge.org/dictionary/english/boycott"
+    ],
+    "image": "previews/18.webp"
+  },
+  {
+    "id": "19",
+    "page": 19,
+    "title": "在会谈中调解",
+    "kind": "scene",
+    "targets": [
+      "session",
+      "mediate"
+    ],
+    "labels": [
+      {
+        "word": "session",
+        "pos": "n.",
+        "zh": "一场；会议"
+      },
+      {
+        "word": "mediate",
+        "pos": "v.",
+        "zh": "调解"
+      }
+    ],
+    "sources": [
+      {
+        "word": "session",
+        "physical_page": 227,
+        "printed_page": 216
+      },
+      {
+        "word": "mediate",
+        "physical_page": 228,
+        "printed_page": 217
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 19\n场景词群 | 法律法规\n在会谈中调解\nsession  n.  一场；会议\nmediate  v.  调解\n放进句子里\nA volunteer mediated the dispute during the session.\n一位志愿者在会谈期间调解了争议。\n用法提醒\nmediate 强调居中调解；session 指一场活动或会议。\n雅思应用\n听力 Part 3 | 理解讨论和调解安排\n轮到你了\n用 mediate a dispute 写一句人物工作。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "A volunteer mediated the dispute during the session.",
+    "example_zh": "一位志愿者在会谈期间调解了争议。",
+    "examples": [
+      {
+        "en": "A volunteer mediated the dispute during the session.",
+        "zh": "一位志愿者在会谈期间调解了争议。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "mediate 强调居中调解；session 指一场活动或会议。",
+    "scene": "Detailed calm mediation room: neutral mediator between two adult neighbours, listens then bridges their proposals; session bracket encloses the whole scheduled meeting, mediate leader attaches mediator’s bridging action. No claim court-required process.",
+    "palette": "木色与舒缓青绿，蓝色连接两方意见。",
+    "ielts": "听力 Part 3 | 理解讨论和调解安排",
+    "practice": "用 mediate a dispute 写一句人物工作。",
+    "answer": "Her job is to mediate disputes.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/session",
+      "https://dictionary.cambridge.org/dictionary/english/mediate"
+    ],
+    "image": "previews/19.webp"
+  },
+  {
+    "id": "20",
+    "page": 20,
+    "title": "恳求与呼吁",
+    "kind": "contrast",
+    "targets": [
+      "plea",
+      "appeal"
+    ],
+    "labels": [
+      {
+        "word": "plea",
+        "pos": "n.",
+        "zh": "恳求"
+      },
+      {
+        "word": "appeal",
+        "pos": "n.",
+        "zh": "呼吁"
+      }
+    ],
+    "sources": [
+      {
+        "word": "plea",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "appeal",
+        "physical_page": 228,
+        "printed_page": 217
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 20\n词义辨析 | 法律法规\n恳求与呼吁\nplea  n.  恳求\nappeal  n.  呼吁\n放进句子里\nHer plea for help became a public appeal for books.\n她求助的恳求变成了一次面向公众的捐书呼吁。\n用法提醒\n两者都可表示请求；appeal 还可指上诉。\n雅思应用\n阅读 | 根据语境判断一词多义\n轮到你了\n用 an appeal for 写一句公益呼吁。\n第17章 法律法规 · 原创例句与练习 · 非真题\n慈善图书馆",
+    "example_en": "Her plea for help became a public appeal for books.",
+    "example_zh": "她求助的恳求变成了一次面向公众的捐书呼吁。",
+    "examples": [
+      {
+        "en": "Her plea for help became a public appeal for books.",
+        "zh": "她求助的恳求变成了一次面向公众的捐书呼吁。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "两者都可表示请求；appeal 还可指上诉。",
+    "scene": "Connected charity library setting: individual letter earnestly asking for help (plea); public book-donation appeal on illustrated board (appeal). Both requests, no rigid difference, unlettered documents no extra slogans.",
+    "palette": "私人恳求暖赭、公共呼吁青蓝，人物回应保持温暖。",
+    "ielts": "阅读 | 根据语境判断一词多义",
+    "practice": "用 an appeal for 写一句公益呼吁。",
+    "answer": "The library launched an appeal for books.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/plea",
+      "https://dictionary.cambridge.org/dictionary/english/appeal"
+    ],
+    "image": "previews/20.webp"
+  },
+  {
+    "id": "21",
+    "page": 21,
+    "title": "有争议的讨论",
+    "kind": "scene",
+    "targets": [
+      "contradict",
+      "persuade",
+      "controversy"
+    ],
+    "labels": [
+      {
+        "word": "contradict",
+        "pos": "v.",
+        "zh": "与……矛盾"
+      },
+      {
+        "word": "persuade",
+        "pos": "v.",
+        "zh": "说服"
+      },
+      {
+        "word": "controversy",
+        "pos": "n.",
+        "zh": "争议"
+      }
+    ],
+    "sources": [
+      {
+        "word": "contradict",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "persuade",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "controversy",
+        "physical_page": 228,
+        "printed_page": 217
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 21\n场景词群 | 法律法规\n有争议的讨论\ncontradict  v.  与……矛盾\npersuade  v.  说服\ncontroversy  n.  争议\n放进句子里\nThe new evidence contradicted the claim and intensified the controversy.\n新证据与该说法矛盾，加剧了争议。\n用法提醒\ncontradict 与……相矛盾；persuade 强调说服。\n雅思应用\n口语 Part 3 | 用理由讨论争议\n轮到你了\n用 persuade someone to 写一句说服。\n第17章 法律法规 · 原创例句与练习 · 非真题\n方案A\n方案B\n相矛盾\n理由\n新证据",
+    "example_en": "The new evidence contradicted the claim and intensified the controversy.",
+    "example_zh": "新证据与该说法矛盾，加剧了争议。",
+    "examples": [
+      {
+        "en": "The new evidence contradicted the claim and intensified the controversy.",
+        "zh": "新证据与该说法矛盾，加剧了争议。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "contradict 与……相矛盾；persuade 强调说服。",
+    "scene": "Library proposal discussion: two incompatible diagrams contrast one another, speaker uses reasons to persuade listeners, controversy bracket surrounds disagreement around table. No fabricated real data; arrows only from relevant evidence to listeners.",
+    "palette": "冲突橙紫、论据青蓝，会议暖木使讨论连贯。",
+    "ielts": "口语 Part 3 | 用理由讨论争议",
+    "practice": "用 persuade someone to 写一句说服。",
+    "answer": "She persuaded the team to review the evidence.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/contradict",
+      "https://dictionary.cambridge.org/dictionary/english/persuade",
+      "https://dictionary.cambridge.org/dictionary/english/controversy"
+    ],
+    "image": "previews/21.webp"
+  },
+  {
+    "id": "22",
+    "page": 22,
+    "title": "低声说话的不同方式",
+    "kind": "contrast",
+    "targets": [
+      "whisper",
+      "mutter",
+      "murmur"
+    ],
+    "labels": [
+      {
+        "word": "whisper",
+        "pos": "v.",
+        "zh": "低声耳语"
+      },
+      {
+        "word": "mutter",
+        "pos": "v.",
+        "zh": "低声嘟囔"
+      },
+      {
+        "word": "murmur",
+        "pos": "n.",
+        "zh": "低语声"
+      }
+    ],
+    "sources": [
+      {
+        "word": "whisper",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "mutter",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "murmur",
+        "physical_page": 228,
+        "printed_page": 217
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 22\n词义辨析 | 法律法规\n低声说话的不同方式\nwhisper  v.  低声耳语\nmutter  v.  低声嘟囔\nmurmur  n.  低语声\n放进句子里\nShe whispered to me above the murmur of the crowd.\n她在众人的低语声中对我耳语。\n用法提醒\nmutter 常带含糊或不满；murmur 可指轻柔的低语声。\n雅思应用\n口语 Part 2 | 描述一次安静的活动\n轮到你了\n用 whisper 写一句低声交流。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "She whispered to me above the murmur of the crowd.",
+    "example_zh": "她在众人的低语声中对我耳语。",
+    "examples": [
+      {
+        "en": "She whispered to me above the murmur of the crowd.",
+        "zh": "她在众人的低语声中对我耳语。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "mutter 常带含糊或不满；murmur 可指轻柔的低语声。",
+    "scene": "One theatre foyer: two friends whisper directly ear to ear, another person mutters a low grumble to self, a distant group produces soft background murmur shown with delicate sound strokes. Accurate leaders to actions/group sound, no speech words.",
+    "palette": "剧院酒红、耳语淡紫、背景人群蓝灰，突出低音量差别。",
+    "ielts": "口语 Part 2 | 描述一次安静的活动",
+    "practice": "用 whisper 写一句低声交流。",
+    "answer": "I whispered the answer to my friend.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/whisper",
+      "https://dictionary.cambridge.org/dictionary/english/mutter",
+      "https://dictionary.cambridge.org/dictionary/english/murmur"
+    ],
+    "image": "previews/22.webp"
+  },
+  {
+    "id": "23",
+    "page": 23,
+    "title": "安静与无声",
+    "kind": "contrast",
+    "targets": [
+      "silent",
+      "mute"
+    ],
+    "labels": [
+      {
+        "word": "silent",
+        "pos": "adj.",
+        "zh": "安静的"
+      },
+      {
+        "word": "mute",
+        "pos": "adj.",
+        "zh": "无声的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "silent",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "mute",
+        "physical_page": 228,
+        "printed_page": 217
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 23\n词义辨析 | 法律法规\n安静与无声\nsilent  adj.  安静的\nmute  adj.  无声的\nThe room was silent, and the video remained mute.\n房间很安静，视频也没有声音。\n用法提醒\n此处 mute 描述无声状态；silent 可形容安静的环境。\n雅思应用\n口语 Part 2 | 描述一个安静的地方\n轮到你了\n用 silent 描述一处学习环境。\n第17章 法律法规 · 原创例句与练习 · 非真题\nmute",
+    "example_en": "The room was silent, and the video remained mute.",
+    "example_zh": "房间很安静，视频也没有声音。",
+    "examples": [
+      {
+        "en": "The room was silent, and the video remained mute.",
+        "zh": "房间很安静，视频也没有声音。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "此处 mute 描述无声状态；silent 可形容安静的环境。",
+    "scene": "Generous quiet reading room with readers peacefully absorbed, silent bracket around room; foreground tablet playing a video with crossed-out speaker icon, mute label precisely points to device audio state. Do not label a person mute.",
+    "palette": "静室柔绿与暖纸，屏幕青蓝配静音图标。",
+    "ielts": "口语 Part 2 | 描述一个安静的地方",
+    "practice": "用 silent 描述一处学习环境。",
+    "answer": "The reading room was silent.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/silent",
+      "https://dictionary.cambridge.org/dictionary/english/mute"
+    ],
+    "image": "previews/23.webp"
+  },
+  {
+    "id": "24",
+    "page": 24,
+    "title": "调查、目击者与线索",
+    "kind": "scene",
+    "targets": [
+      "investigate",
+      "witness",
+      "clue"
+    ],
+    "labels": [
+      {
+        "word": "investigate",
+        "pos": "v.",
+        "zh": "调查"
+      },
+      {
+        "word": "witness",
+        "pos": "n.",
+        "zh": "目击者"
+      },
+      {
+        "word": "clue",
+        "pos": "n.",
+        "zh": "线索"
+      }
+    ],
+    "sources": [
+      {
+        "word": "investigate",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "witness",
+        "physical_page": 228,
+        "printed_page": 217
+      },
+      {
+        "word": "clue",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 24\n场景词群 | 法律法规\n调查、目击者与线索\ninvestigate  v.  调查\nwitness  n.  目击者\nclue  n.  线索\n放进句子里\nThe witness gave investigators a useful clue.\n目击者向调查人员提供了一条有用线索。\n用法提醒\nwitness 是目击者，不等于嫌疑人。\n雅思应用\n阅读 | 跟进调查中的信息来源\n轮到你了\n用 a useful clue 写一句故事发展。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The witness gave investigators a useful clue.",
+    "example_zh": "目击者向调查人员提供了一条有用线索。",
+    "examples": [
+      {
+        "en": "The witness gave investigators a useful clue.",
+        "zh": "目击者向调查人员提供了一条有用线索。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "witness 是目击者，不等于嫌疑人。",
+    "scene": "Harmless classroom detective exercise about a missing umbrella: investigators inspect scene, a witness describes what was seen, distinctive fallen tag serves as clue. Label investigator action, witness person, clue object. No weapon, criminal attribution or readable invented evidence.",
+    "palette": "调查青蓝、线索琥珀和教室暖木，指向信息收集。",
+    "ielts": "阅读 | 跟进调查中的信息来源",
+    "practice": "用 a useful clue 写一句故事发展。",
+    "answer": "The photograph provided a useful clue.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/investigate",
+      "https://dictionary.cambridge.org/dictionary/english/witness",
+      "https://dictionary.cambridge.org/dictionary/english/clue"
+    ],
+    "image": "previews/24.webp"
+  },
+  {
+    "id": "25",
+    "page": 25,
+    "title": "给出理由与选择合适方案",
+    "kind": "scene",
+    "targets": [
+      "justify",
+      "reasonable",
+      "suitable"
+    ],
+    "labels": [
+      {
+        "word": "justify",
+        "pos": "v.",
+        "zh": "证明……有理"
+      },
+      {
+        "word": "reasonable",
+        "pos": "adj.",
+        "zh": "合理的"
+      },
+      {
+        "word": "suitable",
+        "pos": "adj.",
+        "zh": "合适的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "justify",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "reasonable",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "suitable",
+        "physical_page": 229,
+        "printed_page": 218
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 25\n场景词群 | 法律法规\n给出理由与选择合适方案\njustify  v.  证明……有理\nreasonable  adj.  合理的\nsuitable  adj.  合适的\n放进句子里\nWe need to justify the cost and choose a suitable design.\n我们需要说明这笔费用合理，并选择合适设计。\n用法提醒\njustify 表示给出正当理由；reasonable 与 suitable 含义相关但不相同。\n雅思应用\n写作 Task 2 | 解释方案选择\n轮到你了\n用 justify the cost 写一句讨论。\n第17章 法律法规 · 原创例句与练习 · 非真题\nNeeds\nBudget\nWithin limit",
+    "example_en": "We need to justify the cost and choose a suitable design.",
+    "example_zh": "我们需要说明这笔费用合理，并选择合适设计。",
+    "examples": [
+      {
+        "en": "We need to justify the cost and choose a suitable design.",
+        "zh": "我们需要说明这笔费用合理，并选择合适设计。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "justify 表示给出正当理由；reasonable 与 suitable 含义相关但不相同。",
+    "scene": "Reading-room seating meeting: planner gives reasons from needs diagram, reasonable budget tray checked within limit, suitable chair tested at correct desk. Three meaningful leaders and coherent decision context, no numbered financial advice.",
+    "palette": "合理预算青蓝、适配座椅绿与论证暖金。",
+    "ielts": "写作 Task 2 | 解释方案选择",
+    "practice": "用 justify the cost 写一句讨论。",
+    "answer": "The team must justify the cost of the project.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/justify",
+      "https://dictionary.cambridge.org/dictionary/english/reasonable",
+      "https://dictionary.cambridge.org/dictionary/english/suitable"
+    ],
+    "image": "previews/25.webp"
+  },
+  {
+    "id": "26",
+    "page": 26,
+    "title": "审判中的不同角色",
+    "kind": "scene",
+    "targets": [
+      "judge",
+      "jury",
+      "trial"
+    ],
+    "labels": [
+      {
+        "word": "judge",
+        "pos": "n.",
+        "zh": "法官"
+      },
+      {
+        "word": "jury",
+        "pos": "n.",
+        "zh": "陪审团"
+      },
+      {
+        "word": "trial",
+        "pos": "n.",
+        "zh": "审判"
+      }
+    ],
+    "sources": [
+      {
+        "word": "judge",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "jury",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "trial",
+        "physical_page": 229,
+        "printed_page": 218
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 26\n场景词群 | 法律法规\n审判中的不同角色\njudge  n.  法官\njury  n.  陪审团\ntrial  n.  审判\n放进句子里\nThe article describes the judge and jury at a trial.\n文章描述了审判中的法官和陪审团。\n用法提醒\njury 指某些审判中的陪审团；并非所有案件都有。\n雅思应用\n阅读 | 识别庭审中的角色\n轮到你了\n用 at a trial 写一句文章介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题\n法律法规 公民展览",
+    "example_en": "The article describes the judge and jury at a trial.",
+    "example_zh": "文章描述了审判中的法官和陪审团。",
+    "examples": [
+      {
+        "en": "The article describes the judge and jury at a trial.",
+        "zh": "文章描述了审判中的法官和陪审团。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "jury 指某些审判中的陪审团；并非所有案件都有。",
+    "scene": "Generic fictional courtroom cutaway in civic exhibition: judge presides, jury sits as group, trial bracket spans the entire hearing. Nonviolent respectful scene, no guilty label or universal legal procedure. Labels exact role positioning.",
+    "palette": "法官深蓝、陪审席木赭、整体庭审暖石色。",
+    "ielts": "阅读 | 识别庭审中的角色",
+    "practice": "用 at a trial 写一句文章介绍。",
+    "answer": "The report describes what happened at a trial.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/judge",
+      "https://dictionary.cambridge.org/dictionary/english/jury",
+      "https://dictionary.cambridge.org/dictionary/english/trial"
+    ],
+    "image": "previews/26.webp"
+  },
+  {
+    "id": "27",
+    "page": 27,
+    "title": "怀疑与逮捕",
+    "kind": "contrast",
+    "targets": [
+      "suspect",
+      "arrest"
+    ],
+    "labels": [
+      {
+        "word": "suspect",
+        "pos": "n.",
+        "zh": "嫌疑人"
+      },
+      {
+        "word": "arrest",
+        "pos": "v.",
+        "zh": "逮捕"
+      }
+    ],
+    "sources": [
+      {
+        "word": "suspect",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "arrest",
+        "physical_page": 229,
+        "printed_page": 218
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 27\n词义辨析 | 法律法规\n怀疑与逮捕\nsuspect  n.  嫌疑人\narrest  v.  逮捕\n放进句子里\nThe report said that police had arrested a suspect.\n报道称警方逮捕了一名嫌疑人。\n用法提醒\n受到怀疑或被逮捕，都不等于已被判有罪。\n雅思应用\n阅读 | 准确理解新闻中的案件状态\n轮到你了\n用 a suspect 写一句调查报道。\n第17章 法律法规 · 原创例句与练习 · 非真题\nPOLICE",
+    "example_en": "The report said that police had arrested a suspect.",
+    "example_zh": "报道称警方逮捕了一名嫌疑人。",
+    "examples": [
+      {
+        "en": "The report said that police had arrested a suspect.",
+        "zh": "报道称警方逮捕了一名嫌疑人。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "受到怀疑或被逮捕，都不等于已被判有罪。",
+    "scene": "Two separate fictional case illustrations: suspect is neutral adult under investigation with question-document nearby, another case shows calm officer carrying out arrest by official custody gesture, no weapon/violence/guilty marker/striped clothing. No implication suspect automatically arrested.",
+    "palette": "调查灰蓝、执法深蓝，人物正常衣着避免有罪暗示。",
+    "ielts": "阅读 | 准确理解新闻中的案件状态",
+    "practice": "用 a suspect 写一句调查报道。",
+    "answer": "The article mentions a suspect in the case.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/suspect",
+      "https://dictionary.cambridge.org/dictionary/english/arrest"
+    ],
+    "image": "previews/27.webp"
+  },
+  {
+    "id": "28",
+    "page": 28,
+    "title": "刑罚、处罚与罚款",
+    "kind": "contrast",
+    "targets": [
+      "sentence",
+      "penalty",
+      "fine"
+    ],
+    "labels": [
+      {
+        "word": "sentence",
+        "pos": "n.",
+        "zh": "刑罚"
+      },
+      {
+        "word": "penalty",
+        "pos": "n.",
+        "zh": "处罚"
+      },
+      {
+        "word": "fine",
+        "pos": "n.",
+        "zh": "罚款"
+      }
+    ],
+    "sources": [
+      {
+        "word": "sentence",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "penalty",
+        "physical_page": 232,
+        "printed_page": 221
+      },
+      {
+        "word": "fine",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 28\n词义辨析 | 法律法规\n刑罚、处罚与罚款\nsentence  n.  刑罚\npenalty  n.  处罚\nfine  n.  罚款\n放进句子里\nThe lesson compared a fine with other penalties.\n课堂将罚款与其他处罚进行了比较。\n用法提醒\nfine 是一种金钱处罚；sentence 此处指法院判处的刑罚。\n雅思应用\n阅读 | 区分处罚相关表达\n轮到你了\n用 a fine 写一句课程内容。\n第17章 法律法规 · 原创例句与练习 · 非真题\nCourt Sentence\nPenalty（处罚）\nFine",
+    "example_en": "The lesson compared a fine with other penalties.",
+    "example_zh": "课堂将罚款与其他处罚进行了比较。",
+    "examples": [
+      {
+        "en": "The lesson compared a fine with other penalties.",
+        "zh": "课堂将罚款与其他处罚进行了比较。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "fine 是一种金钱处罚；sentence 此处指法院判处的刑罚。",
+    "scene": "Language classroom legal exhibit: sentence points to court-imposed punishment document; penalty brackets general consequences display; fine points to illustrative money payment as one penalty. No actual amounts or sentencing rules; not three mandatory sequential steps.",
+    "palette": "刑罚深紫、处罚灰蓝、罚款赭金，层级而非固定流程。",
+    "ielts": "阅读 | 区分处罚相关表达",
+    "practice": "用 a fine 写一句课程内容。",
+    "answer": "The lesson explains the meaning of a fine.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/sentence",
+      "https://dictionary.cambridge.org/dictionary/english/penalty",
+      "https://dictionary.cambridge.org/dictionary/english/fine"
+    ],
+    "image": "previews/28.webp"
+  },
+  {
+    "id": "29",
+    "page": 29,
+    "title": "看守场所与监狱用语",
+    "kind": "contrast",
+    "targets": [
+      "jail",
+      "prison"
+    ],
+    "labels": [
+      {
+        "word": "jail",
+        "pos": "n.",
+        "zh": "监狱；拘留所"
+      },
+      {
+        "word": "prison",
+        "pos": "n.",
+        "zh": "监狱"
+      }
+    ],
+    "sources": [
+      {
+        "word": "jail",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "prison",
+        "physical_page": 229,
+        "printed_page": 218
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 29\n词义辨析 | 法律法规\n看守场所与监狱用语\njail  n.  监狱；拘留所\nprison  n.  监狱\n放进句子里\nThe article discusses conditions in jails and prisons.\n文章讨论了监狱与拘留场所的条件。\n用法提醒\n两词义项相近，具体使用差别依地区与语境而定。\n雅思应用\n阅读 | 理解关押场所相关语言\n轮到你了\n用 prison 写一句文章介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The article discusses conditions in jails and prisons.",
+    "example_zh": "文章讨论了监狱与拘留场所的条件。",
+    "examples": [
+      {
+        "en": "The article discusses conditions in jails and prisons.",
+        "zh": "文章讨论了监狱与拘留场所的条件。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "两词义项相近，具体使用差别依地区与语境而定。",
+    "scene": "Book illustration exhibit with two generic custody buildings, humane non-graphic architecture and visiting areas, labels to whole buildings. Avoid claiming universal short-term versus long-term division; not real facilities, no floorplan details.",
+    "palette": "建筑灰蓝、探访区暖木，平实表达关押场所。",
+    "ielts": "阅读 | 理解关押场所相关语言",
+    "practice": "用 prison 写一句文章介绍。",
+    "answer": "The article discusses prison conditions.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/jail",
+      "https://dictionary.cambridge.org/dictionary/english/prison"
+    ],
+    "image": "previews/29.webp"
+  },
+  {
+    "id": "30",
+    "page": 30,
+    "title": "限制范围与克制行为",
+    "kind": "contrast",
+    "targets": [
+      "confine",
+      "restrict",
+      "restrain"
+    ],
+    "labels": [
+      {
+        "word": "confine",
+        "pos": "v.",
+        "zh": "限制在……内"
+      },
+      {
+        "word": "restrict",
+        "pos": "v.",
+        "zh": "限制"
+      },
+      {
+        "word": "restrain",
+        "pos": "v.",
+        "zh": "克制；制止"
+      }
+    ],
+    "sources": [
+      {
+        "word": "confine",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "restrict",
+        "physical_page": 230,
+        "printed_page": 219
+      },
+      {
+        "word": "restrain",
+        "physical_page": 230,
+        "printed_page": 219
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 30\n词义辨析 | 法律法规\n限制范围与克制行为\nconfine  v.  限制在……内\nrestrict  v.  限制\nrestrain  v.  克制；制止\nThe museum restricts access, so visitors must restrain their urge to touch exhibits.\n博物馆限制进入，参观者须克制触碰展品的冲动。\n用法提醒\nconfine 常接 to；restrain 可指克制自己。\n雅思应用\n写作 Task 2 | 讨论保护展品的措施\n轮到你了\n用 restrict access 写一句场所管理。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The museum restricts access, so visitors must restrain their urge to touch exhibits.",
+    "example_zh": "博物馆限制进入，参观者须克制触碰展品的冲动。",
+    "examples": [
+      {
+        "en": "The museum restricts access, so visitors must restrain their urge to touch exhibits.",
+        "zh": "博物馆限制进入，参观者须克制触碰展品的冲动。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "confine 常接 to；restrain 可指克制自己。",
+    "scene": "One museum workshop: discussion topic confined to a bounded sketch area on board, restricted access rope keeps visitors out of restoration zone, participant restrains impulse to touch fragile vase by drawing hand back. Leaders precise, no physical violence or generic glossary panels.",
+    "palette": "范围框靛蓝、限制绳橙色、克制动作青绿。",
+    "ielts": "写作 Task 2 | 讨论保护展品的措施",
+    "practice": "用 restrict access 写一句场所管理。",
+    "answer": "The museum restricts access to the storage room.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/confine",
+      "https://dictionary.cambridge.org/dictionary/english/restrict",
+      "https://dictionary.cambridge.org/dictionary/english/restrain"
+    ],
+    "image": "previews/30.webp"
+  },
+  {
+    "id": "31",
+    "page": 31,
+    "title": "监督项目与指导现场",
+    "kind": "contrast",
+    "targets": [
+      "oversee",
+      "supervise"
+    ],
+    "labels": [
+      {
+        "word": "oversee",
+        "pos": "v.",
+        "zh": "监督；统筹"
+      },
+      {
+        "word": "supervise",
+        "pos": "v.",
+        "zh": "监督；指导"
+      }
+    ],
+    "sources": [
+      {
+        "word": "oversee",
+        "physical_page": 229,
+        "printed_page": 218
+      },
+      {
+        "word": "supervise",
+        "physical_page": 229,
+        "printed_page": 218
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 31\n词义辨析 | 法律法规\n监督项目与指导现场\noversee  v.  监督；统筹\nsupervise  v.  监督；指导\n放进句子里\nShe oversees the project and supervises new volunteers.\n她统筹项目，并指导新志愿者。\n用法提醒\n两者均涉及监督；oversee 常着眼整体运作。\n雅思应用\n口语 Part 2 | 描述负责组织的人\n轮到你了\n用 supervise volunteers 写一句职责。\n第17章 法律法规 · 原创例句与练习 · 非真题\n项目进度",
+    "example_en": "She oversees the project and supervises new volunteers.",
+    "example_zh": "她统筹项目，并指导新志愿者。",
+    "examples": [
+      {
+        "en": "She oversees the project and supervises new volunteers.",
+        "zh": "她统筹项目，并指导新志愿者。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "两者均涉及监督；oversee 常着眼整体运作。",
+    "scene": "Woodworking project: coordinator oversees whole project reviewing model and progress; instructor supervises trainee directly using safe tools. Both supervision, two scales not absolute exclusivity. Rich workshop not tiny illustrations.",
+    "palette": "木工暖赭、整体进度靛蓝、现场指导青绿。",
+    "ielts": "口语 Part 2 | 描述负责组织的人",
+    "practice": "用 supervise volunteers 写一句职责。",
+    "answer": "He supervises volunteers at the workshop.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/oversee",
+      "https://dictionary.cambridge.org/dictionary/english/supervise"
+    ],
+    "image": "previews/31.webp"
+  },
+  {
+    "id": "32",
+    "page": 32,
+    "title": "犯罪这一行为",
+    "kind": "scene",
+    "targets": [
+      "commit",
+      "crime"
+    ],
+    "labels": [
+      {
+        "word": "commit",
+        "pos": "v.",
+        "zh": "犯下"
+      },
+      {
+        "word": "crime",
+        "pos": "n.",
+        "zh": "罪行"
+      }
+    ],
+    "sources": [
+      {
+        "word": "commit",
+        "physical_page": 230,
+        "printed_page": 219
+      },
+      {
+        "word": "crime",
+        "physical_page": 230,
+        "printed_page": 219
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 32\n场景词群 | 法律法规\n犯罪这一行为\ncommit  v.  犯下\ncrime  n.  罪行\n放进句子里\nThe programme examines why people commit crimes.\n节目探讨人们为何犯罪。\n用法提醒\n常见搭配是 commit a crime；commit 也有其他义项。\n雅思应用\n阅读 | 理解犯罪原因讨论\n轮到你了\n用 commit a crime 写一句文章内容。\n第17章 法律法规 · 原创例句与练习 · 非真题\n为什么会发生犯罪？\n个人原因\n社会环境\n预防措施",
+    "example_en": "The programme examines why people commit crimes.",
+    "example_zh": "节目探讨人们为何犯罪。",
+    "examples": [
+      {
+        "en": "The programme examines why people commit crimes.",
+        "zh": "节目探讨人们为何犯罪。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "常见搭配是 commit a crime；commit 也有其他义项。",
+    "scene": "Crime prevention lesson shows aftermath of vandalized public bench in illustration, tutor discusses why crimes occur with adult learners. commit leader to depicted act as abstract unlettered event arrow, crime bracket to wrongdoing scene, no operational detail or methods.",
+    "palette": "受损处灰赭、预防讨论青蓝与社区绿。",
+    "ielts": "阅读 | 理解犯罪原因讨论",
+    "practice": "用 commit a crime 写一句文章内容。",
+    "answer": "The article examines why someone might commit a crime.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/commit",
+      "https://dictionary.cambridge.org/dictionary/english/crime"
+    ],
+    "image": "previews/32.webp"
+  },
+  {
+    "id": "33",
+    "page": 33,
+    "title": "伦理文本中的过错",
+    "kind": "contrast",
+    "targets": [
+      "sin",
+      "vice"
+    ],
+    "labels": [
+      {
+        "word": "sin",
+        "pos": "n.",
+        "zh": "罪；罪孽"
+      },
+      {
+        "word": "vice",
+        "pos": "n.",
+        "zh": "恶习；不良行为"
+      }
+    ],
+    "sources": [
+      {
+        "word": "sin",
+        "physical_page": 230,
+        "printed_page": 219
+      },
+      {
+        "word": "vice",
+        "physical_page": 230,
+        "printed_page": 219
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 33\n词义辨析 | 法律法规\n伦理文本中的过错\nsin  n.  罪；罪孽\nvice  n.  恶习；不良行为\nThe text explores the ideas of sin and vice.\n文本探讨了罪与恶习的概念。\n用法提醒\nsin 常见于宗教或道德语境；vice 可指不良习惯。\n雅思应用\n阅读 | 理解伦理和历史文本\n轮到你了\n用 vice 写一句文本主题。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The text explores the ideas of sin and vice.",
+    "example_zh": "文本探讨了罪与恶习的概念。",
+    "examples": [
+      {
+        "en": "The text explores the ideas of sin and vice.",
+        "zh": "文本探讨了罪与恶习的概念。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "sin 常见于宗教或道德语境；vice 可指不良习惯。",
+    "scene": "History and ethics reading scene: adult studies illustrated book about moral concepts; sin panel shows moral/religious idea of wrongdoing with neutral manuscript and conscience motif; vice panel shows repeated dishonest behaviour in a fictional tale. No real group judged, no specific religious symbols presented inaccurately, no violence.",
+    "palette": "古籍赭棕、反思靛紫，重复不良习惯用暗橙线索。",
+    "ielts": "阅读 | 理解伦理和历史文本",
+    "practice": "用 vice 写一句文本主题。",
+    "answer": "The story examines human vice.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/sin",
+      "https://dictionary.cambridge.org/dictionary/english/vice"
+    ],
+    "image": "previews/33.webp"
+  },
+  {
+    "id": "34",
+    "page": 34,
+    "title": "bribe",
+    "kind": "word",
+    "targets": [
+      "bribe"
+    ],
+    "labels": [
+      {
+        "word": "bribe",
+        "pos": "n.",
+        "zh": "贿赂"
+      }
+    ],
+    "sources": [
+      {
+        "word": "bribe",
+        "physical_page": 230,
+        "printed_page": 219
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 34\n单词精讲 | 法律法规\nbribe\n/braɪb/  n.\n贿赂\n为不正当影响他人行为而提供的钱物或好处。\n放进句子里\nThe official refused a bribe.\n这名官员拒绝了贿赂。\n常用搭配\nrefuse a bribe  拒绝贿赂\noffer a bribe  提供贿赂\naccept a bribe  收受贿赂\n用法提醒\n作动词时可用 bribe someone；此处是名词。\n雅思应用\n阅读 | 理解反腐话题的表达\n轮到你了\n用 refuse a bribe 写一句人物行为。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The official refused a bribe.",
+    "example_zh": "这名官员拒绝了贿赂。",
+    "examples": [
+      {
+        "en": "The official refused a bribe.",
+        "zh": "这名官员拒绝了贿赂。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "refuse a bribe",
+        "拒绝贿赂"
+      ],
+      [
+        "offer a bribe",
+        "提供贿赂"
+      ],
+      [
+        "accept a bribe",
+        "收受贿赂"
+      ]
+    ],
+    "notes": "作动词时可用 bribe someone；此处是名词。",
+    "scene": "Large headword left, right main scene fictional official clearly refuses cash envelope offered by visitor, palm held up and envelope pushed away; no procedural detail or brand. Ethical refusal action dominant, no methods.",
+    "palette": "办公室灰蓝、拒绝手势暖赭，金色信封突出不当利益。",
+    "ielts": "阅读 | 理解反腐话题的表达",
+    "practice": "用 refuse a bribe 写一句人物行为。",
+    "answer": "The employee refused a bribe.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/bribe"
+    ],
+    "ipa": "/braɪb/",
+    "definition": "为不正当影响他人行为而提供的钱物或好处。",
+    "image": "previews/34.webp"
+  },
+  {
+    "id": "35",
+    "page": 35,
+    "title": "抢劫、偷窃与窃贼",
+    "kind": "contrast",
+    "targets": [
+      "rob",
+      "steal",
+      "thief"
+    ],
+    "labels": [
+      {
+        "word": "rob",
+        "pos": "v.",
+        "zh": "抢劫"
+      },
+      {
+        "word": "steal",
+        "pos": "v.",
+        "zh": "偷窃"
+      },
+      {
+        "word": "thief",
+        "pos": "n.",
+        "zh": "窃贼"
+      }
+    ],
+    "sources": [
+      {
+        "word": "rob",
+        "physical_page": 230,
+        "printed_page": 219
+      },
+      {
+        "word": "steal",
+        "physical_page": 230,
+        "printed_page": 219
+      },
+      {
+        "word": "thief",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 35\n词义辨析 | 法律法规\n抢劫、偷窃与窃贼\nrob  v.  抢劫\nsteal  v.  偷窃\nthief  n.  窃贼\n放进句子里\nThe report said a thief had stolen a bag.\n报道称一名窃贼偷走了一个包。\n用法提醒\nrob 的宾语常是人或场所；steal 的宾语通常是物品。\n雅思应用\n阅读 | 区分动词的宾语搭配\n轮到你了\n用 steal something from 写一句虚构报道。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The report said a thief had stolen a bag.",
+    "example_zh": "报道称一名窃贼偷走了一个包。",
+    "examples": [
+      {
+        "en": "The report said a thief had stolen a bag.",
+        "zh": "报道称一名窃贼偷走了一个包。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "rob 的宾语常是人或场所；steal 的宾语通常是物品。",
+    "scene": "Detective story classroom illustration: two simple non-graphic reported events, a shop was robbed shown after empty till with shopkeeper reporting; a bag was stolen shown owner noticing missing bag, thief in fictional story moving away with bag. No weapon, violent action or technique. Labels rob to person/place victim context, steal to thing taken, thief to fictional character.",
+    "palette": "案件灰蓝、物品暖橙，明确动作宾语而不展示手法。",
+    "ielts": "阅读 | 区分动词的宾语搭配",
+    "practice": "用 steal something from 写一句虚构报道。",
+    "answer": "Someone stole a bag from the shop.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/rob",
+      "https://dictionary.cambridge.org/dictionary/english/steal",
+      "https://dictionary.cambridge.org/dictionary/english/thief"
+    ],
+    "image": "previews/35.webp"
+  },
+  {
+    "id": "36",
+    "page": 36,
+    "title": "pirate",
+    "kind": "word",
+    "targets": [
+      "pirate"
+    ],
+    "labels": [
+      {
+        "word": "pirate",
+        "pos": "n.",
+        "zh": "海盗"
+      }
+    ],
+    "sources": [
+      {
+        "word": "pirate",
+        "physical_page": 230,
+        "printed_page": 219
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 36\n单词精讲 | 法律法规\npirate\n/'paɪ.rət/  n.\n海盗\n在海上抢劫船只的人。\n放进句子里\nThe exhibition tells the story of a pirate ship.\n展览讲述了一艘海盗船的故事。\n常用搭配\na pirate ship  海盗船\na pirate story  海盗故事\npirate attacks  海盗袭击\n用法提醒\npirate 也可涉及盗版；此卡学习“海盗”义。\n雅思应用\n阅读 | 理解航海历史题材\n轮到你了\n用 a pirate ship 写一句展览介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The exhibition tells the story of a pirate ship.",
+    "example_zh": "展览讲述了一艘海盗船的故事。",
+    "examples": [
+      {
+        "en": "The exhibition tells the story of a pirate ship.",
+        "zh": "展览讲述了一艘海盗船的故事。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a pirate ship",
+        "海盗船"
+      ],
+      [
+        "a pirate story",
+        "海盗故事"
+      ],
+      [
+        "pirate attacks",
+        "海盗袭击"
+      ]
+    ],
+    "notes": "pirate 也可涉及盗版；此卡学习“海盗”义。",
+    "scene": "Large pirate word and IPA. Historical museum exhibit of fictional sailing ship and generic historical pirate portrait, coastline and navigation history. No attack action, weapon instruction, real copyrighted character or caricature.",
+    "palette": "历史海船海蓝、风帆米白与木赭，符合海上题材。",
+    "ielts": "阅读 | 理解航海历史题材",
+    "practice": "用 a pirate ship 写一句展览介绍。",
+    "answer": "The museum displays a model of a pirate ship.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/pirate"
+    ],
+    "ipa": "/ˈpaɪ.rət/",
+    "definition": "在海上抢劫船只的人。",
+    "image": "previews/36.webp"
+  },
+  {
+    "id": "37",
+    "page": 37,
+    "title": "murder",
+    "kind": "word",
+    "targets": [
+      "murder"
+    ],
+    "labels": [
+      {
+        "word": "murder",
+        "pos": "n.",
+        "zh": "谋杀"
+      }
+    ],
+    "sources": [
+      {
+        "word": "murder",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 37\n单词精讲 | 法律法规\nmurder\n/'mɜ:.də/  n.\n谋杀\n故意且非法地杀害他人的行为。\n放进句子里\nThe novel describes a murder investigation.\n小说描述了一场谋杀案调查。\n常用搭配\na murder investigation  谋杀案调查\na murder case  谋杀案\ninvestigate a murder  调查谋杀案\n用法提醒\n此处是名词；也可作动词表示谋杀。\n雅思应用\n阅读 | 理解犯罪小说与调查题材\n轮到你了\n用 a murder investigation 写一句小说介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题\nDetective Novel Plot Board\nInvestigation File",
+    "example_en": "The novel describes a murder investigation.",
+    "example_zh": "小说描述了一场谋杀案调查。",
+    "examples": [
+      {
+        "en": "The novel describes a murder investigation.",
+        "zh": "小说描述了一场谋杀案调查。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a murder investigation",
+        "谋杀案调查"
+      ],
+      [
+        "a murder case",
+        "谋杀案"
+      ],
+      [
+        "investigate a murder",
+        "调查谋杀案"
+      ]
+    ],
+    "notes": "此处是名词；也可作动词表示谋杀。",
+    "scene": "Large word and IPA. Main crime-writing class scene: author studies a closed fictional investigation file and non-graphic detective novel plot board. No body, blood, weapons, methods or victim imagery. Main art communicates crime investigation genre, not graphic act.",
+    "palette": "悬疑靛蓝、档案灰紫与台灯暖金，表现案件调查。",
+    "ielts": "阅读 | 理解犯罪小说与调查题材",
+    "practice": "用 a murder investigation 写一句小说介绍。",
+    "answer": "The story follows a murder investigation.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/murder"
+    ],
+    "ipa": "/ˈmɜː.də/",
+    "definition": "故意且非法地杀害他人的行为。",
+    "image": "previews/37.webp"
+  },
+  {
+    "id": "38",
+    "page": 38,
+    "title": "suicide",
+    "kind": "word",
+    "targets": [
+      "suicide"
+    ],
+    "labels": [
+      {
+        "word": "suicide",
+        "pos": "n.",
+        "zh": "自杀"
+      }
+    ],
+    "sources": [
+      {
+        "word": "suicide",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 38\n单词精讲 | 法律法规\nsuicide\n/'su:.ɪ.saɪd/  n.\n自杀\n故意结束自己生命的行为。\n放进句子里\nThe programme focuses on suicide prevention.\n项目聚焦自杀预防。\n常用搭配\nsuicide prevention  自杀预防\na prevention programme  预防项目\nraise awareness  提高认识\n用法提醒\n常见搭配 suicide prevention；可用来介绍公共健康项目。\n雅思应用\n阅读 | 理解公共健康与预防项目\n轮到你了\n用 suicide prevention 写一句项目介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The programme focuses on suicide prevention.",
+    "example_zh": "项目聚焦自杀预防。",
+    "examples": [
+      {
+        "en": "The programme focuses on suicide prevention.",
+        "zh": "项目聚焦自杀预防。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "suicide prevention",
+        "自杀预防"
+      ],
+      [
+        "a prevention programme",
+        "预防项目"
+      ],
+      [
+        "raise awareness",
+        "提高认识"
+      ]
+    ],
+    "notes": "常见搭配 suicide prevention；可用来介绍公共健康项目。",
+    "scene": "Large word and IPA in neutral educational manner. Compassionate public-health adult training on suicide prevention: supportive conversation, accessible help materials, connected community care. NO act, method, location of an act, injury, death imagery or romanticizing. Prevention teaching only, not assumption about learner.",
+    "palette": "舒缓蓝绿与温暖纸色，强调预防和支持。",
+    "ielts": "阅读 | 理解公共健康与预防项目",
+    "practice": "用 suicide prevention 写一句项目介绍。",
+    "answer": "The course includes suicide prevention training.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/suicide"
+    ],
+    "ipa": "/ˈsuː.ɪ.saɪd/",
+    "definition": "故意结束自己生命的行为。",
+    "image": "previews/38.webp"
+  },
+  {
+    "id": "39",
+    "page": 39,
+    "title": "欺骗与欺诈",
+    "kind": "contrast",
+    "targets": [
+      "deceive",
+      "fraud"
+    ],
+    "labels": [
+      {
+        "word": "deceive",
+        "pos": "v.",
+        "zh": "欺骗"
+      },
+      {
+        "word": "fraud",
+        "pos": "n.",
+        "zh": "欺诈"
+      }
+    ],
+    "sources": [
+      {
+        "word": "deceive",
+        "physical_page": 231,
+        "printed_page": 220
+      },
+      {
+        "word": "fraud",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 39\n词义辨析 | 法律法规\n欺骗与欺诈\ndeceive  v.  欺骗\nfraud  n.  欺诈\n放进句子里\nThe workshop explained how fraud can deceive consumers.\n工作坊解释了欺诈如何欺骗消费者。\n用法提醒\ndeceive 是动作；fraud 是欺诈行为或骗局。\n雅思应用\n阅读 | 理解消费者保护题材\n轮到你了\n用 deceive consumers 写一句课程主题。\n第17章 法律法规 · 原创例句与练习 · 非真题\n通过误导信息使人相信不真实的情况\n以获取利益为目的的欺诈行为或骗局\n宣称：高品质、耐用\n实际：很快损坏\n消费者保护课程",
+    "example_en": "The workshop explained how fraud can deceive consumers.",
+    "example_zh": "工作坊解释了欺诈如何欺骗消费者。",
+    "examples": [
+      {
+        "en": "The workshop explained how fraud can deceive consumers.",
+        "zh": "工作坊解释了欺诈如何欺骗消费者。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "deceive 是动作；fraud 是欺诈行为或骗局。",
+    "scene": "Consumer protection class: fictional misleading product claim represented by glossy promise versus damaged item; tutor exposes mismatch to shoppers. deceive label to misleading interaction; fraud bracket to dishonest scheme as concept. No usable scheme instructions or real brands.",
+    "palette": "表象亮橙、核查青蓝与证据暖灰，揭示信息不符。",
+    "ielts": "阅读 | 理解消费者保护题材",
+    "practice": "用 deceive consumers 写一句课程主题。",
+    "answer": "The lesson examines claims that deceive consumers.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/deceive",
+      "https://dictionary.cambridge.org/dictionary/english/fraud"
+    ],
+    "image": "previews/39.webp"
+  },
+  {
+    "id": "40",
+    "page": 40,
+    "title": "作弊与说谎的人",
+    "kind": "scene",
+    "targets": [
+      "cheat",
+      "liar"
+    ],
+    "labels": [
+      {
+        "word": "cheat",
+        "pos": "v.",
+        "zh": "作弊"
+      },
+      {
+        "word": "liar",
+        "pos": "n.",
+        "zh": "说谎者"
+      }
+    ],
+    "sources": [
+      {
+        "word": "cheat",
+        "physical_page": 231,
+        "printed_page": 220
+      },
+      {
+        "word": "liar",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 40\n场景词群 | 法律法规\n作弊与说谎的人\ncheat  v.  作弊\nliar  n.  说谎者\nHe cheated in the game and then lied about it.\n他在游戏里作弊，随后又为此说谎。\n用法提醒\nliar 指说谎的人；lie 的过去式是 lied。\n雅思应用\n口语 Part 2 | 讲述一个虚构故事\n轮到你了\n用 cheat in a game 写一句故事情节。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "He cheated in the game and then lied about it.",
+    "example_zh": "他在游戏里作弊，随后又为此说谎。",
+    "examples": [
+      {
+        "en": "He cheated in the game and then lied about it.",
+        "zh": "他在游戏里作弊，随后又为此说谎。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "liar 指说谎的人；lie 的过去式是 lied。",
+    "scene": "Fictional friendly board game: character secretly moves extra squares then denies it, another player sees actual position; no quoted dialogue needed, crossed thought image shows denial mismatch. cheat leader to unfair move, liar to fictional denier, not real person.",
+    "palette": "桌游蓝橙、真实位置青绿与虚假否认灰紫。",
+    "ielts": "口语 Part 2 | 讲述一个虚构故事",
+    "practice": "用 cheat in a game 写一句故事情节。",
+    "answer": "A character cheated in a game.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/cheat",
+      "https://dictionary.cambridge.org/dictionary/english/liar"
+    ],
+    "image": "previews/40.webp"
+  },
+  {
+    "id": "41",
+    "page": 41,
+    "title": "trap",
+    "kind": "word",
+    "targets": [
+      "trap"
+    ],
+    "labels": [
+      {
+        "word": "trap",
+        "pos": "n.",
+        "zh": "陷阱；圈套"
+      }
+    ],
+    "sources": [
+      {
+        "word": "trap",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 41\n单词精讲 | 法律法规\ntrap\n/træp/  n.\n陷阱；圈套\n引人犯错或陷入困境的圈套。\n放进句子里\nThe lesson explains how to avoid common traps in exams.\n课堂解释了如何避开考试中的常见陷阱。\n常用搭配\navoid a trap  避开陷阱\nfall into a trap  落入圈套\na common trap  常见陷阱\n用法提醒\n此处是比喻用法，指容易让人出错的圈套。\n雅思应用\n阅读 | 识别误导与逻辑陷阱\n轮到你了\n用 avoid common traps 写一句学习建议。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The lesson explains how to avoid common traps in exams.",
+    "example_zh": "课堂解释了如何避开考试中的常见陷阱。",
+    "examples": [
+      {
+        "en": "The lesson explains how to avoid common traps in exams.",
+        "zh": "课堂解释了如何避开考试中的常见陷阱。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "avoid a trap",
+        "避开陷阱"
+      ],
+      [
+        "fall into a trap",
+        "落入圈套"
+      ],
+      [
+        "a common trap",
+        "常见陷阱"
+      ]
+    ],
+    "notes": "此处是比喻用法，指容易让人出错的圈套。",
+    "scene": "Large headword and IPA. Rich illustrated learner route through exam problem garden: misleading shortcut leads into looping dead end, careful route reaches checked solution. Symbolic exam pitfall, no physical harm or trap construction.",
+    "palette": "错误岔路珊瑚橙、正确思路青蓝和书页米白。",
+    "ielts": "阅读 | 识别误导与逻辑陷阱",
+    "practice": "用 avoid common traps 写一句学习建议。",
+    "answer": "Careful reading helps us avoid common traps.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/trap"
+    ],
+    "ipa": "/træp/",
+    "definition": "引人犯错或陷入困境的圈套。",
+    "image": "previews/41.webp"
+  },
+  {
+    "id": "42",
+    "page": 42,
+    "title": "把戏、蒙骗与假扮",
+    "kind": "scene",
+    "targets": [
+      "trick",
+      "fool",
+      "pretend"
+    ],
+    "labels": [
+      {
+        "word": "trick",
+        "pos": "n.",
+        "zh": "把戏"
+      },
+      {
+        "word": "fool",
+        "pos": "v.",
+        "zh": "蒙骗"
+      },
+      {
+        "word": "pretend",
+        "pos": "v.",
+        "zh": "假扮"
+      }
+    ],
+    "sources": [
+      {
+        "word": "trick",
+        "physical_page": 231,
+        "printed_page": 220
+      },
+      {
+        "word": "fool",
+        "physical_page": 231,
+        "printed_page": 220
+      },
+      {
+        "word": "pretend",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 42\n场景词群 | 法律法规\n把戏、蒙骗与假扮\ntrick  n.  把戏\nfool  v.  蒙骗\npretend  v.  假扮\nHe pretended to be a chef and fooled us with a clever trick.\n他假扮厨师，用巧妙把戏骗过了我们。\n用法提醒\npretend to be 表示假扮；fool 在此作动词。\n雅思应用\n口语 Part 2 | 描述一次有趣表演\n轮到你了\n用 pretend to be 写一句表演情节。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "He pretended to be a chef and fooled us with a clever trick.",
+    "example_zh": "他假扮厨师，用巧妙把戏骗过了我们。",
+    "examples": [
+      {
+        "en": "He pretended to be a chef and fooled us with a clever trick.",
+        "zh": "他假扮厨师，用巧妙把戏骗过了我们。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "pretend to be 表示假扮；fool 在此作动词。",
+    "scene": "Harmless theatre rehearsal: actor pretends to be chef with costume, fake cake trick surprises then amuses audience, fool leader to moment of audience believing fake cake. No harmful deception instructions. Three connected actions clearly located.",
+    "palette": "舞台酒红、假蛋糕奶油色与戏服青蓝，表现轻松表演。",
+    "ielts": "口语 Part 2 | 描述一次有趣表演",
+    "practice": "用 pretend to be 写一句表演情节。",
+    "answer": "She pretended to be a detective.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/trick",
+      "https://dictionary.cambridge.org/dictionary/english/fool",
+      "https://dictionary.cambridge.org/dictionary/english/pretend"
+    ],
+    "image": "previews/42.webp"
+  },
+  {
+    "id": "43",
+    "page": 43,
+    "title": "stigma",
+    "kind": "word",
+    "targets": [
+      "stigma"
+    ],
+    "labels": [
+      {
+        "word": "stigma",
+        "pos": "n.",
+        "zh": "污名"
+      }
+    ],
+    "sources": [
+      {
+        "word": "stigma",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 43\n单词精讲 | 法律法规\nstigma\n/'stɪg.mə/  n.\n污名\n附加于某人或某事的不公正负面评价。\n放进句子里\nThe campaign aims to reduce the stigma around seeking help.\n活动旨在减少围绕求助行为的污名。\n常用搭配\nreduce stigma  减少污名\nsocial stigma  社会污名\nthe stigma around seeking help  围绕求助的污名\n用法提醒\nstigma 指社会赋予某事的不公正负面评价。\n雅思应用\n写作 Task 2 | 讨论求助与社会态度\n轮到你了\n用 reduce stigma 写一句项目目标。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The campaign aims to reduce the stigma around seeking help.",
+    "example_zh": "活动旨在减少围绕求助行为的污名。",
+    "examples": [
+      {
+        "en": "The campaign aims to reduce the stigma around seeking help.",
+        "zh": "活动旨在减少围绕求助行为的污名。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "reduce stigma",
+        "减少污名"
+      ],
+      [
+        "social stigma",
+        "社会污名"
+      ],
+      [
+        "the stigma around seeking help",
+        "围绕求助的污名"
+      ]
+    ],
+    "notes": "stigma 指社会赋予某事的不公正负面评价。",
+    "scene": "Large word and IPA. Main community support campaign: unjust social labeling shown as grey unlettered barriers dissolve as people welcome someone seeking help; supportive conversation foreground. No actual slurs, no condition inferred from appearance, no branding or real person.",
+    "palette": "污名壁垒灰紫、接纳与支持青绿，颜色随态度改变。",
+    "ielts": "写作 Task 2 | 讨论求助与社会态度",
+    "practice": "用 reduce stigma 写一句项目目标。",
+    "answer": "The project aims to reduce stigma.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/stigma"
+    ],
+    "ipa": "/ˈstɪɡ.mə/",
+    "definition": "附加于某人或某事的不公正负面评价。",
+    "image": "previews/43.webp"
+  },
+  {
+    "id": "44",
+    "page": 44,
+    "title": "承认错误与重归于好",
+    "kind": "scene",
+    "targets": [
+      "confess",
+      "reconcile"
+    ],
+    "labels": [
+      {
+        "word": "confess",
+        "pos": "v.",
+        "zh": "承认；坦白"
+      },
+      {
+        "word": "reconcile",
+        "pos": "v.",
+        "zh": "使和解"
+      }
+    ],
+    "sources": [
+      {
+        "word": "confess",
+        "physical_page": 231,
+        "printed_page": 220
+      },
+      {
+        "word": "reconcile",
+        "physical_page": 231,
+        "printed_page": 220
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 44\n场景词群 | 法律法规\n承认错误与重归于好\nconfess  v.  承认；坦白\nreconcile  v.  使和解\nShe confessed to breaking the vase, and they were reconciled.\n她承认打碎了花瓶，两人重归于好。\n用法提醒\nconfess to 后可接动名词；reconcile 可表示和解。\n雅思应用\n口语 Part 2 | 讲述化解误会的经历\n轮到你了\n用 confess to doing 写一句承认错误。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "She confessed to breaking the vase, and they were reconciled.",
+    "example_zh": "她承认打碎了花瓶，两人重归于好。",
+    "examples": [
+      {
+        "en": "She confessed to breaking the vase, and they were reconciled.",
+        "zh": "她承认打碎了花瓶，两人重归于好。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "confess to 后可接动名词；reconcile 可表示和解。",
+    "scene": "Two connected moments in same living room: friend admits accidentally breaking vase, then both repair it and reconcile with warm gesture. confess leader to honest admission, reconcile to restored relationship, no legal guilt claim.",
+    "palette": "坦白暖赭、修复柔绿，破裂与和好有明确前后关系。",
+    "ielts": "口语 Part 2 | 讲述化解误会的经历",
+    "practice": "用 confess to doing 写一句承认错误。",
+    "answer": "She confessed to losing the key.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/confess",
+      "https://dictionary.cambridge.org/dictionary/english/reconcile"
+    ],
+    "image": "previews/44.webp"
+  },
+  {
+    "id": "45",
+    "page": 45,
+    "title": "符合要求与服从指令",
+    "kind": "contrast",
+    "targets": [
+      "conform",
+      "obey"
+    ],
+    "labels": [
+      {
+        "word": "conform",
+        "pos": "v.",
+        "zh": "符合；遵从"
+      },
+      {
+        "word": "obey",
+        "pos": "v.",
+        "zh": "服从；遵守"
+      }
+    ],
+    "sources": [
+      {
+        "word": "conform",
+        "physical_page": 231,
+        "printed_page": 220
+      },
+      {
+        "word": "obey",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 45\n词义辨析 | 法律法规\n符合要求与服从指令\nconform  v.  符合；遵从\nobey  v.  服从；遵守\n放进句子里\nThe design conforms to the requirements, and trainees obey the safety rules.\n设计符合要求，学员遵守安全规定。\n用法提醒\nconform to 强调符合；obey 后直接接规则或指令。\n雅思应用\n阅读 | 区分要求与遵守的搭配\n轮到你了\n用 conform to 写一句产品要求。\n第17章 法律法规 · 原创例句与练习 · 非真题\n安全指令：佩戴护目镜并按步骤操作。\n设计要求\n尺寸要求\n功能要求\n材料要求",
+    "example_en": "The design conforms to the requirements, and trainees obey the safety rules.",
+    "example_zh": "设计符合要求，学员遵守安全规定。",
+    "examples": [
+      {
+        "en": "The design conforms to the requirements, and trainees obey the safety rules.",
+        "zh": "设计符合要求，学员遵守安全规定。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "conform to 强调符合；obey 后直接接规则或指令。",
+    "scene": "Workshop: completed model checked against agreed design requirements shows conform; trainee follows instructor’s clear safety instruction shows obey. Both compliance, no false exclusive categories, no identity conformity or authoritarian scene.",
+    "palette": "规格检查青绿、口头指导靛蓝与工作台暖木。",
+    "ielts": "阅读 | 区分要求与遵守的搭配",
+    "practice": "用 conform to 写一句产品要求。",
+    "answer": "The design conforms to the standard.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/conform",
+      "https://dictionary.cambridge.org/dictionary/english/obey"
+    ],
+    "image": "previews/45.webp"
+  },
+  {
+    "id": "46",
+    "page": 46,
+    "title": "succumb",
+    "kind": "word",
+    "targets": [
+      "succumb"
+    ],
+    "labels": [
+      {
+        "word": "succumb",
+        "pos": "v.",
+        "zh": "屈服；未能抵抗"
+      }
+    ],
+    "sources": [
+      {
+        "word": "succumb",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 46\n单词精讲 | 法律法规\nsuccumb\n/sə'kʌm/  v.\n屈服；未能抵抗\n未能抵抗某种诱惑、压力或力量。\n放进句子里\nI finally succumbed to the temptation of a slice of cake.\n我最终没能抵挡住一块蛋糕的诱惑。\n常用搭配\nsuccumb to temptation  抵挡不住诱惑\nsuccumb to pressure  屈服于压力\nresist temptation  抵制诱惑\n用法提醒\n常见搭配 succumb to temptation。\n雅思应用\n口语 Part 2 | 描述一次小小的冲动选择\n轮到你了\n用 succumb to temptation 写一句经历。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "I finally succumbed to the temptation of a slice of cake.",
+    "example_zh": "我最终没能抵挡住一块蛋糕的诱惑。",
+    "examples": [
+      {
+        "en": "I finally succumbed to the temptation of a slice of cake.",
+        "zh": "我最终没能抵挡住一块蛋糕的诱惑。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "succumb to temptation",
+        "抵挡不住诱惑"
+      ],
+      [
+        "succumb to pressure",
+        "屈服于压力"
+      ],
+      [
+        "resist temptation",
+        "抵制诱惑"
+      ]
+    ],
+    "notes": "常见搭配 succumb to temptation。",
+    "scene": "Large word and IPA. Main warm cafe scene: adult initially hesitates over a tempting slice of cake, then finally chooses it; two gentle same-person moments connected by curved arrow, temptation and giving-in clear. No illness or dangerous substance.",
+    "palette": "蛋糕奶油、诱惑草莓红和咖啡暖棕，呈现未能抵抗。",
+    "ielts": "口语 Part 2 | 描述一次小小的冲动选择",
+    "practice": "用 succumb to temptation 写一句经历。",
+    "answer": "I succumbed to temptation and bought the cake.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/succumb"
+    ],
+    "ipa": "/səˈkʌm/",
+    "definition": "未能抵抗某种诱惑、压力或力量。",
+    "image": "previews/46.webp"
+  },
+  {
+    "id": "47",
+    "page": 47,
+    "title": "抵押贷款与所有权",
+    "kind": "contrast",
+    "targets": [
+      "mortgage",
+      "ownership"
+    ],
+    "labels": [
+      {
+        "word": "mortgage",
+        "pos": "n.",
+        "zh": "抵押贷款"
+      },
+      {
+        "word": "ownership",
+        "pos": "n.",
+        "zh": "所有权"
+      }
+    ],
+    "sources": [
+      {
+        "word": "mortgage",
+        "physical_page": 232,
+        "printed_page": 221
+      },
+      {
+        "word": "ownership",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 47\n词义辨析 | 法律法规\n抵押贷款与所有权\nmortgage  n.  抵押贷款\nownership  n.  所有权\n放进句子里\nThey discussed the mortgage and the ownership of the house.\n他们讨论了房屋的抵押贷款与所有权。\n用法提醒\nmortgage 指以房产等作担保的贷款，不等同于 ownership。\n雅思应用\n阅读 | 理解住房话题中的词义\n轮到你了\n用 ownership 写一句讨论主题。\n第17章 法律法规 · 原创例句与练习 · 非真题\nMortgage (Secured Loan)\nRepayment\nOwnership Document",
+    "example_en": "They discussed the mortgage and the ownership of the house.",
+    "example_zh": "他们讨论了房屋的抵押贷款与所有权。",
+    "examples": [
+      {
+        "en": "They discussed the mortgage and the ownership of the house.",
+        "zh": "他们讨论了房屋的抵押贷款与所有权。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "mortgage 指以房产等作担保的贷款，不等同于 ownership。",
+    "scene": "Financial vocabulary classroom: house model with secured-loan document and repayment calendar illustrates mortgage; ownership leader points to relationship between owner and house represented by keys and ownership document. No automatic bank-ownership claim, no real rates or advice.",
+    "palette": "房屋暖砖、贷款青蓝与产权文件赭金。",
+    "ielts": "阅读 | 理解住房话题中的词义",
+    "practice": "用 ownership 写一句讨论主题。",
+    "answer": "The article discusses home ownership.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/mortgage",
+      "https://dictionary.cambridge.org/dictionary/english/ownership"
+    ],
+    "image": "previews/47.webp"
+  },
+  {
+    "id": "48",
+    "page": 48,
+    "title": "copyright",
+    "kind": "word",
+    "targets": [
+      "copyright"
+    ],
+    "labels": [
+      {
+        "word": "copyright",
+        "pos": "n.",
+        "zh": "版权"
+      }
+    ],
+    "sources": [
+      {
+        "word": "copyright",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 48\n单词精讲 | 法律法规\ncopyright\n/'kɒp.i.raɪt/  n.\n版权\n创作者对作品复制、出版等享有的法律权利。\n放进句子里\nThe photographer discussed copyright in the workshop.\n摄影师在工作坊中讨论了版权。\n常用搭配\ncopyright protection  版权保护\nthe copyright owner  版权所有者\ninfringe copyright  侵犯版权\n用法提醒\n常用搭配 copyright protection；不等于“可以随意复制”。\n雅思应用\n写作 Task 2 | 讨论创作者与作品使用\n轮到你了\n用 copyright protection 写一句话题介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The photographer discussed copyright in the workshop.",
+    "example_zh": "摄影师在工作坊中讨论了版权。",
+    "examples": [
+      {
+        "en": "The photographer discussed copyright in the workshop.",
+        "zh": "摄影师在工作坊中讨论了版权。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "copyright protection",
+        "版权保护"
+      ],
+      [
+        "the copyright owner",
+        "版权所有者"
+      ],
+      [
+        "infringe copyright",
+        "侵犯版权"
+      ]
+    ],
+    "notes": "常用搭配 copyright protection；不等于“可以随意复制”。",
+    "scene": "Large word and IPA. Photographer creator with original photo on desk and same work shown in book with generic copyright symbol. Arrows connect creator to control of copying; no country law, registration requirement or policy claim.",
+    "palette": "照片海蓝、创作者工作台木色和版权标志紫色。",
+    "ielts": "写作 Task 2 | 讨论创作者与作品使用",
+    "practice": "用 copyright protection 写一句话题介绍。",
+    "answer": "The lesson discusses copyright protection.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/copyright"
+    ],
+    "ipa": "/ˈkɒp.i.raɪt/",
+    "definition": "创作者对作品复制、出版等享有的法律权利。",
+    "image": "previews/48.webp"
+  },
+  {
+    "id": "49",
+    "page": 49,
+    "title": "accredit",
+    "kind": "word",
+    "targets": [
+      "accredit"
+    ],
+    "labels": [
+      {
+        "word": "accredit",
+        "pos": "v.",
+        "zh": "正式认可；授予资格"
+      }
+    ],
+    "sources": [
+      {
+        "word": "accredit",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 49\n单词精讲 | 法律法规\naccredit\n/ə'kred.ɪt/  v.\n正式认可；授予资格\n正式认可某机构或课程符合一定要求。\n放进句子里\nThe agency accredits training centres.\n该机构对培训中心进行资质认证。\n常用搭配\naccredit a course  认证课程\nan accredited institution  获认证机构\naccreditation  认证\n用法提醒\n此处指正式认可机构或课程，不宜机械译作“归功于”。\n雅思应用\n阅读 | 理解教育资质与认证\n轮到你了\n用 accredit 写一句机构职责。\n第17章 法律法规 · 原创例句与练习 · 非真题\n培训中心\n审核机构\n资质认证书",
+    "example_en": "The agency accredits training centres.",
+    "example_zh": "该机构对培训中心进行资质认证。",
+    "examples": [
+      {
+        "en": "The agency accredits training centres.",
+        "zh": "该机构对培训中心进行资质认证。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "accredit a course",
+        "认证课程"
+      ],
+      [
+        "an accredited institution",
+        "获认证机构"
+      ],
+      [
+        "accreditation",
+        "认证"
+      ]
+    ],
+    "notes": "此处指正式认可机构或课程，不宜机械译作“归功于”。",
+    "scene": "Large word and IPA. Fictional accreditation agency reviews a training centre’s teaching and equipment then issues recognition certificate, clear inspection-to-recognition connection. No real institution accreditation claim or historical invention attribution.",
+    "palette": "培训青绿、审核深蓝与认可证书金色。",
+    "ielts": "阅读 | 理解教育资质与认证",
+    "practice": "用 accredit 写一句机构职责。",
+    "answer": "The organisation accredits training programmes.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/accredit"
+    ],
+    "ipa": "/əˈkred.ɪt/",
+    "definition": "正式认可某机构或课程符合一定要求。",
+    "image": "previews/49.webp"
+  },
+  {
+    "id": "50",
+    "page": 50,
+    "title": "使用权限与特殊待遇",
+    "kind": "scene",
+    "targets": [
+      "privilege",
+      "access"
+    ],
+    "labels": [
+      {
+        "word": "privilege",
+        "pos": "n.",
+        "zh": "特权；特殊待遇"
+      },
+      {
+        "word": "access",
+        "pos": "n.",
+        "zh": "使用权；进入权"
+      }
+    ],
+    "sources": [
+      {
+        "word": "privilege",
+        "physical_page": 232,
+        "printed_page": 221
+      },
+      {
+        "word": "access",
+        "physical_page": 232,
+        "printed_page": 221
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 50\n场景词群 | 法律法规\n使用权限与特殊待遇\nprivilege  n.  特权；特殊待遇\naccess  n.  使用权；进入权\nAccess to the archive is a privilege.\n进入该档案室是一种特殊待遇。\n用法提醒\naccess 常接 to；privilege 强调特殊权利或待遇。\n雅思应用\n阅读 | 理解设施的使用权限\n轮到你了\n用 access to 写一句设施介绍。\n第17章 法律法规 · 原创例句与练习 · 非真题\n公共阅览室\n珍本档案室（需预约）\n预约许可",
+    "example_en": "Access to the archive is a privilege.",
+    "example_zh": "进入该档案室是一种特殊待遇。",
+    "examples": [
+      {
+        "en": "Access to the archive is a privilege.",
+        "zh": "进入该档案室是一种特殊待遇。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "access 常接 to；privilege 强调特殊权利或待遇。",
+    "scene": "Archive library: public reading-room access at open entrance; special archive appointment pass as privilege allows supervised viewing of rare book in separate room. Fictional venue only, no claim about real legal rights.",
+    "palette": "公共阅读柔绿、珍本档案深紫和预约许可金色。",
+    "ielts": "阅读 | 理解设施的使用权限",
+    "practice": "用 access to 写一句设施介绍。",
+    "answer": "Students have access to the library.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/privilege",
+      "https://dictionary.cambridge.org/dictionary/english/access"
+    ],
+    "image": "previews/50.webp"
+  },
+  {
+    "id": "51",
+    "page": 51,
+    "title": "anonymous",
+    "kind": "word",
+    "targets": [
+      "anonymous"
+    ],
+    "labels": [
+      {
+        "word": "anonymous",
+        "pos": "adj.",
+        "zh": "匿名的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "anonymous",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 51\n单词精讲 | 法律法规\nanonymous\n/ə'nɒn.ɪ.məs/  adj.\n匿名的\n姓名或身份未被公开的。\n放进句子里\nThe library received an anonymous donation.\n图书馆收到了一笔匿名捐赠。\n常用搭配\nan anonymous donation  匿名捐赠\nan anonymous donor  匿名捐赠者\nremain anonymous  保持匿名\n用法提醒\nanonymous 强调身份未公开，不等于 false。\n雅思应用\n阅读 | 理解匿名来源的信息\n轮到你了\n用 an anonymous donation 写一句公益消息。\n第17章 法律法规 · 原创例句与练习 · 非真题\n寄件人：\n捐赠图书",
+    "example_en": "The library received an anonymous donation.",
+    "example_zh": "图书馆收到了一笔匿名捐赠。",
+    "examples": [
+      {
+        "en": "The library received an anonymous donation.",
+        "zh": "图书馆收到了一笔匿名捐赠。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "an anonymous donation",
+        "匿名捐赠"
+      ],
+      [
+        "an anonymous donor",
+        "匿名捐赠者"
+      ],
+      [
+        "remain anonymous",
+        "保持匿名"
+      ]
+    ],
+    "notes": "anonymous 强调身份未公开，不等于 false。",
+    "scene": "Large word and IPA. Library receives unsigned donation envelope beside gifted books, recipient checks blank sender area while identity deliberately undisclosed. Do not show suspicious criminal disguise; anonymous means no name, not guilt.",
+    "palette": "书本温暖多彩、信封米白与身份空白淡蓝。",
+    "ielts": "阅读 | 理解匿名来源的信息",
+    "practice": "用 an anonymous donation 写一句公益消息。",
+    "answer": "The museum received an anonymous donation.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/anonymous"
+    ],
+    "ipa": "/əˈnɒn.ɪ.məs/",
+    "definition": "姓名或身份未被公开的。",
+    "image": "previews/51.webp"
+  },
+  {
+    "id": "52",
+    "page": 52,
+    "title": "虚假与真实",
+    "kind": "contrast",
+    "targets": [
+      "false",
+      "genuine"
+    ],
+    "labels": [
+      {
+        "word": "false",
+        "pos": "adj.",
+        "zh": "虚假的；错误的"
+      },
+      {
+        "word": "genuine",
+        "pos": "adj.",
+        "zh": "真实的；非伪造的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "false",
+        "physical_page": 233,
+        "printed_page": 222
+      },
+      {
+        "word": "genuine",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 52\n词义辨析 | 法律法规\n虚假与真实\nfalse  adj.  虚假的；错误的\ngenuine  adj.  真实的；非伪造的\nThe curator compared a false certificate with a genuine one.\n策展人将一份假证书与一份真证书作了比较。\n用法提醒\nfalse 也可表示错误的；genuine 强调真实或非伪造。\n雅思应用\n阅读 | 识别真实性相关描述\n轮到你了\n用 genuine 写一句核查结果。\n第17章 法律法规 · 原创例句与练习\n核查不符：虚假\n核查匹配：真实\n档案记录",
+    "example_en": "The curator compared a false certificate with a genuine one.",
+    "example_zh": "策展人将一份假证书与一份真证书作了比较。",
+    "examples": [
+      {
+        "en": "The curator compared a false certificate with a genuine one.",
+        "zh": "策展人将一份假证书与一份真证书作了比较。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "false 也可表示错误的；genuine 强调真实或非伪造。",
+    "scene": "Museum curator compares fictional certificates against records: false certificate fails verification, genuine certificate matches trusted archive. No forgery techniques, protected marks, readable fake official details or universal legal claim.",
+    "palette": "虚假核对珊瑚红、真实匹配青绿与档案暖纸。",
+    "ielts": "阅读 | 识别真实性相关描述",
+    "practice": "用 genuine 写一句核查结果。",
+    "answer": "The expert confirmed that the painting was genuine.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/false",
+      "https://dictionary.cambridge.org/dictionary/english/genuine"
+    ],
+    "image": "previews/52.webp"
+  },
+  {
+    "id": "53",
+    "page": 53,
+    "title": "操作步骤与日常惯例",
+    "kind": "contrast",
+    "targets": [
+      "procedure",
+      "routine"
+    ],
+    "labels": [
+      {
+        "word": "procedure",
+        "pos": "n.",
+        "zh": "程序；步骤"
+      },
+      {
+        "word": "routine",
+        "pos": "n.",
+        "zh": "惯例；常规"
+      }
+    ],
+    "sources": [
+      {
+        "word": "procedure",
+        "physical_page": 233,
+        "printed_page": 222
+      },
+      {
+        "word": "routine",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 53\n词义辨析 | 法律法规\n操作步骤与日常惯例\nprocedure  n.  程序；步骤\nroutine  n.  惯例；常规\n放进句子里\nThe new procedure became part of our daily routine.\n新程序成了我们日常常规的一部分。\n用法提醒\nprocedure 强调步骤；routine 强调惯常重复。\n雅思应用\n听力 Part 3 | 听懂流程与日常安排\n轮到你了\n用 daily routine 写一句学习习惯。\n第17章 法律法规 · 原创例句与练习 · 非真题\n图书馆借还处\n日常工作安排\nMon Tue Wed Thu Fri\n1 扫描图书\n2 办理归还\n3 放回书架\n归还完成",
+    "example_en": "The new procedure became part of our daily routine.",
+    "example_zh": "新程序成了我们日常常规的一部分。",
+    "examples": [
+      {
+        "en": "The new procedure became part of our daily routine.",
+        "zh": "新程序成了我们日常常规的一部分。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "procedure 强调步骤；routine 强调惯常重复。",
+    "scene": "Library checkout desk: ordered sequence of scanning and returning book shows procedure, daily repeating calendar connects same desk work across days shows routine. One real main setting with embedded diagram, no duplicate glossary.",
+    "palette": "步骤青蓝、重复日历柔绿和图书馆暖木。",
+    "ielts": "听力 Part 3 | 听懂流程与日常安排",
+    "practice": "用 daily routine 写一句学习习惯。",
+    "answer": "Reading is part of my daily routine.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/procedure",
+      "https://dictionary.cambridge.org/dictionary/english/routine"
+    ],
+    "image": "previews/53.webp"
+  },
+  {
+    "id": "54",
+    "page": 54,
+    "title": "consequence",
+    "kind": "word",
+    "targets": [
+      "consequence"
+    ],
+    "labels": [
+      {
+        "word": "consequence",
+        "pos": "n.",
+        "zh": "后果"
+      }
+    ],
+    "sources": [
+      {
+        "word": "consequence",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 54\n单词精讲 | 法律法规\nconsequence\n/'kɒn.sɪ.kwəns/  n.\n后果\n某种行为或事件所产生的结果。\n放进句子里\nThe wet books were a consequence of the spilled water.\n书本受潮是洒水造成的后果。\n常用搭配\na consequence of  ……的后果\nserious consequences  严重后果\nas a consequence  因此\n用法提醒\nconsequence 常接 of，表示由某事导致的结果。\n雅思应用\n写作 Task 2 | 表达原因与后果\n轮到你了\n用 a consequence of 写一句因果关系。\n第17章 法律法规 · 原创例句与练习 · 非真题",
+    "example_en": "The wet books were a consequence of the spilled water.",
+    "example_zh": "书本受潮是洒水造成的后果。",
+    "examples": [
+      {
+        "en": "The wet books were a consequence of the spilled water.",
+        "zh": "书本受潮是洒水造成的后果。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a consequence of",
+        "……的后果"
+      ],
+      [
+        "serious consequences",
+        "严重后果"
+      ],
+      [
+        "as a consequence",
+        "因此"
+      ]
+    ],
+    "notes": "consequence 常接 of，表示由某事导致的结果。",
+    "scene": "Large headword and IPA. Clear rich cause-effect scene in library: accidentally spilled water spreads toward books which become damp, adult then moves books to dry area. Gentle arrow from spill to damp pages, not reversed; no actual policy causal statistics.",
+    "palette": "水流青蓝、湿页灰蓝与暖木桌，表现行为后果。",
+    "ielts": "写作 Task 2 | 表达原因与后果",
+    "practice": "用 a consequence of 写一句因果关系。",
+    "answer": "The delay was a consequence of poor planning.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/consequence"
+    ],
+    "ipa": "/ˈkɒn.sɪ.kwəns/",
+    "definition": "某种行为或事件所产生的结果。",
+    "image": "previews/54.webp"
+  },
+  {
+    "id": "55",
+    "page": 55,
+    "title": "要求、请求与需要",
+    "kind": "contrast",
+    "targets": [
+      "demand",
+      "request",
+      "require"
+    ],
+    "labels": [
+      {
+        "word": "demand",
+        "pos": "v.",
+        "zh": "强烈要求"
+      },
+      {
+        "word": "request",
+        "pos": "v.",
+        "zh": "请求"
+      },
+      {
+        "word": "require",
+        "pos": "v.",
+        "zh": "需要；要求"
+      }
+    ],
+    "sources": [
+      {
+        "word": "demand",
+        "physical_page": 233,
+        "printed_page": 222
+      },
+      {
+        "word": "request",
+        "physical_page": 233,
+        "printed_page": 222
+      },
+      {
+        "word": "require",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 55\n词义辨析 | 法律法规\n要求、请求与需要\ndemand  v.  强烈要求\nrequest  v.  请求\nrequire  v.  需要；要求\n放进句子里\nThe student requested a copy; the process required identification.\n学生请求一份副本；该流程需要身份证明。\n用法提醒\ndemand 语气较强；request 较正式；require 指需要或规定。\n雅思应用\n听力 Part 1 | 区分请求与办理要求\n轮到你了\n用 request a copy 写一句办事请求。\n第17章 法律法规 · 原创例句与练习 · 非真题\nCourse Office\nEnrollment",
+    "example_en": "The student requested a copy; the process required identification.",
+    "example_zh": "学生请求一份副本；该流程需要身份证明。",
+    "examples": [
+      {
+        "en": "The student requested a copy; the process required identification.",
+        "zh": "学生请求一份副本；该流程需要身份证明。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "demand 语气较强；request 较正式；require 指需要或规定。",
+    "scene": "Fictional course office: upset participant demands explanation at service desk; calm student politely requests document; process requires identification illustrated by ID icon linked to enrollment. Three separate contexts in one service hall, no real legal requirement.",
+    "palette": "强烈要求橙红、礼貌请求青绿、必要条件深蓝。",
+    "ielts": "听力 Part 1 | 区分请求与办理要求",
+    "practice": "用 request a copy 写一句办事请求。",
+    "answer": "I would like to request a copy of the form.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/demand",
+      "https://dictionary.cambridge.org/dictionary/english/request",
+      "https://dictionary.cambridge.org/dictionary/english/require"
+    ],
+    "image": "previews/55.webp"
+  },
+  {
+    "id": "56",
+    "page": 56,
+    "title": "petition",
+    "kind": "word",
+    "targets": [
+      "petition"
+    ],
+    "labels": [
+      {
+        "word": "petition",
+        "pos": "n.",
+        "zh": "请愿书"
+      }
+    ],
+    "sources": [
+      {
+        "word": "petition",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 56\n单词精讲 | 法律法规\npetition\n/pə'tɪʃ.ən/  n.\n请愿书\n由多人签名、正式提出请求的文件。\n放进句子里\nResidents signed a petition for longer library opening hours.\n居民签署请愿书，希望延长图书馆开放时间。\n常用搭配\nsign a petition  签署请愿书\na petition for  争取……的请愿书\nsubmit a petition  递交请愿书\n用法提醒\n常用搭配 sign a petition。\n雅思应用\n阅读 | 理解社区意见的表达\n轮到你了\n用 sign a petition 写一句社区活动。\n第17章 法律法规 · 原创例句与练习 · 非真题\nLibrary\nPetition",
+    "example_en": "Residents signed a petition for longer library opening hours.",
+    "example_zh": "居民签署请愿书，希望延长图书馆开放时间。",
+    "examples": [
+      {
+        "en": "Residents signed a petition for longer library opening hours.",
+        "zh": "居民签署请愿书，希望延长图书馆开放时间。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "sign a petition",
+        "签署请愿书"
+      ],
+      [
+        "a petition for",
+        "争取……的请愿书"
+      ],
+      [
+        "submit a petition",
+        "递交请愿书"
+      ]
+    ],
+    "notes": "常用搭配 sign a petition。",
+    "scene": "Large word and IPA. Fictional neighbourhood residents sign a polite petition for longer library opening hours; table with signature lines and library exterior, no real campaign targets or personal names, no extra slogans.",
+    "palette": "社区青绿、签名纸米白与图书馆暖赭。",
+    "ielts": "阅读 | 理解社区意见的表达",
+    "practice": "用 sign a petition 写一句社区活动。",
+    "answer": "Neighbours signed a petition for a reading room.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/petition"
+    ],
+    "ipa": "/pəˈtɪʃ.ən/",
+    "definition": "由多人签名、正式提出请求的文件。",
+    "image": "previews/56.webp"
+  },
+  {
+    "id": "57",
+    "page": 57,
+    "title": "下达指令与给予指导",
+    "kind": "contrast",
+    "targets": [
+      "command",
+      "instruct"
+    ],
+    "labels": [
+      {
+        "word": "command",
+        "pos": "n.",
+        "zh": "命令"
+      },
+      {
+        "word": "instruct",
+        "pos": "v.",
+        "zh": "指导；指示"
+      }
+    ],
+    "sources": [
+      {
+        "word": "command",
+        "physical_page": 233,
+        "printed_page": 222
+      },
+      {
+        "word": "instruct",
+        "physical_page": 233,
+        "printed_page": 222
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 57\n词义辨析 | 法律法规\n下达指令与给予指导\ncommand  n.  命令\ninstruct  v.  指导；指示\nThe director instructed the cast before giving a command.\n导演先指导演员，随后下达指令。\n用法提醒\ninstruct 可接 someone to do；command 此处为名词。\n雅思应用\n听力 Part 3 | 听懂活动中的指导\n轮到你了\n用 instruct someone to 写一句排练安排。\n第17章 法律法规 · 原创例句与练习 · 非真题\n指导演员站位（解释位置与关系）\n下达指令，开始排练",
+    "example_en": "The director instructed the cast before giving a command.",
+    "example_zh": "导演先指导演员，随后下达指令。",
+    "examples": [
+      {
+        "en": "The director instructed the cast before giving a command.",
+        "zh": "导演先指导演员，随后下达指令。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "instruct 可接 someone to do；command 此处为名词。",
+    "scene": "Theatre rehearsal: director instructs cast by explaining positions before scene, then gives a clear command with arm gesture to begin. Non-military, safe action; labels to explanation action and command moment.",
+    "palette": "戏剧酒红、指导青蓝与舞台暖金。",
+    "ielts": "听力 Part 3 | 听懂活动中的指导",
+    "practice": "用 instruct someone to 写一句排练安排。",
+    "answer": "The director instructed the actors to wait.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/command",
+      "https://dictionary.cambridge.org/dictionary/english/instruct"
+    ],
+    "image": "previews/57.webp"
+  }
+]
