@@ -1,0 +1,5766 @@
+[
+  {
+    "id": "01",
+    "page": 1,
+    "title": "冲突、战斗与战役",
+    "kind": "scene",
+    "targets": [
+      "conflict",
+      "battle",
+      "campaign"
+    ],
+    "labels": [
+      {
+        "word": "conflict",
+        "pos": "n.",
+        "zh": "冲突"
+      },
+      {
+        "word": "battle",
+        "pos": "n.",
+        "zh": "战斗"
+      },
+      {
+        "word": "campaign",
+        "pos": "n.",
+        "zh": "战役"
+      }
+    ],
+    "sources": [
+      {
+        "word": "conflict",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "battle",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "campaign",
+        "physical_page": 235,
+        "printed_page": 224
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 01\n场景词群 | 沙场争锋\n冲突、战斗与战役\nconflict  n.  冲突\nbattle  n.  战斗\ncampaign  n.  战役\n放进句子里\nThe exhibition traces a conflict through several campaigns and battles.\n展览通过几场战役与战斗梳理了一场冲突。\n用法提醒\ncampaign 也可指为特定目标组织的一系列活动。\n雅思应用\n阅读 | 理解历史事件的范围\n轮到你了\n用 conflict 写一句历史展览介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\ncampaign  n. 战役",
+    "example_en": "The exhibition traces a conflict through several campaigns and battles.",
+    "example_zh": "展览通过几场战役与战斗梳理了一场冲突。",
+    "examples": [
+      {
+        "en": "The exhibition traces a conflict through several campaigns and battles.",
+        "zh": "展览通过几场战役与战斗梳理了一场冲突。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "campaign 也可指为特定目标组织的一系列活动。",
+    "scene": "History museum with fictional non-operational illustrated timeline: whole conflict brackets a long disagreement between two imaginary sides, a campaign brackets connected historical events, battle points to a distant non-graphic battle vignette within it. No real maps, tactical routes, flags, named wars or weapons operation. Labels identify levels, not a universal rigid hierarchy.",
+    "palette": "历史纸赭、冲突灰蓝与战役暗红，串起不同范围的事件。",
+    "ielts": "阅读 | 理解历史事件的范围",
+    "practice": "用 conflict 写一句历史展览介绍。",
+    "answer": "The exhibition explores a long conflict.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/conflict",
+      "https://dictionary.cambridge.org/dictionary/english/battle",
+      "https://dictionary.cambridge.org/dictionary/english/campaign"
+    ],
+    "image": "previews/01.webp"
+  },
+  {
+    "id": "02",
+    "page": 2,
+    "title": "暴力与攻击行为",
+    "kind": "contrast",
+    "targets": [
+      "violence",
+      "attack",
+      "assault"
+    ],
+    "labels": [
+      {
+        "word": "violence",
+        "pos": "n.",
+        "zh": "暴力"
+      },
+      {
+        "word": "attack",
+        "pos": "n.",
+        "zh": "攻击"
+      },
+      {
+        "word": "assault",
+        "pos": "n.",
+        "zh": "人身侵犯"
+      }
+    ],
+    "sources": [
+      {
+        "word": "violence",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "attack",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "assault",
+        "physical_page": 240,
+        "printed_page": 229
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 02\n词义辨析 | 沙场争锋\n暴力与攻击行为\nviolence  n.  暴力\nattack  n.  攻击\nassault  n.  人身侵犯\n放进句子里\nThe lesson examined violence and different forms of attack.\n课堂分析了暴力与不同形式的攻击。\n用法提醒\nassault 常涉及人身攻击；词义与具体法律定义需区分。\n雅思应用\n阅读 | 准确理解冲突报道\n轮到你了\n用 violence 写一句课程主题。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The lesson examined violence and different forms of attack.",
+    "example_zh": "课堂分析了暴力与不同形式的攻击。",
+    "examples": [
+      {
+        "en": "The lesson examined violence and different forms of attack.",
+        "zh": "课堂分析了暴力与不同形式的攻击。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "assault 常涉及人身攻击；词义与具体法律定义需区分。",
+    "scene": "Civic classroom studies three fictional illustrated cases: damaged property from a violent disturbance; an attack represented by forceful hostile movement in a stage illustration; physical assault represented by a mild shove between fully clothed adults, frozen as a report vignette. No injuries, blood, weapons or instructional detail. violence brackets violent behaviour, attack action, assault physical contact. Not a claim about any legal jurisdiction.",
+    "palette": "冲突橙红、报告青蓝，区分行为概念而不渲染伤害。",
+    "ielts": "阅读 | 准确理解冲突报道",
+    "practice": "用 violence 写一句课程主题。",
+    "answer": "The course examines the causes of violence.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/violence",
+      "https://dictionary.cambridge.org/dictionary/english/attack",
+      "https://dictionary.cambridge.org/dictionary/english/assault"
+    ],
+    "image": "previews/02.webp"
+  },
+  {
+    "id": "03",
+    "page": 3,
+    "title": "面对挑战并克服困难",
+    "kind": "scene",
+    "targets": [
+      "struggle",
+      "challenge",
+      "conquer"
+    ],
+    "labels": [
+      {
+        "word": "struggle",
+        "pos": "v.",
+        "zh": "艰难努力"
+      },
+      {
+        "word": "challenge",
+        "pos": "n.",
+        "zh": "挑战"
+      },
+      {
+        "word": "conquer",
+        "pos": "v.",
+        "zh": "克服"
+      }
+    ],
+    "sources": [
+      {
+        "word": "struggle",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "challenge",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "conquer",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 03\n场景词群 | 沙场争锋\n面对挑战并克服困难\nstruggle  v.  艰难努力\nchallenge  n.  挑战\nconquer  v.  克服\n放进句子里\nShe struggled at first but conquered the challenge.\n她起初很吃力，但最终克服了挑战。\n用法提醒\nstruggle to do 表示艰难努力；conquer 可指克服困难。\n雅思应用\n口语 Part 2 | 描述克服困难的经历\n轮到你了\n用 struggle to 写一句学习经历。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "She struggled at first but conquered the challenge.",
+    "example_zh": "她起初很吃力，但最终克服了挑战。",
+    "examples": [
+      {
+        "en": "She struggled at first but conquered the challenge.",
+        "zh": "她起初很吃力，但最终克服了挑战。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "struggle to do 表示艰难努力；conquer 可指克服困难。",
+    "scene": "A climber on a modest safe climbing wall in a supervised gym: first struggling with a difficult section, challenge brackets that section, later reaching top with safe belay and conquering difficulty. Clear before/after success, no dangerous cliff or technique instructions.",
+    "palette": "攀岩墙暖橙、努力靛蓝和完成后的明亮绿。",
+    "ielts": "口语 Part 2 | 描述克服困难的经历",
+    "practice": "用 struggle to 写一句学习经历。",
+    "answer": "I struggled to understand the text at first.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/struggle",
+      "https://dictionary.cambridge.org/dictionary/english/challenge",
+      "https://dictionary.cambridge.org/dictionary/english/conquer"
+    ],
+    "image": "previews/03.webp"
+  },
+  {
+    "id": "04",
+    "page": 4,
+    "title": "enormity",
+    "kind": "word",
+    "targets": [
+      "enormity"
+    ],
+    "labels": [
+      {
+        "word": "enormity",
+        "pos": "n.",
+        "zh": "巨大；严重性"
+      }
+    ],
+    "sources": [
+      {
+        "word": "enormity",
+        "physical_page": 235,
+        "printed_page": 224
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 04\n单词精讲 | 沙场争锋\nenormity\n/ɪ'nɔ:.mə.ti/  n.\n巨大；严重性\n极大的规模、重要性或严重程度。\n放进句子里\nThe volunteers began to understand the enormity of the task.\n志愿者开始理解这项任务的艰巨程度。\n常用搭配\nthe enormity of the task  任务的艰巨程度\nthe enormity of the problem  问题的严重程度\nunderstand the enormity  理解其巨大程度\n用法提醒\n可指巨大程度，也可指极端邪恶的行为或性质。\n雅思应用\n写作 Task 2 | 表达问题的规模\n轮到你了\n用 the enormity of the task 写一句感受。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The volunteers began to understand the enormity of the task.",
+    "example_zh": "志愿者开始理解这项任务的艰巨程度。",
+    "examples": [
+      {
+        "en": "The volunteers began to understand the enormity of the task.",
+        "zh": "志愿者开始理解这项任务的艰巨程度。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "the enormity of the task",
+        "任务的艰巨程度"
+      ],
+      [
+        "the enormity of the problem",
+        "问题的严重程度"
+      ],
+      [
+        "understand the enormity",
+        "理解其巨大程度"
+      ]
+    ],
+    "notes": "可指巨大程度，也可指极端邪恶的行为或性质。",
+    "scene": "Large headword/IPA left; panoramic fictional flooded town and a long rebuilding workload understood by volunteers looking across many damaged streets. Respectful adults help, no bodies or graphic harm. The scale of the task is visible through foreground small repair and extensive background damage, not just a desk.",
+    "palette": "洪灾冷蓝灰与修复暖赭，表现问题的巨大程度。",
+    "ielts": "写作 Task 2 | 表达问题的规模",
+    "practice": "用 the enormity of the task 写一句感受。",
+    "answer": "We realised the enormity of the task.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/enormity"
+    ],
+    "ipa": "/ɪˈnɔː.mə.ti/",
+    "definition": "极大的规模、重要性或严重程度。",
+    "image": "previews/04.webp"
+  },
+  {
+    "id": "05",
+    "page": 5,
+    "title": "突袭与围攻",
+    "kind": "contrast",
+    "targets": [
+      "raid",
+      "siege"
+    ],
+    "labels": [
+      {
+        "word": "raid",
+        "pos": "n.",
+        "zh": "突袭"
+      },
+      {
+        "word": "siege",
+        "pos": "n.",
+        "zh": "围攻"
+      }
+    ],
+    "sources": [
+      {
+        "word": "raid",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "siege",
+        "physical_page": 240,
+        "printed_page": 229
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 05\n词义辨析 | 沙场争锋\n突袭与围攻\nraid  n.  突袭\nsiege  n.  围攻\n放进句子里\nThe account describes a raid and a long siege.\n这段记述描述了一次突袭和一场长期围攻。\n用法提醒\nraid 强调突然袭击；siege 强调围困。\n雅思应用\n阅读 | 区分战争叙事中的事件\n轮到你了\n用 a long siege 写一句文章介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n短暂·突然\n长期·围困",
+    "example_en": "The account describes a raid and a long siege.",
+    "example_zh": "这段记述描述了一次突袭和一场长期围攻。",
+    "examples": [
+      {
+        "en": "The account describes a raid and a long siege.",
+        "zh": "这段记述描述了一次突袭和一场长期围攻。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "raid 强调突然袭击；siege 强调围困。",
+    "scene": "Two clearly fictional historical museum dioramas at a high level: one short unexpected raid represented by a single flash vignette and short timeline; a besieged walled town ringed at a distance with a long calendar motif. No attack plans, realistic maps, routes, tactics, injuries or named people. Distinguish sudden attack vs prolonged surrounding pressure.",
+    "palette": "突袭暗橙、围攻灰紫和历史砂岩色。",
+    "ielts": "阅读 | 区分战争叙事中的事件",
+    "practice": "用 a long siege 写一句文章介绍。",
+    "answer": "The chapter describes a long siege.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/raid",
+      "https://dictionary.cambridge.org/dictionary/english/siege"
+    ],
+    "image": "previews/05.webp"
+  },
+  {
+    "id": "06",
+    "page": 6,
+    "title": "bombard",
+    "kind": "word",
+    "targets": [
+      "bombard"
+    ],
+    "labels": [
+      {
+        "word": "bombard",
+        "pos": "v.",
+        "zh": "连珠炮般提问"
+      }
+    ],
+    "sources": [
+      {
+        "word": "bombard",
+        "physical_page": 235,
+        "printed_page": 224
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 06\n单词精讲 | 沙场争锋\nbombard\n/bɒm'bɑ:d/  v.\n连珠炮般提问\n连续向某人提出大量问题或信息；也可指轰炸。\n放进句子里\nAfter the talk, students bombarded the speaker with questions.\n演讲后，学生向演讲者连珠炮般地提问。\n常用搭配\nbombard someone with questions  向某人连珠炮般提问\nbe bombarded with information  被大量信息包围\na barrage of questions  接连不断的问题\n用法提醒\nbombard someone with questions；也可指轰炸。\n雅思应用\n口语 Part 2 | 描述一次热烈问答\n轮到你了\n用 bombard someone with questions 写一句活动经历。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "After the talk, students bombarded the speaker with questions.",
+    "example_zh": "演讲后，学生向演讲者连珠炮般地提问。",
+    "examples": [
+      {
+        "en": "After the talk, students bombarded the speaker with questions.",
+        "zh": "演讲后，学生向演讲者连珠炮般地提问。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "bombard someone with questions",
+        "向某人连珠炮般提问"
+      ],
+      [
+        "be bombarded with information",
+        "被大量信息包围"
+      ],
+      [
+        "a barrage of questions",
+        "接连不断的问题"
+      ]
+    ],
+    "notes": "bombard someone with questions；也可指轰炸。",
+    "scene": "Large word/IPA; press-style science Q&A after an adult researcher presentation: many raised hands and unlettered question-mark bubbles converge on speaker, who tries to respond. Clear barrage of questions metaphor, no weapons or explosive imagery.",
+    "palette": "问答青蓝、密集提问琥珀色与讲堂暖木。",
+    "ielts": "口语 Part 2 | 描述一次热烈问答",
+    "practice": "用 bombard someone with questions 写一句活动经历。",
+    "answer": "The audience bombarded the author with questions.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/bombard"
+    ],
+    "ipa": "/bɒmˈbɑːd/",
+    "definition": "连续向某人提出大量问题或信息；也可指轰炸。",
+    "image": "previews/06.webp"
+  },
+  {
+    "id": "07",
+    "page": 7,
+    "title": "爆炸物、爆炸与冲击",
+    "kind": "scene",
+    "targets": [
+      "bomb",
+      "explosion",
+      "blast"
+    ],
+    "labels": [
+      {
+        "word": "bomb",
+        "pos": "n.",
+        "zh": "炸弹"
+      },
+      {
+        "word": "explosion",
+        "pos": "n.",
+        "zh": "爆炸"
+      },
+      {
+        "word": "blast",
+        "pos": "n.",
+        "zh": "爆炸；冲击波"
+      }
+    ],
+    "sources": [
+      {
+        "word": "bomb",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "explosion",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "blast",
+        "physical_page": 235,
+        "printed_page": 224
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 07\n场景词群 | 沙场争锋\n爆炸物、爆炸与冲击\nbomb  n.  炸弹\nexplosion  n.  爆炸\nblast  n.  爆炸；冲击波\n放进句子里\nThe display explains the difference between a bomb and an explosion.\n展陈解释了炸弹与爆炸的区别。\n用法提醒\nbomb 是物体；explosion 与 blast 可描述爆炸现象。\n雅思应用\n阅读 | 识别事件与物体名称\n轮到你了\n用 explosion 写一句展览介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The display explains the difference between a bomb and an explosion.",
+    "example_zh": "展陈解释了炸弹与爆炸的区别。",
+    "examples": [
+      {
+        "en": "The display explains the difference between a bomb and an explosion.",
+        "zh": "展陈解释了炸弹与爆炸的区别。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "bomb 是物体；explosion 与 blast 可描述爆炸现象。",
+    "scene": "Museum educational exhibit: inert sealed external bomb model in a glass case, beside a separate abstract archival explosion image at a remote empty site. explosion brackets the whole event, blast points to outward air-wave rings; no internal components, making steps, materials, detonation procedure, casualties, dates or real target. Terms overlap, no claim they are three compulsory stages.",
+    "palette": "展柜钢灰、事件橙光与冲击环灰蓝，说明对象和现象。",
+    "ielts": "阅读 | 识别事件与物体名称",
+    "practice": "用 explosion 写一句展览介绍。",
+    "answer": "The exhibit explains what an explosion is.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/bomb",
+      "https://dictionary.cambridge.org/dictionary/english/explosion",
+      "https://dictionary.cambridge.org/dictionary/english/blast"
+    ],
+    "image": "previews/07.webp"
+  },
+  {
+    "id": "08",
+    "page": 8,
+    "title": "burst",
+    "kind": "word",
+    "targets": [
+      "burst"
+    ],
+    "labels": [
+      {
+        "word": "burst",
+        "pos": "v.",
+        "zh": "爆裂"
+      }
+    ],
+    "sources": [
+      {
+        "word": "burst",
+        "physical_page": 235,
+        "printed_page": 224
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 08\n单词精讲 | 沙场争锋\nburst\n/bɜ:st/  v.\n爆裂\n突然裂开或爆开。\n放进句子里\nThe balloon burst during the party.\n气球在聚会时爆了。\n常用搭配\na balloon bursts  气球爆裂\nburst into laughter  突然大笑\nburst with excitement  兴奋不已\n用法提醒\nburst 的过去式和过去分词仍是 burst。\n雅思应用\n口语 Part 2 | 讲述一次意外小插曲\n轮到你了\n用 burst 写一句聚会经历。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The balloon burst during the party.",
+    "example_zh": "气球在聚会时爆了。",
+    "examples": [
+      {
+        "en": "The balloon burst during the party.",
+        "zh": "气球在聚会时爆了。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a balloon bursts",
+        "气球爆裂"
+      ],
+      [
+        "burst into laughter",
+        "突然大笑"
+      ],
+      [
+        "burst with excitement",
+        "兴奋不已"
+      ]
+    ],
+    "notes": "burst 的过去式和过去分词仍是 burst。",
+    "scene": "Large word and IPA; harmless party balloon shown intact then bursting into colourful fragments with gentle motion marks, adult surprised, no injury or fire. Clear before/after sudden rupture, no excessive sound text.",
+    "palette": "气球珊瑚橙、破裂动线亮黄与聚会蓝绿。",
+    "ielts": "口语 Part 2 | 讲述一次意外小插曲",
+    "practice": "用 burst 写一句聚会经历。",
+    "answer": "A balloon burst and surprised everyone.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/burst"
+    ],
+    "ipa": "/bɜːst/",
+    "definition": "突然裂开或爆开。",
+    "image": "previews/08.webp"
+  },
+  {
+    "id": "09",
+    "page": 9,
+    "title": "火花、火焰与骤亮的火光",
+    "kind": "scene",
+    "targets": [
+      "spark",
+      "flame",
+      "flare"
+    ],
+    "labels": [
+      {
+        "word": "spark",
+        "pos": "n.",
+        "zh": "火花"
+      },
+      {
+        "word": "flame",
+        "pos": "n.",
+        "zh": "火焰"
+      },
+      {
+        "word": "flare",
+        "pos": "n.",
+        "zh": "骤亮的火光"
+      }
+    ],
+    "sources": [
+      {
+        "word": "spark",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "flame",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "flare",
+        "physical_page": 236,
+        "printed_page": 225
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 09\n场景词群 | 沙场争锋\n火花、火焰与骤亮的火光\nspark  n.  火花\nflame  n.  火焰\nflare  n.  骤亮的火光\n放进句子里\nA brief flare lit the scene, and sparks rose above the flames.\n一阵骤亮的火光照亮现场，火花升到火焰上方。\n用法提醒\nflame 指火焰；flare 常强调短暂骤亮。\n雅思应用\n阅读 | 理解光与火的描写\n轮到你了\n用 flame 或 spark 写一句画面描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "A brief flare lit the scene, and sparks rose above the flames.",
+    "example_zh": "一阵骤亮的火光照亮现场，火花升到火焰上方。",
+    "examples": [
+      {
+        "en": "A brief flare lit the scene, and sparks rose above the flames.",
+        "zh": "一阵骤亮的火光照亮现场，火花升到火焰上方。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "flame 指火焰；flare 常强调短暂骤亮。",
+    "scene": "Adult-supervised outdoor campfire within a safe stone ring: small glowing sparks rise, steady flame occupies main fire, a short bright flare is shown in a small before/after inset attached to the same fire. No ignition instructions, fuel details or unsafe children. Leaders precise to tiny spark, steady flame, brief flare.",
+    "palette": "火光金橙、余烬红与暮色蓝，体现光形态变化。",
+    "ielts": "阅读 | 理解光与火的描写",
+    "practice": "用 flame 或 spark 写一句画面描述。",
+    "answer": "Small sparks rose above the flame.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/spark",
+      "https://dictionary.cambridge.org/dictionary/english/flame",
+      "https://dictionary.cambridge.org/dictionary/english/flare"
+    ],
+    "image": "previews/09.webp"
+  },
+  {
+    "id": "10",
+    "page": 10,
+    "title": "闪烁、闪耀与柔光",
+    "kind": "contrast",
+    "targets": [
+      "twinkle",
+      "glitter",
+      "glow"
+    ],
+    "labels": [
+      {
+        "word": "twinkle",
+        "pos": "v.",
+        "zh": "闪烁"
+      },
+      {
+        "word": "glitter",
+        "pos": "v.",
+        "zh": "闪闪发亮"
+      },
+      {
+        "word": "glow",
+        "pos": "v.",
+        "zh": "发出柔光"
+      }
+    ],
+    "sources": [
+      {
+        "word": "twinkle",
+        "physical_page": 235,
+        "printed_page": 224
+      },
+      {
+        "word": "glitter",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "glow",
+        "physical_page": 237,
+        "printed_page": 226
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 10\n词义辨析 | 沙场争锋\n闪烁、闪耀与柔光\ntwinkle  v.  闪烁\nglitter  v.  闪闪发亮\nglow  v.  发出柔光\n放进句子里\nStars twinkled while the lantern glowed and her ring glittered.\n星星闪烁，灯笼发着柔光，她的戒指闪闪发亮。\n用法提醒\nglow 常为稳定柔光；twinkle 与 glitter 强调闪动或闪耀。\n雅思应用\n口语 Part 2 | 描述夜景\n轮到你了\n用 glow 描述一种灯光。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "Stars twinkled while the lantern glowed and her ring glittered.",
+    "example_zh": "星星闪烁，灯笼发着柔光，她的戒指闪闪发亮。",
+    "examples": [
+      {
+        "en": "Stars twinkled while the lantern glowed and her ring glittered.",
+        "zh": "星星闪烁，灯笼发着柔光，她的戒指闪闪发亮。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "glow 常为稳定柔光；twinkle 与 glitter 强调闪动或闪耀。",
+    "scene": "One harbour evening scene: distant stars twinkle, a ring catches many tiny reflected points of light and glitters, a lantern glows steadily on a wooden rail. Three leaders to exact referents; no real astronomical claims or duplicate vocabulary strip.",
+    "palette": "夜空靛蓝、反光银金和灯笼暖黄，区分三种光感。",
+    "ielts": "口语 Part 2 | 描述夜景",
+    "practice": "用 glow 描述一种灯光。",
+    "answer": "The lantern glowed beside the water.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/twinkle",
+      "https://dictionary.cambridge.org/dictionary/english/glitter",
+      "https://dictionary.cambridge.org/dictionary/english/glow"
+    ],
+    "image": "previews/10.webp"
+  },
+  {
+    "id": "11",
+    "page": 11,
+    "title": "gunpowder",
+    "kind": "word",
+    "targets": [
+      "gunpowder"
+    ],
+    "labels": [
+      {
+        "word": "gunpowder",
+        "pos": "n.",
+        "zh": "火药"
+      }
+    ],
+    "sources": [
+      {
+        "word": "gunpowder",
+        "physical_page": 236,
+        "printed_page": 225
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 11\n单词精讲 | 沙场争锋\ngunpowder\n/'ɡʌnˌpaʊ.də/  n.\n火药\n历史上用于产生爆炸或推动弹丸的一类火药。\n放进句子里\nThe museum has an exhibition about the history of gunpowder.\n博物馆有一场关于火药历史的展览。\n常用搭配\nthe history of gunpowder  火药的历史\nthe invention of gunpowder  火药的发明\ngunpowder technology  火药技术\n用法提醒\ngunpowder 为不可数名词，此卡用于历史阅读。\n雅思应用\n阅读 | 理解发明与军事历史题材\n轮到你了\n用 the history of gunpowder 写一句展览介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The museum has an exhibition about the history of gunpowder.",
+    "example_zh": "博物馆有一场关于火药历史的展览。",
+    "examples": [
+      {
+        "en": "The museum has an exhibition about the history of gunpowder.",
+        "zh": "博物馆有一场关于火药历史的展览。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "the history of gunpowder",
+        "火药的历史"
+      ],
+      [
+        "the invention of gunpowder",
+        "火药的发明"
+      ],
+      [
+        "gunpowder technology",
+        "火药技术"
+      ]
+    ],
+    "notes": "gunpowder 为不可数名词，此卡用于历史阅读。",
+    "scene": "Large headword/IPA; cultural-history museum sealed dark granular sample behind glass beside a generic old artillery illustration. Identification and history only; no formulas, ingredients, proportions, instructions, open flames or demonstrations.",
+    "palette": "历史赭棕、密封样本炭灰和展柜冷蓝。",
+    "ielts": "阅读 | 理解发明与军事历史题材",
+    "practice": "用 the history of gunpowder 写一句展览介绍。",
+    "answer": "The exhibition explores the history of gunpowder.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/gunpowder"
+    ],
+    "ipa": "/ˈɡʌnˌpaʊ.də/",
+    "definition": "历史上用于产生爆炸或推动弹丸的一类火药。",
+    "image": "previews/11.webp"
+  },
+  {
+    "id": "12",
+    "page": 12,
+    "title": "展馆中的大型军事装备",
+    "kind": "scene",
+    "targets": [
+      "tank",
+      "cannon",
+      "missile"
+    ],
+    "labels": [
+      {
+        "word": "tank",
+        "pos": "n.",
+        "zh": "坦克"
+      },
+      {
+        "word": "cannon",
+        "pos": "n.",
+        "zh": "大炮"
+      },
+      {
+        "word": "missile",
+        "pos": "n.",
+        "zh": "导弹"
+      }
+    ],
+    "sources": [
+      {
+        "word": "tank",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "cannon",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "missile",
+        "physical_page": 236,
+        "printed_page": 225
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 12\n场景词群 | 沙场争锋\n展馆中的大型军事装备\ntank  n.  坦克\ncannon  n.  大炮\nmissile  n.  导弹\n放进句子里\nThe exhibition includes a tank, a cannon and a missile model.\n展览包括一辆坦克、一门大炮和一个导弹模型。\n用法提醒\n此处学习装备名称；missile 还可泛指投射物。\n雅思应用\n听力 Part 2 | 跟随展馆导览\n轮到你了\n用 exhibition 描述其中两件展品。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The exhibition includes a tank, a cannon and a missile model.",
+    "example_zh": "展览包括一辆坦克、一门大炮和一个导弹模型。",
+    "examples": [
+      {
+        "en": "The exhibition includes a tank, a cannon and a missile model.",
+        "zh": "展览包括一辆坦克、一门大炮和一个导弹模型。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "此处学习装备名称；missile 还可泛指投射物。",
+    "scene": "Spacious military-history museum with inert tank, old cannon and sealed missile model, each distinct silhouette accurately labelled. Visitor scale, no operational use, targeting, internals, assembly details, flags or current country comparisons.",
+    "palette": "金属灰绿、展馆暖赭与天空淡蓝，依物体材质配色。",
+    "ielts": "听力 Part 2 | 跟随展馆导览",
+    "practice": "用 exhibition 描述其中两件展品。",
+    "answer": "The exhibition includes a tank and a cannon.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/tank",
+      "https://dictionary.cambridge.org/dictionary/english/cannon",
+      "https://dictionary.cambridge.org/dictionary/english/missile"
+    ],
+    "image": "previews/12.webp"
+  },
+  {
+    "id": "13",
+    "page": 13,
+    "title": "武器类别与具体物件",
+    "kind": "scene",
+    "targets": [
+      "weapon",
+      "pistol",
+      "rifle",
+      "bullet"
+    ],
+    "labels": [
+      {
+        "word": "weapon",
+        "pos": "n.",
+        "zh": "武器"
+      },
+      {
+        "word": "pistol",
+        "pos": "n.",
+        "zh": "手枪"
+      },
+      {
+        "word": "rifle",
+        "pos": "n.",
+        "zh": "步枪"
+      },
+      {
+        "word": "bullet",
+        "pos": "n.",
+        "zh": "子弹"
+      }
+    ],
+    "sources": [
+      {
+        "word": "weapon",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "pistol",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "rifle",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "bullet",
+        "physical_page": 236,
+        "printed_page": 225
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 13\n场景词群 | 沙场争锋\n武器类别与具体物件\nweapon  n.  武器\npistol  n.  手枪\nrifle  n.  步枪\nbullet  n.  子弹\n放进句子里\nThe guide identified a pistol, a rifle and a bullet in the display.\n导览员指出展柜中的手枪、步枪和子弹。\n用法提醒\nweapon 为类别词；bullet 指弹丸或子弹。\n雅思应用\n听力 Part 2 | 识别展品信息\n轮到你了\n用 weapon 写一句导览介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The guide identified a pistol, a rifle and a bullet in the display.",
+    "example_zh": "导览员指出展柜中的手枪、步枪和子弹。",
+    "examples": [
+      {
+        "en": "The guide identified a pistol, a rifle and a bullet in the display.",
+        "zh": "导览员指出展柜中的手枪、步枪和子弹。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "weapon 为类别词；bullet 指弹丸或子弹。",
+    "scene": "Closed museum cabinet: clearly separate inert pistol and rifle external forms, one sealed bullet exhibit; weapon label brackets the category, other labels to whole objects. No handling, loading, firing, internal mechanisms, technical specifications or human targets.",
+    "palette": "封闭展柜青灰、木制枪托棕色与铭牌米白。",
+    "ielts": "听力 Part 2 | 识别展品信息",
+    "practice": "用 weapon 写一句导览介绍。",
+    "answer": "The guide explained the history of the weapons.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/weapon",
+      "https://dictionary.cambridge.org/dictionary/english/pistol",
+      "https://dictionary.cambridge.org/dictionary/english/rifle",
+      "https://dictionary.cambridge.org/dictionary/english/bullet"
+    ],
+    "image": "previews/13.webp"
+  },
+  {
+    "id": "14",
+    "page": 14,
+    "title": "目标与改变方向",
+    "kind": "scene",
+    "targets": [
+      "target",
+      "deflect"
+    ],
+    "labels": [
+      {
+        "word": "target",
+        "pos": "n.",
+        "zh": "目标"
+      },
+      {
+        "word": "deflect",
+        "pos": "v.",
+        "zh": "使偏转"
+      }
+    ],
+    "sources": [
+      {
+        "word": "target",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "deflect",
+        "physical_page": 236,
+        "printed_page": 225
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 14\n场景词群 | 沙场争锋\n目标与改变方向\ntarget  n.  目标\ndeflect  v.  使偏转\n放进句子里\nThe board deflected the ball towards the target.\n挡板使球偏转，朝目标方向移动。\n用法提醒\ndeflect 强调改变方向，也可比喻转移注意力。\n雅思应用\n阅读 | 理解运动方向的变化\n轮到你了\n用 deflect 写一句实验观察。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The board deflected the ball towards the target.",
+    "example_zh": "挡板使球偏转，朝目标方向移动。",
+    "examples": [
+      {
+        "en": "The board deflected the ball towards the target.",
+        "zh": "挡板使球偏转，朝目标方向移动。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "deflect 强调改变方向，也可比喻转移注意力。",
+    "scene": "Safe classroom physics tabletop: a soft ball follows a visible path, hits an angled board and changes direction toward a coloured target circle. target leader to circle, deflect to changed path at contact. Arrows physically consistent; no weapon or person being hit, no technical dimensions.",
+    "palette": "球体橙色、目标靛蓝与路径青绿，表现偏转。",
+    "ielts": "阅读 | 理解运动方向的变化",
+    "practice": "用 deflect 写一句实验观察。",
+    "answer": "The surface deflected the ball.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/target",
+      "https://dictionary.cambridge.org/dictionary/english/deflect"
+    ],
+    "image": "previews/14.webp"
+  },
+  {
+    "id": "15",
+    "page": 15,
+    "title": "为任务做好准备",
+    "kind": "scene",
+    "targets": [
+      "mission",
+      "equip",
+      "prepare"
+    ],
+    "labels": [
+      {
+        "word": "mission",
+        "pos": "n.",
+        "zh": "任务"
+      },
+      {
+        "word": "equip",
+        "pos": "v.",
+        "zh": "装备"
+      },
+      {
+        "word": "prepare",
+        "pos": "v.",
+        "zh": "准备"
+      }
+    ],
+    "sources": [
+      {
+        "word": "mission",
+        "physical_page": 236,
+        "printed_page": 225
+      },
+      {
+        "word": "equip",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "prepare",
+        "physical_page": 237,
+        "printed_page": 226
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 15\n场景词群 | 沙场争锋\n为任务做好准备\nmission  n.  任务\nequip  v.  装备\nprepare  v.  准备\n放进句子里\nThe team prepared for the mission and equipped its volunteers.\n团队为任务做准备，并为志愿者配备装备。\n用法提醒\nprepare for a mission；equip someone with something。\n雅思应用\n听力 Part 3 | 理解团队准备工作\n轮到你了\n用 prepare for 写一句活动安排。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The team prepared for the mission and equipped its volunteers.",
+    "example_zh": "团队为任务做准备，并为志愿者配备装备。",
+    "examples": [
+      {
+        "en": "The team prepared for the mission and equipped its volunteers.",
+        "zh": "团队为任务做准备，并为志愿者配备装备。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "prepare for a mission；equip someone with something。",
+    "scene": "Volunteer relief team preparing in a depot: mission bracket links a simple task icon to the whole team; equip leader to giving each volunteer helmet and boots; prepare leader to packing checked supplies. No medical technique or real location, main actions clear.",
+    "palette": "志愿者橙色、物资青绿与仓库暖木。",
+    "ielts": "听力 Part 3 | 理解团队准备工作",
+    "practice": "用 prepare for 写一句活动安排。",
+    "answer": "We prepared for the community project.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/mission",
+      "https://dictionary.cambridge.org/dictionary/english/equip",
+      "https://dictionary.cambridge.org/dictionary/english/prepare"
+    ],
+    "image": "previews/15.webp"
+  },
+  {
+    "id": "16",
+    "page": 16,
+    "title": "提供物资与调派团队",
+    "kind": "scene",
+    "targets": [
+      "provide",
+      "deploy"
+    ],
+    "labels": [
+      {
+        "word": "provide",
+        "pos": "v.",
+        "zh": "提供"
+      },
+      {
+        "word": "deploy",
+        "pos": "v.",
+        "zh": "调派；部署"
+      }
+    ],
+    "sources": [
+      {
+        "word": "provide",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "deploy",
+        "physical_page": 237,
+        "printed_page": 226
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 16\n场景词群 | 沙场争锋\n提供物资与调派团队\nprovide  v.  提供\ndeploy  v.  调派；部署\nThe centre provided supplies and deployed teams to help residents.\n中心提供物资，并调派团队帮助居民。\n用法提醒\nprovide someone with supplies；deploy 可用于人员或资源调配。\n雅思应用\n阅读 | 理解救援协作\n轮到你了\n用 provide someone with 写一句支持。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The centre provided supplies and deployed teams to help residents.",
+    "example_zh": "中心提供物资，并调派团队帮助居民。",
+    "examples": [
+      {
+        "en": "The centre provided supplies and deployed teams to help residents.",
+        "zh": "中心提供物资，并调派团队帮助居民。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "provide someone with supplies；deploy 可用于人员或资源调配。",
+    "scene": "Fictional relief coordination centre: staff provide boxes of supplies to volunteers, then groups are deployed to broad community work zones shown only as unlettered abstract areas, no tactical maps/routes. Leaders to supplies handover and team assignment respectively.",
+    "palette": "物资暖赭、团队调派青蓝和志愿者橙色。",
+    "ielts": "阅读 | 理解救援协作",
+    "practice": "用 provide someone with 写一句支持。",
+    "answer": "The centre provided volunteers with equipment.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/provide",
+      "https://dictionary.cambridge.org/dictionary/english/deploy"
+    ],
+    "image": "previews/16.webp"
+  },
+  {
+    "id": "17",
+    "page": 17,
+    "title": "工具与工具的刃部",
+    "kind": "scene",
+    "targets": [
+      "blade",
+      "ax",
+      "hammer"
+    ],
+    "labels": [
+      {
+        "word": "blade",
+        "pos": "n.",
+        "zh": "刃；叶片"
+      },
+      {
+        "word": "ax",
+        "pos": "n.",
+        "zh": "斧子"
+      },
+      {
+        "word": "hammer",
+        "pos": "n.",
+        "zh": "锤子"
+      }
+    ],
+    "sources": [
+      {
+        "word": "blade",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "ax",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "hammer",
+        "physical_page": 237,
+        "printed_page": 226
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 17\n场景词群 | 沙场争锋\n工具与工具的刃部\nblade  n.  刃；叶片\nax  n.  斧子\nhammer  n.  锤子\n放进句子里\nThe display shows an ax blade and a wooden-handled hammer.\n展陈展示了一把斧子的刃部和一把木柄锤。\n用法提醒\nax 也常写作 axe；blade 可指工具刃部或机器叶片。\n雅思应用\n听力 Part 2 | 理解工具介绍\n轮到你了\n用 blade 或 hammer 写一句展品描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The display shows an ax blade and a wooden-handled hammer.",
+    "example_zh": "展陈展示了一把斧子的刃部和一把木柄锤。",
+    "examples": [
+      {
+        "en": "The display shows an ax blade and a wooden-handled hammer.",
+        "zh": "展陈展示了一把斧子的刃部和一把木柄锤。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "ax 也常写作 axe；blade 可指工具刃部或机器叶片。",
+    "scene": "Well-organized woodworking workshop: ax stored securely with a leader to its whole form, blade points only to its cutting edge, hammer lies separately by a nailed wooden project. Adults wearing eye protection inspect tools without dangerous motion. No harmful use or how-to instruction.",
+    "palette": "工具钢灰、工作台木棕和保护用品青蓝。",
+    "ielts": "听力 Part 2 | 理解工具介绍",
+    "practice": "用 blade 或 hammer 写一句展品描述。",
+    "answer": "The hammer has a wooden handle.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/blade",
+      "https://dictionary.cambridge.org/dictionary/english/ax",
+      "https://dictionary.cambridge.org/dictionary/english/hammer"
+    ],
+    "image": "previews/17.webp"
+  },
+  {
+    "id": "18",
+    "page": 18,
+    "title": "古代装备的不同名称",
+    "kind": "scene",
+    "targets": [
+      "sword",
+      "bow",
+      "arrow",
+      "spear",
+      "helmet",
+      "shield"
+    ],
+    "labels": [
+      {
+        "word": "sword",
+        "pos": "n.",
+        "zh": "剑"
+      },
+      {
+        "word": "bow",
+        "pos": "n.",
+        "zh": "弓"
+      },
+      {
+        "word": "arrow",
+        "pos": "n.",
+        "zh": "箭"
+      },
+      {
+        "word": "spear",
+        "pos": "n.",
+        "zh": "矛"
+      },
+      {
+        "word": "helmet",
+        "pos": "n.",
+        "zh": "头盔"
+      },
+      {
+        "word": "shield",
+        "pos": "n.",
+        "zh": "盾"
+      }
+    ],
+    "sources": [
+      {
+        "word": "sword",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "bow",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "arrow",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "spear",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "helmet",
+        "physical_page": 237,
+        "printed_page": 226
+      },
+      {
+        "word": "shield",
+        "physical_page": 237,
+        "printed_page": 226
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 18\n场景词群 | 沙场争锋\n古代装备的不同名称\nsword  n.  剑\nbow  n.  弓\narrow  n.  箭\nspear  n.  矛\nhelmet  n.  头盔\nshield  n.  盾\n放进句子里\nThe museum displays a sword, a bow and other historical equipment.\n博物馆展出一把剑、一张弓和其他古代装备。\n用法提醒\nbow 在“弓”义中读 /bəʊ/；不要和“鞠躬”混淆。\n雅思应用\n听力 Part 2 | 根据导览识别古代装备\n轮到你了\n用两种装备名称介绍这个展柜。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The museum displays a sword, a bow and other historical equipment.",
+    "example_zh": "博物馆展出一把剑、一张弓和其他古代装备。",
+    "examples": [
+      {
+        "en": "The museum displays a sword, a bow and other historical equipment.",
+        "zh": "博物馆展出一把剑、一张弓和其他古代装备。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "bow 在“弓”义中读 /bəʊ/；不要和“鞠躬”混淆。",
+    "scene": "One large uncluttered historical armour display with six distinct objects: straight sword, curved bow, single arrow, long spear, helmet, shield. Six complete bilingual labels ON display with short precise leaders, equal readable text, no shooting demonstration, violence or extra vocabulary labels. Let main scene dominate upper70% if needed.",
+    "palette": "铁器灰蓝、皮革棕与历史金赭，随装备材质变化。",
+    "ielts": "听力 Part 2 | 根据导览识别古代装备",
+    "practice": "用两种装备名称介绍这个展柜。",
+    "answer": "The display includes a helmet and a shield.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/sword",
+      "https://dictionary.cambridge.org/dictionary/english/bow",
+      "https://dictionary.cambridge.org/dictionary/english/arrow",
+      "https://dictionary.cambridge.org/dictionary/english/spear",
+      "https://dictionary.cambridge.org/dictionary/english/helmet",
+      "https://dictionary.cambridge.org/dictionary/english/shield"
+    ],
+    "image": "previews/18.webp"
+  },
+  {
+    "id": "19",
+    "page": 19,
+    "title": "击打与节拍",
+    "kind": "contrast",
+    "targets": [
+      "hit",
+      "beat",
+      "strike"
+    ],
+    "labels": [
+      {
+        "word": "hit",
+        "pos": "v.",
+        "zh": "击打"
+      },
+      {
+        "word": "beat",
+        "pos": "n.",
+        "zh": "节拍"
+      },
+      {
+        "word": "strike",
+        "pos": "v.",
+        "zh": "敲击"
+      }
+    ],
+    "sources": [
+      {
+        "word": "hit",
+        "physical_page": 238,
+        "printed_page": 227
+      },
+      {
+        "word": "beat",
+        "physical_page": 238,
+        "printed_page": 227
+      },
+      {
+        "word": "strike",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 19\n词义辨析 | 沙场争锋\n击打与节拍\nhit  v.  击打\nbeat  n.  节拍\nstrike  v.  敲击\n放进句子里\nShe hit the drum to keep the beat, then struck the bell.\n她击鼓保持节拍，然后敲响了钟。\n用法提醒\nhit 和 strike 可有重叠；此处 beat 是名词“节拍”。\n雅思应用\n口语 Part 2 | 描述一次音乐活动\n轮到你了\n用 keep the beat 写一句活动描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "She hit the drum to keep the beat, then struck the bell.",
+    "example_zh": "她击鼓保持节拍，然后敲响了钟。",
+    "examples": [
+      {
+        "en": "She hit the drum to keep the beat, then struck the bell.",
+        "zh": "她击鼓保持节拍，然后敲响了钟。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "hit 和 strike 可有重叠；此处 beat 是名词“节拍”。",
+    "scene": "Music workshop: drummer hits drum, steady repeated beat marked as regular small pulse circles along rhythm path, another musician strikes a bell. Leaders to action, rhythm pattern and bell strike; verbs overlap, no false exclusive action distinction.",
+    "palette": "鼓面暖赭、节拍青蓝与钟面金色。",
+    "ielts": "口语 Part 2 | 描述一次音乐活动",
+    "practice": "用 keep the beat 写一句活动描述。",
+    "answer": "We clapped to keep the beat.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/hit",
+      "https://dictionary.cambridge.org/dictionary/english/beat",
+      "https://dictionary.cambridge.org/dictionary/english/strike"
+    ],
+    "image": "previews/19.webp"
+  },
+  {
+    "id": "20",
+    "page": 20,
+    "title": "punch",
+    "kind": "word",
+    "targets": [
+      "punch"
+    ],
+    "labels": [
+      {
+        "word": "punch",
+        "pos": "n.",
+        "zh": "重拳；打孔器"
+      }
+    ],
+    "sources": [
+      {
+        "word": "punch",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 20\n单词精讲 | 沙场争锋\npunch\n/pʌntʃ/  n.\n重拳；打孔器\n一记拳击；也可指给纸张打孔的工具。\n放进句子里\nShe used a punch to make holes in the paper.\n她用打孔器在纸上打孔。\n常用搭配\na powerful punch  有力的一拳\na hole punch  打孔器\npunch a hole  打一个孔\n用法提醒\npunch 可指重拳或打孔器，也可作动词。\n雅思应用\n听力 Part 1 | 根据语境识别办公用品\n轮到你了\n用 a punch 写一句办公用品介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "She used a punch to make holes in the paper.",
+    "example_zh": "她用打孔器在纸上打孔。",
+    "examples": [
+      {
+        "en": "She used a punch to make holes in the paper.",
+        "zh": "她用打孔器在纸上打孔。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a powerful punch",
+        "有力的一拳"
+      ],
+      [
+        "a hole punch",
+        "打孔器"
+      ],
+      [
+        "punch a hole",
+        "打一个孔"
+      ]
+    ],
+    "notes": "punch 可指重拳或打孔器，也可作动词。",
+    "scene": "Large word/IPA. Main two balanced meaning scenes: adult in boxing gym punches a training bag wearing gloves (no person hit), office worker uses a paper hole punch with neat holes. Clearly different senses, no combat technique or injury.",
+    "palette": "拳击手套橙红、办公文具青蓝，双义场景明确。",
+    "ielts": "听力 Part 1 | 根据语境识别办公用品",
+    "practice": "用 a punch 写一句办公用品介绍。",
+    "answer": "There is a punch on the desk.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/punch"
+    ],
+    "ipa": "/pʌntʃ/",
+    "definition": "一记拳击；也可指给纸张打孔的工具。",
+    "image": "previews/20.webp"
+  },
+  {
+    "id": "21",
+    "page": 21,
+    "title": "切碎与刺入的动作",
+    "kind": "contrast",
+    "targets": [
+      "chop",
+      "stab"
+    ],
+    "labels": [
+      {
+        "word": "chop",
+        "pos": "v.",
+        "zh": "切碎"
+      },
+      {
+        "word": "stab",
+        "pos": "v.",
+        "zh": "刺入"
+      }
+    ],
+    "sources": [
+      {
+        "word": "chop",
+        "physical_page": 238,
+        "printed_page": 227
+      },
+      {
+        "word": "stab",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 21\n词义辨析 | 沙场争锋\n切碎与刺入的动作\nchop  v.  切碎\nstab  v.  刺入\n放进句子里\nShe chopped the vegetables and stabbed a potato with her fork.\n她切碎了蔬菜，并用叉子刺入一块土豆。\n用法提醒\nchop 强调切碎；stab 强调用尖物快速刺入。\n雅思应用\n口语 Part 2 | 描述烹饪中的动作\n轮到你了\n用 chop 写一句准备食物的过程。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "She chopped the vegetables and stabbed a potato with her fork.",
+    "example_zh": "她切碎了蔬菜，并用叉子刺入一块土豆。",
+    "examples": [
+      {
+        "en": "She chopped the vegetables and stabbed a potato with her fork.",
+        "zh": "她切碎了蔬菜，并用叉子刺入一块土豆。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "chop 强调切碎；stab 强调用尖物快速刺入。",
+    "scene": "Community cooking class: chef chops vegetables on cutting board, another adult stabs a cooked potato with a fork. Normal kitchen actions, hand positioning natural, no human injury or threatening use. chop leader to small cut pieces/action, stab to fork entering potato.",
+    "palette": "蔬菜绿橙、熟土豆金色与厨台暖木。",
+    "ielts": "口语 Part 2 | 描述烹饪中的动作",
+    "practice": "用 chop 写一句准备食物的过程。",
+    "answer": "I chopped the vegetables for dinner.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/chop",
+      "https://dictionary.cambridge.org/dictionary/english/stab"
+    ],
+    "image": "previews/21.webp"
+  },
+  {
+    "id": "22",
+    "page": 22,
+    "title": "dilemma",
+    "kind": "word",
+    "targets": [
+      "dilemma"
+    ],
+    "labels": [
+      {
+        "word": "dilemma",
+        "pos": "n.",
+        "zh": "两难处境"
+      }
+    ],
+    "sources": [
+      {
+        "word": "dilemma",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 22\n单词精讲 | 沙场争锋\ndilemma\n/dɪ'lem.ə/  n.\n两难处境\n必须在难以取舍的选项之间作决定的处境。\n放进句子里\nTwo important appointments left her in a dilemma.\n两项重要约会让她陷入两难。\n常用搭配\nbe in a dilemma  处于两难\nface a dilemma  面临两难\na difficult dilemma  棘手的两难选择\n用法提醒\n常用 in a dilemma，强调难以取舍。\n雅思应用\n口语 Part 2 | 描述一次艰难决定\n轮到你了\n用 in a dilemma 写一句选择困难。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n15:00–16:00\n15:00–16:00",
+    "example_en": "Two important appointments left her in a dilemma.",
+    "example_zh": "两项重要约会让她陷入两难。",
+    "examples": [
+      {
+        "en": "Two important appointments left her in a dilemma.",
+        "zh": "两项重要约会让她陷入两难。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "be in a dilemma",
+        "处于两难"
+      ],
+      [
+        "face a dilemma",
+        "面临两难"
+      ],
+      [
+        "a difficult dilemma",
+        "棘手的两难选择"
+      ]
+    ],
+    "notes": "常用 in a dilemma，强调难以取舍。",
+    "scene": "Large headword/IPA. Adult has two important overlapping appointments at opposite places, calendar shows same time for both; split thought pictures of helping a friend versus attending an interview. Both worthwhile choices, cannot do both; balanced road fork motif, no trivial simple choice.",
+    "palette": "两种选择蓝紫与橙赭并重，表现取舍困难。",
+    "ielts": "口语 Part 2 | 描述一次艰难决定",
+    "practice": "用 in a dilemma 写一句选择困难。",
+    "answer": "I was in a dilemma about which course to take.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/dilemma"
+    ],
+    "ipa": "/dɪˈlem.ə/",
+    "definition": "必须在难以取舍的选项之间作决定的处境。",
+    "image": "previews/22.webp"
+  },
+  {
+    "id": "23",
+    "page": 23,
+    "title": "困境与一无所有",
+    "kind": "scene",
+    "targets": [
+      "plight",
+      "destitute"
+    ],
+    "labels": [
+      {
+        "word": "plight",
+        "pos": "n.",
+        "zh": "困境"
+      },
+      {
+        "word": "destitute",
+        "pos": "adj.",
+        "zh": "赤贫的；一无所有的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "plight",
+        "physical_page": 238,
+        "printed_page": 227
+      },
+      {
+        "word": "destitute",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 23\n场景词群 | 沙场争锋\n困境与一无所有\nplight  n.  困境\ndestitute  adj.  赤贫的；一无所有的\nThe report described the plight of families left destitute by the storm.\n报告描述了风暴后失去一切的家庭的困境。\n用法提醒\nplight 是困境；destitute 表示缺乏基本生活资源。\n雅思应用\n写作 Task 2 | 讨论灾后援助\n轮到你了\n用 the plight of 写一句关注的问题。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The report described the plight of families left destitute by the storm.",
+    "example_zh": "报告描述了风暴后失去一切的家庭的困境。",
+    "examples": [
+      {
+        "en": "The report described the plight of families left destitute by the storm.",
+        "zh": "报告描述了风暴后失去一切的家庭的困境。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "plight 是困境；destitute 表示缺乏基本生活资源。",
+    "scene": "Fictional storm relief scene: family who lost possessions receives temporary shelter and donated essentials; plight brackets their difficult circumstances, destitute describes lack of resources illustrated by empty damaged home inset. Respectful healthy adults, no stereotypes, hunger spectacle or inferred protected identity.",
+    "palette": "受灾灰蓝、临时居所暖橙与帮助青绿。",
+    "ielts": "写作 Task 2 | 讨论灾后援助",
+    "practice": "用 the plight of 写一句关注的问题。",
+    "answer": "The article describes the plight of displaced families.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/plight",
+      "https://dictionary.cambridge.org/dictionary/english/destitute"
+    ],
+    "image": "previews/23.webp"
+  },
+  {
+    "id": "24",
+    "page": 24,
+    "title": "饥荒与食物匮乏",
+    "kind": "scene",
+    "targets": [
+      "famine",
+      "starve",
+      "deprive"
+    ],
+    "labels": [
+      {
+        "word": "famine",
+        "pos": "n.",
+        "zh": "饥荒"
+      },
+      {
+        "word": "starve",
+        "pos": "v.",
+        "zh": "挨饿"
+      },
+      {
+        "word": "deprive",
+        "pos": "v.",
+        "zh": "使丧失；剥夺"
+      }
+    ],
+    "sources": [
+      {
+        "word": "famine",
+        "physical_page": 238,
+        "printed_page": 227
+      },
+      {
+        "word": "starve",
+        "physical_page": 238,
+        "printed_page": 227
+      },
+      {
+        "word": "deprive",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 24\n场景词群 | 沙场争锋\n饥荒与食物匮乏\nfamine  n.  饥荒\nstarve  v.  挨饿\ndeprive  v.  使丧失；剥夺\n放进句子里\nThe famine deprived many families of food, and people began to starve.\n饥荒使许多家庭失去食物，人们开始挨饿。\n用法提醒\ndeprive someone of something；famine 指大范围食物短缺。\n雅思应用\n阅读 | 理解人道援助题材\n轮到你了\n用 deprive someone of 写一句虚构灾情。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The famine deprived many families of food, and people began to starve.",
+    "example_zh": "饥荒使许多家庭失去食物，人们开始挨饿。",
+    "examples": [
+      {
+        "en": "The famine deprived many families of food, and people began to starve.",
+        "zh": "饥荒使许多家庭失去食物，人们开始挨饿。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "deprive someone of something；famine 指大范围食物短缺。",
+    "scene": "Humanitarian classroom panorama of a fictional region: failed harvest and empty grain store represent widespread famine, residents wait for food with empty bowls representing starve, a flood-broken supply link has deprived village of supplies. Relief volunteers restoring supplies present. No emaciation, bodies, real country, methods of starvation or violence.",
+    "palette": "干旱土赭、匮乏灰黄与援助物资青绿。",
+    "ielts": "阅读 | 理解人道援助题材",
+    "practice": "用 deprive someone of 写一句虚构灾情。",
+    "answer": "The flood deprived villagers of their supplies.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/famine",
+      "https://dictionary.cambridge.org/dictionary/english/starve",
+      "https://dictionary.cambridge.org/dictionary/english/deprive"
+    ],
+    "image": "previews/24.webp"
+  },
+  {
+    "id": "25",
+    "page": 25,
+    "title": "pitfall",
+    "kind": "word",
+    "targets": [
+      "pitfall"
+    ],
+    "labels": [
+      {
+        "word": "pitfall",
+        "pos": "n.",
+        "zh": "隐患；陷阱"
+      }
+    ],
+    "sources": [
+      {
+        "word": "pitfall",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 25\n单词精讲 | 沙场争锋\npitfall\n/'pɪt.fɔ:l/  n.\n隐患；陷阱\n不易察觉、可能使人犯错或失败的隐患。\n放进句子里\nThe guide explains how to avoid common pitfalls in group work.\n指南解释了如何避开小组合作中的常见隐患。\n常用搭配\navoid a pitfall  避开隐患\ncommon pitfalls  常见陷阱\na potential pitfall  潜在隐患\n用法提醒\npitfall 常指不易察觉、容易导致失败的困难。\n雅思应用\n写作 Task 2 | 分析合作中的问题\n轮到你了\n用 avoid common pitfalls 写一句建议。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nGroup Project Plan\nProject Plan",
+    "example_en": "The guide explains how to avoid common pitfalls in group work.",
+    "example_zh": "指南解释了如何避开小组合作中的常见隐患。",
+    "examples": [
+      {
+        "en": "The guide explains how to avoid common pitfalls in group work.",
+        "zh": "指南解释了如何避开小组合作中的常见隐患。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "avoid a pitfall",
+        "避开隐患"
+      ],
+      [
+        "common pitfalls",
+        "常见陷阱"
+      ],
+      [
+        "a potential pitfall",
+        "潜在隐患"
+      ]
+    ],
+    "notes": "pitfall 常指不易察觉、容易导致失败的困难。",
+    "scene": "Large word/IPA. Learner planning a group project walks along a symbolic route: hidden scheduling clash is a pitfall marked by two overlapping clocks beneath a loose paper bridge, careful checklist leads to safe clear plan. No literal injury trap or dense abstract flowchart.",
+    "palette": "隐患暗橙、检查青蓝与项目纸米白。",
+    "ielts": "写作 Task 2 | 分析合作中的问题",
+    "practice": "用 avoid common pitfalls 写一句建议。",
+    "answer": "A clear plan helps us avoid common pitfalls.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/pitfall"
+    ],
+    "ipa": "/ˈpɪt.fɔːl/",
+    "definition": "不易察觉、可能使人犯错或失败的隐患。",
+    "image": "previews/25.webp"
+  },
+  {
+    "id": "26",
+    "page": 26,
+    "title": "conspiracy",
+    "kind": "word",
+    "targets": [
+      "conspiracy"
+    ],
+    "labels": [
+      {
+        "word": "conspiracy",
+        "pos": "n.",
+        "zh": "阴谋；密谋"
+      }
+    ],
+    "sources": [
+      {
+        "word": "conspiracy",
+        "physical_page": 238,
+        "printed_page": 227
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 26\n单词精讲 | 沙场争锋\nconspiracy\n/kən'spɪr.ə.si/  n.\n阴谋；密谋\n多人秘密策划不法或有害行为的计划。\n放进句子里\nThe detective uncovered a conspiracy in the novel.\n小说中的侦探揭露了一场阴谋。\n常用搭配\nuncover a conspiracy  揭露阴谋\na conspiracy to deceive  欺骗的密谋\na conspiracy plot  阴谋情节\n用法提醒\n指秘密策划不法或有害行为，不等于一般合作。\n雅思应用\n阅读 | 理解侦探小说情节\n轮到你了\n用 uncover a conspiracy 写一句小说介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The detective uncovered a conspiracy in the novel.",
+    "example_zh": "小说中的侦探揭露了一场阴谋。",
+    "examples": [
+      {
+        "en": "The detective uncovered a conspiracy in the novel.",
+        "zh": "小说中的侦探揭露了一场阴谋。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "uncover a conspiracy",
+        "揭露阴谋"
+      ],
+      [
+        "a conspiracy to deceive",
+        "欺骗的密谋"
+      ],
+      [
+        "a conspiracy plot",
+        "阴谋情节"
+      ]
+    ],
+    "notes": "指秘密策划不法或有害行为，不等于一般合作。",
+    "scene": "Large word/IPA. Fictional detective story illustrated as a book opened to several characters secretly agreeing on wrongdoing, another page shows investigator discovering a hidden agreement document. No practical steps, real people, political claim, technical crime plan or legible instructions.",
+    "palette": "秘密灰紫、线索琥珀与故事书暖纸。",
+    "ielts": "阅读 | 理解侦探小说情节",
+    "practice": "用 uncover a conspiracy 写一句小说介绍。",
+    "answer": "The story follows a detective who uncovers a conspiracy.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/conspiracy"
+    ],
+    "ipa": "/kənˈspɪr.ə.si/",
+    "definition": "多人秘密策划不法或有害行为的计划。",
+    "image": "previews/26.webp"
+  },
+  {
+    "id": "27",
+    "page": 27,
+    "title": "抓住机会与追求目标",
+    "kind": "scene",
+    "targets": [
+      "seize",
+      "pursue"
+    ],
+    "labels": [
+      {
+        "word": "seize",
+        "pos": "v.",
+        "zh": "抓住"
+      },
+      {
+        "word": "pursue",
+        "pos": "v.",
+        "zh": "追求"
+      }
+    ],
+    "sources": [
+      {
+        "word": "seize",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "pursue",
+        "physical_page": 239,
+        "printed_page": 228
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 27\n场景词群 | 沙场争锋\n抓住机会与追求目标\nseize  v.  抓住\npursue  v.  追求\n放进句子里\nShe seized the opportunity to pursue her goal.\n她抓住机会追求自己的目标。\n用法提醒\nseize an opportunity；pursue a goal。\n雅思应用\n口语 Part 2 | 描述一次抓住机会的经历\n轮到你了\n用 seize the opportunity 写一句经历。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n培训机会\n学习\n实践\n职业目标",
+    "example_en": "She seized the opportunity to pursue her goal.",
+    "example_zh": "她抓住机会追求自己的目标。",
+    "examples": [
+      {
+        "en": "She seized the opportunity to pursue her goal.",
+        "zh": "她抓住机会追求自己的目标。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "seize an opportunity；pursue a goal。",
+    "scene": "Adult learner notices an open training opportunity and takes application form (seize), then follows a visible learning-and-practice pathway toward a chosen career goal (pursue). Connect concrete opportunity action to ongoing pursuit, no guaranteed success or real institution.",
+    "palette": "机会暖金、持续学习青蓝与成长绿。",
+    "ielts": "口语 Part 2 | 描述一次抓住机会的经历",
+    "practice": "用 seize the opportunity 写一句经历。",
+    "answer": "I seized the opportunity to learn a new skill.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/seize",
+      "https://dictionary.cambridge.org/dictionary/english/pursue"
+    ],
+    "image": "previews/27.webp"
+  },
+  {
+    "id": "28",
+    "page": 28,
+    "title": "威胁、警告与预防",
+    "kind": "scene",
+    "targets": [
+      "threat",
+      "warn",
+      "alarm",
+      "prevent"
+    ],
+    "labels": [
+      {
+        "word": "threat",
+        "pos": "n.",
+        "zh": "威胁"
+      },
+      {
+        "word": "warn",
+        "pos": "v.",
+        "zh": "警告"
+      },
+      {
+        "word": "alarm",
+        "pos": "n.",
+        "zh": "警报"
+      },
+      {
+        "word": "prevent",
+        "pos": "v.",
+        "zh": "阻止；预防"
+      }
+    ],
+    "sources": [
+      {
+        "word": "threat",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "warn",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "alarm",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "prevent",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 28\n场景词群 | 沙场争锋\n威胁、警告与预防\nthreat  n.  威胁\nwarn  v.  警告\nalarm  n.  警报\nprevent  v.  阻止；预防\n放进句子里\nStaff warned visitors about the threat and closed the pier to prevent entry.\n工作人员提醒参观者注意威胁，并关闭码头阻止进入。\n用法提醒\nwarn someone about；prevent someone from doing。\n雅思应用\n听力 Part 2 | 听懂场所警告\n轮到你了\n用 warn visitors about 写一句场所提醒。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nVisitor Centre\nSteward",
+    "example_en": "Staff warned visitors about the threat and closed the pier to prevent entry.",
+    "example_zh": "工作人员提醒参观者注意威胁，并关闭码头阻止进入。",
+    "examples": [
+      {
+        "en": "Staff warned visitors about the threat and closed the pier to prevent entry.",
+        "zh": "工作人员提醒参观者注意威胁，并关闭码头阻止进入。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "warn someone about；prevent someone from doing。",
+    "scene": "Fictional coastal storm: distant dark storm cloud threatens empty promenade, weather alarm light at visitor centre, steward warns visitors, closed barrier prevents access to exposed pier. Leaders to cloud risk, alarm device, spoken warning action and prevention barrier. No specific evacuation instructions, current forecasts or claims of guaranteed safety.",
+    "palette": "风暴灰蓝、警报橙红与封闭栏杆深蓝。",
+    "ielts": "听力 Part 2 | 听懂场所警告",
+    "practice": "用 warn visitors about 写一句场所提醒。",
+    "answer": "Staff warned visitors about the storm.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/threat",
+      "https://dictionary.cambridge.org/dictionary/english/warn",
+      "https://dictionary.cambridge.org/dictionary/english/alarm",
+      "https://dictionary.cambridge.org/dictionary/english/prevent"
+    ],
+    "image": "previews/28.webp"
+  },
+  {
+    "id": "29",
+    "page": 29,
+    "title": "冒犯与咄咄逼人的态度",
+    "kind": "contrast",
+    "targets": [
+      "offend",
+      "aggressive"
+    ],
+    "labels": [
+      {
+        "word": "offend",
+        "pos": "v.",
+        "zh": "冒犯"
+      },
+      {
+        "word": "aggressive",
+        "pos": "adj.",
+        "zh": "咄咄逼人的；好斗的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "offend",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "aggressive",
+        "physical_page": 239,
+        "printed_page": 228
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 29\n词义辨析 | 沙场争锋\n冒犯与咄咄逼人的态度\noffend  v.  冒犯\naggressive  adj.  咄咄逼人的；好斗的\n放进句子里\nHis aggressive manner offended the other participants.\n他咄咄逼人的态度冒犯了其他参与者。\n用法提醒\naggressive 可指好斗，也可在某些语境表示积极进取。\n雅思应用\n口语 Part 3 | 讨论沟通方式\n轮到你了\n用 offend 写一句沟通中的问题。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "His aggressive manner offended the other participants.",
+    "example_zh": "他咄咄逼人的态度冒犯了其他参与者。",
+    "examples": [
+      {
+        "en": "His aggressive manner offended the other participants.",
+        "zh": "他咄咄逼人的态度冒犯了其他参与者。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "aggressive 可指好斗，也可在某些语境表示积极进取。",
+    "scene": "Fictional team discussion: speaker leans forward with harsh impatient body language (aggressive), colleague visibly hurt by rude remark (offend action linked to hurt response). Facilitator calms discussion. No quoted slurs, real individuals, threat or physical violence.",
+    "palette": "刺耳橙红、受伤情绪灰紫与缓和青绿。",
+    "ielts": "口语 Part 3 | 讨论沟通方式",
+    "practice": "用 offend 写一句沟通中的问题。",
+    "answer": "A rude comment can offend other people.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/offend",
+      "https://dictionary.cambridge.org/dictionary/english/aggressive"
+    ],
+    "image": "previews/29.webp"
+  },
+  {
+    "id": "30",
+    "page": 30,
+    "title": "归责与责备",
+    "kind": "contrast",
+    "targets": [
+      "blame",
+      "reproach"
+    ],
+    "labels": [
+      {
+        "word": "blame",
+        "pos": "v.",
+        "zh": "归咎于；责怪"
+      },
+      {
+        "word": "reproach",
+        "pos": "v.",
+        "zh": "责备"
+      }
+    ],
+    "sources": [
+      {
+        "word": "blame",
+        "physical_page": 241,
+        "printed_page": 230
+      },
+      {
+        "word": "reproach",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 30\n词义辨析 | 沙场争锋\n归责与责备\nblame  v.  归咎于；责怪\nreproach  v.  责备\n放进句子里\nThey blamed the poor storage and reproached him for being careless.\n他们将问题归咎于存放不当，并责备他粗心。\n用法提醒\nblame 可强调归责；reproach 常带责备或失望。\n雅思应用\n阅读 | 区分责任与态度\n轮到你了\n用 blame something on 写一句归责。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "They blamed the poor storage and reproached him for being careless.",
+    "example_zh": "他们将问题归咎于存放不当，并责备他粗心。",
+    "examples": [
+      {
+        "en": "They blamed the poor storage and reproached him for being careless.",
+        "zh": "他们将问题归咎于存放不当，并责备他粗心。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "blame 可强调归责；reproach 常带责备或失望。",
+    "scene": "Theatre rehearsal after a prop is damaged: one person assigns blame to poor storage via pointing at actual cause, another reproaches a colleague with disappointed gesture about carelessness. Distinct but overlapping contexts, no humiliation, moral labeling or quoted insults.",
+    "palette": "归责靛蓝、责备灰紫与道具暖木。",
+    "ielts": "阅读 | 区分责任与态度",
+    "practice": "用 blame something on 写一句归责。",
+    "answer": "They blamed the delay on poor planning.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/blame",
+      "https://dictionary.cambridge.org/dictionary/english/reproach"
+    ],
+    "image": "previews/30.webp"
+  },
+  {
+    "id": "31",
+    "page": 31,
+    "title": "边界与侵扰",
+    "kind": "contrast",
+    "targets": [
+      "invade",
+      "trespass",
+      "intrude",
+      "violate"
+    ],
+    "labels": [
+      {
+        "word": "invade",
+        "pos": "v.",
+        "zh": "侵扰；侵犯"
+      },
+      {
+        "word": "trespass",
+        "pos": "v.",
+        "zh": "擅自进入"
+      },
+      {
+        "word": "intrude",
+        "pos": "v.",
+        "zh": "闯入；打扰"
+      },
+      {
+        "word": "violate",
+        "pos": "v.",
+        "zh": "违反；侵犯"
+      }
+    ],
+    "sources": [
+      {
+        "word": "invade",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "trespass",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "intrude",
+        "physical_page": 239,
+        "printed_page": 228
+      },
+      {
+        "word": "violate",
+        "physical_page": 239,
+        "printed_page": 228
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 31\n词义辨析 | 沙场争锋\n边界与侵扰\ninvade  v.  侵扰；侵犯\ntrespass  v.  擅自进入\nintrude  v.  闯入；打扰\nviolate  v.  违反；侵犯\n放进句子里\nThe workshop discussed how unwanted actions can invade privacy and violate rules.\n工作坊讨论了不受欢迎的行为如何侵犯隐私和违反规定。\n用法提醒\nintrude 可指打扰；trespass 常涉及未经许可进入场所。\n雅思应用\n阅读 | 理解隐私与边界话题\n轮到你了\n用 invade privacy 写一句讨论。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The workshop discussed how unwanted actions can invade privacy and violate rules.",
+    "example_zh": "工作坊讨论了不受欢迎的行为如何侵犯隐私和违反规定。",
+    "examples": [
+      {
+        "en": "The workshop discussed how unwanted actions can invade privacy and violate rules.",
+        "zh": "工作坊讨论了不受欢迎的行为如何侵犯隐私和违反规定。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "intrude 可指打扰；trespass 常涉及未经许可进入场所。",
+    "scene": "Privacy awareness exhibit with four clear fictional vignettes: prying into private letters invades privacy; entering a marked private garden without permission is trespass; interrupting a private conversation is intrude; ignoring venue rule and crossing barrier violates rules. No universal legal claim, surveillance technique or actionable crime instruction. Complete four labels on corresponding action.",
+    "palette": "私人空间青蓝、越界暗橙与规则深紫。",
+    "ielts": "阅读 | 理解隐私与边界话题",
+    "practice": "用 invade privacy 写一句讨论。",
+    "answer": "The article discusses actions that invade privacy.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/invade",
+      "https://dictionary.cambridge.org/dictionary/english/trespass",
+      "https://dictionary.cambridge.org/dictionary/english/intrude",
+      "https://dictionary.cambridge.org/dictionary/english/violate"
+    ],
+    "image": "previews/31.webp"
+  },
+  {
+    "id": "32",
+    "page": 32,
+    "title": "环绕与围住",
+    "kind": "contrast",
+    "targets": [
+      "surround",
+      "enclose"
+    ],
+    "labels": [
+      {
+        "word": "surround",
+        "pos": "v.",
+        "zh": "围绕"
+      },
+      {
+        "word": "enclose",
+        "pos": "v.",
+        "zh": "围住；封入"
+      }
+    ],
+    "sources": [
+      {
+        "word": "surround",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "enclose",
+        "physical_page": 240,
+        "printed_page": 229
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 32\n词义辨析 | 沙场争锋\n环绕与围住\nsurround  v.  围绕\nenclose  v.  围住；封入\n放进句子里\nTrees surround the house, and a fence encloses the garden.\n树木围绕着房屋，围栏围住花园。\n用法提醒\nsurround 强调环绕；enclose 也可表示随信附上。\n雅思应用\n口语 Part 2 | 描述居住环境\n轮到你了\n用 be surrounded by 描述一个地方。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "Trees surround the house, and a fence encloses the garden.",
+    "example_zh": "树木围绕着房屋，围栏围住花园。",
+    "examples": [
+      {
+        "en": "Trees surround the house, and a fence encloses the garden.",
+        "zh": "树木围绕着房屋，围栏围住花园。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "surround 强调环绕；enclose 也可表示随信附上。",
+    "scene": "One cottage garden: trees surround house naturally on several sides; continuous fence encloses vegetable plot; small inset gardener encloses a seed list in an envelope for second meaning. Main two labels point at trees arrangement and fence, no duplicate list; inset no extra target tags.",
+    "palette": "树林绿、围栏木赭与信封米白。",
+    "ielts": "口语 Part 2 | 描述居住环境",
+    "practice": "用 be surrounded by 描述一个地方。",
+    "answer": "The cottage is surrounded by trees.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/surround",
+      "https://dictionary.cambridge.org/dictionary/english/enclose"
+    ],
+    "image": "previews/32.webp"
+  },
+  {
+    "id": "33",
+    "page": 33,
+    "title": "暂停、停下与停止",
+    "kind": "contrast",
+    "targets": [
+      "pause",
+      "halt",
+      "cease"
+    ],
+    "labels": [
+      {
+        "word": "pause",
+        "pos": "v.",
+        "zh": "暂停"
+      },
+      {
+        "word": "halt",
+        "pos": "v.",
+        "zh": "停下"
+      },
+      {
+        "word": "cease",
+        "pos": "v.",
+        "zh": "停止"
+      }
+    ],
+    "sources": [
+      {
+        "word": "pause",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "halt",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "cease",
+        "physical_page": 240,
+        "printed_page": 229
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 33\n词义辨析 | 沙场争锋\n暂停、停下与停止\npause  v.  暂停\nhalt  v.  停下\ncease  v.  停止\nWe paused for a rest after the car halted and the rain ceased.\n汽车停下、雨停后，我们暂停休息。\n用法提醒\n三词均涉及停止；pause 常有暂歇之意，cease 较正式。\n雅思应用\n阅读 | 理解动作与事件的变化\n轮到你了\n用 pause for 写一句活动过程。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "We paused for a rest after the car halted and the rain ceased.",
+    "example_zh": "汽车停下、雨停后，我们暂停休息。",
+    "examples": [
+      {
+        "en": "We paused for a rest after the car halted and the rain ceased.",
+        "zh": "汽车停下、雨停后，我们暂停休息。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "三词均涉及停止；pause 常有暂歇之意，cease 较正式。",
+    "scene": "One rainy afternoon across three connected moments: cyclist pauses for a short rest under cafe awning, arriving car comes to halt at curb, rain ceases and sun appears beyond window. Labels to exact event; no claim cease always permanent or different legal stages.",
+    "palette": "雨天蓝灰、休息咖啡暖棕与雨后淡金。",
+    "ielts": "阅读 | 理解动作与事件的变化",
+    "practice": "用 pause for 写一句活动过程。",
+    "answer": "We paused for a short rest.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/pause",
+      "https://dictionary.cambridge.org/dictionary/english/halt",
+      "https://dictionary.cambridge.org/dictionary/english/cease"
+    ],
+    "image": "previews/33.webp"
+  },
+  {
+    "id": "34",
+    "page": 34,
+    "title": "反对、抗议与反驳",
+    "kind": "contrast",
+    "targets": [
+      "oppose",
+      "protest",
+      "counter",
+      "refute"
+    ],
+    "labels": [
+      {
+        "word": "oppose",
+        "pos": "v.",
+        "zh": "反对"
+      },
+      {
+        "word": "protest",
+        "pos": "v.",
+        "zh": "抗议"
+      },
+      {
+        "word": "counter",
+        "pos": "v.",
+        "zh": "反驳；反击"
+      },
+      {
+        "word": "refute",
+        "pos": "v.",
+        "zh": "驳斥"
+      }
+    ],
+    "sources": [
+      {
+        "word": "oppose",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "protest",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "counter",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "refute",
+        "physical_page": 244,
+        "printed_page": 233
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 34\n词义辨析 | 沙场争锋\n反对、抗议与反驳\noppose  v.  反对\nprotest  v.  抗议\ncounter  v.  反驳；反击\nrefute  v.  驳斥\nThe team opposed the plan and used evidence to refute the claim.\n团队反对该计划，并用证据驳斥该说法。\n用法提醒\nrefute 常强调指出或证明说法错误；不只表达不喜欢。\n雅思应用\n写作 Task 2 | 用理由回应不同观点\n轮到你了\n用 refute a claim 写一句讨论。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nLibrary Opening Proposal",
+    "example_en": "The team opposed the plan and used evidence to refute the claim.",
+    "example_zh": "团队反对该计划，并用证据驳斥该说法。",
+    "examples": [
+      {
+        "en": "The team opposed the plan and used evidence to refute the claim.",
+        "zh": "团队反对该计划，并用证据驳斥该说法。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "refute 常强调指出或证明说法错误；不只表达不喜欢。",
+    "scene": "Community debate on fictional library opening proposal: participant opposes a plan, another protests unsatisfactory arrangements with a blank petition card, speaker counters an argument with an alternative reason, reviewer refutes an incorrect claim using matching factual records. Four separate actions in generous main debate panorama, no real political campaign or data claim.",
+    "palette": "分歧橙紫、证据青蓝与讨论暖木。",
+    "ielts": "写作 Task 2 | 用理由回应不同观点",
+    "practice": "用 refute a claim 写一句讨论。",
+    "answer": "The evidence may refute the claim.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/oppose",
+      "https://dictionary.cambridge.org/dictionary/english/protest",
+      "https://dictionary.cambridge.org/dictionary/english/counter",
+      "https://dictionary.cambridge.org/dictionary/english/refute"
+    ],
+    "image": "previews/34.webp"
+  },
+  {
+    "id": "35",
+    "page": 35,
+    "title": "oppress",
+    "kind": "word",
+    "targets": [
+      "oppress"
+    ],
+    "labels": [
+      {
+        "word": "oppress",
+        "pos": "v.",
+        "zh": "压迫；使受压抑"
+      }
+    ],
+    "sources": [
+      {
+        "word": "oppress",
+        "physical_page": 240,
+        "printed_page": 229
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 35\n单词精讲 | 沙场争锋\noppress\n/ə'pres/  v.\n压迫；使受压抑\n以不公正的权力或负担压制他人。\n放进句子里\nThe novel describes a ruler who oppressed the people.\n小说描写了一个压迫民众的统治者。\n常用搭配\noppress the people  压迫民众\nan oppressive ruler  压迫性的统治者\nfeel oppressed  感到受压抑\n用法提醒\noppress 强调不公正地压迫或限制。\n雅思应用\n阅读 | 理解历史小说中的权力关系\n轮到你了\n用 oppress 写一句小说主题。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The novel describes a ruler who oppressed the people.",
+    "example_zh": "小说描写了一个压迫民众的统治者。",
+    "examples": [
+      {
+        "en": "The novel describes a ruler who oppressed the people.",
+        "zh": "小说描写了一个压迫民众的统治者。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "oppress the people",
+        "压迫民众"
+      ],
+      [
+        "an oppressive ruler",
+        "压迫性的统治者"
+      ],
+      [
+        "feel oppressed",
+        "感到受压抑"
+      ]
+    ],
+    "notes": "oppress 强调不公正地压迫或限制。",
+    "scene": "Large word/IPA. Fictional storybook scene: a tyrannical ruler imposes unfair burdens and silences ordinary townspeople, shown as heavy unlettered rule sheets and locked speaking lectern. No actual country, real group, harm methods, dehumanization or current political claim.",
+    "palette": "压迫深紫、沉重灰赭与微弱暖光，突出受压抑。",
+    "ielts": "阅读 | 理解历史小说中的权力关系",
+    "practice": "用 oppress 写一句小说主题。",
+    "answer": "The story examines how power can oppress people.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/oppress"
+    ],
+    "ipa": "/əˈpres/",
+    "definition": "以不公正的权力或负担压制他人。",
+    "image": "previews/35.webp"
+  },
+  {
+    "id": "36",
+    "page": 36,
+    "title": "反抗与反抗者",
+    "kind": "scene",
+    "targets": [
+      "revolt",
+      "rebel"
+    ],
+    "labels": [
+      {
+        "word": "revolt",
+        "pos": "n.",
+        "zh": "反抗；起义"
+      },
+      {
+        "word": "rebel",
+        "pos": "n.",
+        "zh": "反抗者"
+      }
+    ],
+    "sources": [
+      {
+        "word": "revolt",
+        "physical_page": 241,
+        "printed_page": 230
+      },
+      {
+        "word": "rebel",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 36\n场景词群 | 沙场争锋\n反抗与反抗者\nrevolt  n.  反抗；起义\nrebel  n.  反抗者\n放进句子里\nThe story follows a rebel during a revolt.\n故事追随一名反抗者在一次起义中的经历。\n用法提醒\nrebel 作名词时重音在前；作动词时重音常在后。\n雅思应用\n阅读 | 区分人物与集体事件\n轮到你了\n用 revolt 写一句故事背景。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The story follows a rebel during a revolt.",
+    "example_zh": "故事追随一名反抗者在一次起义中的经历。",
+    "examples": [
+      {
+        "en": "The story follows a rebel during a revolt.",
+        "zh": "故事追随一名反抗者在一次起义中的经历。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "rebel 作名词时重音在前；作动词时重音常在后。",
+    "scene": "Fictional historical theatre scene: townspeople collectively refuse unfair rules at a public square, a central fictional rebel speaks within the group. revolt brackets the collective action, rebel points to a participant. Peaceful stage depiction, no real political targets, weapons, tactics or violent acts.",
+    "palette": "戏剧深赭、抗争暗红与人物衣着蓝灰。",
+    "ielts": "阅读 | 区分人物与集体事件",
+    "practice": "用 revolt 写一句故事背景。",
+    "answer": "The novel is set during a revolt.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/revolt",
+      "https://dictionary.cambridge.org/dictionary/english/rebel"
+    ],
+    "image": "previews/36.webp"
+  },
+  {
+    "id": "37",
+    "page": 37,
+    "title": "背叛与背叛者",
+    "kind": "scene",
+    "targets": [
+      "betray",
+      "traitor"
+    ],
+    "labels": [
+      {
+        "word": "betray",
+        "pos": "v.",
+        "zh": "背叛"
+      },
+      {
+        "word": "traitor",
+        "pos": "n.",
+        "zh": "背叛者；叛徒"
+      }
+    ],
+    "sources": [
+      {
+        "word": "betray",
+        "physical_page": 241,
+        "printed_page": 230
+      },
+      {
+        "word": "traitor",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 37\n场景词群 | 沙场争锋\n背叛与背叛者\nbetray  v.  背叛\ntraitor  n.  背叛者；叛徒\n放进句子里\nA traitor betrayed the group in the story.\n故事中，一名背叛者背叛了团体。\n用法提醒\nbetray 是动作；traitor 指背叛某种忠诚关系的人。\n雅思应用\n阅读 | 跟进冒险小说的人物关系\n轮到你了\n用 betray someone 写一句虚构情节。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nbetray  v. 背叛",
+    "example_en": "A traitor betrayed the group in the story.",
+    "example_zh": "故事中，一名背叛者背叛了团体。",
+    "examples": [
+      {
+        "en": "A traitor betrayed the group in the story.",
+        "zh": "故事中，一名背叛者背叛了团体。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "betray 是动作；traitor 指背叛某种忠诚关系的人。",
+    "scene": "Fictional adventure book: character breaks a team promise by secretly handing over a sealed unlettered team document; disappointed team discovers broken trust. betray leader to breach-of-trust action; traitor to fictional disloyal character. No actual identity, secrets, espionage technique or real target.",
+    "palette": "信任青蓝、背叛阴影灰紫与文书暖纸。",
+    "ielts": "阅读 | 跟进冒险小说的人物关系",
+    "practice": "用 betray someone 写一句虚构情节。",
+    "answer": "A character betrayed his friends.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/betray",
+      "https://dictionary.cambridge.org/dictionary/english/traitor"
+    ],
+    "image": "previews/37.webp"
+  },
+  {
+    "id": "38",
+    "page": 38,
+    "title": "treason",
+    "kind": "word",
+    "targets": [
+      "treason"
+    ],
+    "labels": [
+      {
+        "word": "treason",
+        "pos": "n.",
+        "zh": "叛国罪"
+      }
+    ],
+    "sources": [
+      {
+        "word": "treason",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 38\n单词精讲 | 沙场争锋\ntreason\n/'tri:.zən/  n.\n叛国罪\n背叛国家的犯罪行为；具体法律定义因制度而异。\n放进句子里\nThe chapter explains the meaning of treason in historical texts.\n本章解释了历史文本中叛国罪的含义。\n常用搭配\naccused of treason  被指控叛国\na charge of treason  叛国指控\na treason trial  叛国案审判\n用法提醒\n法律上的具体构成依地区和制度而定。\n雅思应用\n阅读 | 理解历史与法律术语\n轮到你了\n用 treason 写一句教材内容介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The chapter explains the meaning of treason in historical texts.",
+    "example_zh": "本章解释了历史文本中叛国罪的含义。",
+    "examples": [
+      {
+        "en": "The chapter explains the meaning of treason in historical texts.",
+        "zh": "本章解释了历史文本中叛国罪的含义。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "accused of treason",
+        "被指控叛国"
+      ],
+      [
+        "a charge of treason",
+        "叛国指控"
+      ],
+      [
+        "a treason trial",
+        "叛国案审判"
+      ]
+    ],
+    "notes": "法律上的具体构成依地区和制度而定。",
+    "scene": "Large word/IPA. Historical-law classroom studies a generic fictional case record concerning betrayal of a state, with neutral law book and unlettered state seal. Do not label real people/countries traitors or state legal requirements, penalties or procedures. No violence or execution imagery.",
+    "palette": "历史法典深蓝、档案灰紫与印章暗赭。",
+    "ielts": "阅读 | 理解历史与法律术语",
+    "practice": "用 treason 写一句教材内容介绍。",
+    "answer": "The textbook includes a section on treason.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/treason"
+    ],
+    "ipa": "/ˈtriː.zən/",
+    "definition": "背叛国家的犯罪行为；具体法律定义因制度而异。",
+    "image": "previews/38.webp"
+  },
+  {
+    "id": "39",
+    "page": 39,
+    "title": "patriot",
+    "kind": "word",
+    "targets": [
+      "patriot"
+    ],
+    "labels": [
+      {
+        "word": "patriot",
+        "pos": "n.",
+        "zh": "爱国者"
+      }
+    ],
+    "sources": [
+      {
+        "word": "patriot",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 39\n单词精讲 | 沙场争锋\npatriot\n/'pæt.ri.ət/  n.\n爱国者\n热爱并关心自己国家的人。\n放进句子里\nThe biography portrays her as a patriot who cared for her country.\n传记将她描绘为关心祖国的爱国者。\n常用搭配\na devoted patriot  热忱的爱国者\na patriot’s story  爱国者的故事\npatriotism  爱国主义\n用法提醒\npatriot 表示热爱祖国的人，不等于具体政治立场。\n雅思应用\n阅读 | 理解人物传记中的评价\n轮到你了\n用 patriot 写一句传记介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The biography portrays her as a patriot who cared for her country.",
+    "example_zh": "传记将她描绘为关心祖国的爱国者。",
+    "examples": [
+      {
+        "en": "The biography portrays her as a patriot who cared for her country.",
+        "zh": "传记将她描绘为关心祖国的爱国者。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a devoted patriot",
+        "热忱的爱国者"
+      ],
+      [
+        "a patriot’s story",
+        "爱国者的故事"
+      ],
+      [
+        "patriotism",
+        "爱国主义"
+      ]
+    ],
+    "notes": "patriot 表示热爱祖国的人，不等于具体政治立场。",
+    "scene": "Large word/IPA. Fictional biography exhibit portrays adult caring deeply for homeland through community service and preservation of shared heritage. No real national symbols, ideological comparison, coercion, claim about appearance or political opponents. Loving care for homeland visible in repairing historical community space.",
+    "palette": "家园绿、历史建筑暖赭与守护金色。",
+    "ielts": "阅读 | 理解人物传记中的评价",
+    "practice": "用 patriot 写一句传记介绍。",
+    "answer": "The book describes a well-known patriot.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/patriot"
+    ],
+    "ipa": "/ˈpæt.ri.ət/",
+    "definition": "热爱并关心自己国家的人。",
+    "image": "previews/39.webp"
+  },
+  {
+    "id": "40",
+    "page": 40,
+    "title": "证据与证明",
+    "kind": "contrast",
+    "targets": [
+      "evidence",
+      "proof"
+    ],
+    "labels": [
+      {
+        "word": "evidence",
+        "pos": "n.",
+        "zh": "证据"
+      },
+      {
+        "word": "proof",
+        "pos": "n.",
+        "zh": "证明；证据"
+      }
+    ],
+    "sources": [
+      {
+        "word": "evidence",
+        "physical_page": 241,
+        "printed_page": 230
+      },
+      {
+        "word": "proof",
+        "physical_page": 241,
+        "printed_page": 230
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 40\n词义辨析 | 沙场争锋\n证据与证明\nevidence  n.  证据\nproof  n.  证明；证据\n放进句子里\nThe researcher examined the evidence and asked for proof of purchase.\n研究人员检查证据，并要求提供购买证明。\n用法提醒\nevidence 通常不可数；proof 常见于 proof of purchase。\n雅思应用\n阅读 | 判断材料如何支持结论\n轮到你了\n用 evidence 写一句研究描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The researcher examined the evidence and asked for proof of purchase.",
+    "example_zh": "研究人员检查证据，并要求提供购买证明。",
+    "examples": [
+      {
+        "en": "The researcher examined the evidence and asked for proof of purchase.",
+        "zh": "研究人员检查证据，并要求提供购买证明。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "evidence 通常不可数；proof 常见于 proof of purchase。",
+    "scene": "Two connected museum research examples: pottery fragments support a hypothesis as evidence, purchase receipt establishes a specific purchase as proof. Detailed researcher matching object records; no claim all evidence is proof or that every proof is absolute. Leaders to fragment set and receipt.",
+    "palette": "研究青蓝、陶片赭棕与证明文件柔绿。",
+    "ielts": "阅读 | 判断材料如何支持结论",
+    "practice": "用 evidence 写一句研究描述。",
+    "answer": "The study provides useful evidence.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/evidence",
+      "https://dictionary.cambridge.org/dictionary/english/proof"
+    ],
+    "image": "previews/40.webp"
+  },
+  {
+    "id": "41",
+    "page": 41,
+    "title": "恐惧、惧怕与使人害怕",
+    "kind": "contrast",
+    "targets": [
+      "terror",
+      "dread",
+      "frighten"
+    ],
+    "labels": [
+      {
+        "word": "terror",
+        "pos": "n.",
+        "zh": "惊恐"
+      },
+      {
+        "word": "dread",
+        "pos": "v.",
+        "zh": "惧怕；担心"
+      },
+      {
+        "word": "frighten",
+        "pos": "v.",
+        "zh": "使害怕"
+      }
+    ],
+    "sources": [
+      {
+        "word": "terror",
+        "physical_page": 241,
+        "printed_page": 230
+      },
+      {
+        "word": "dread",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "frighten",
+        "physical_page": 242,
+        "printed_page": 231
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 41\n词义辨析 | 沙场争锋\n恐惧、惧怕与使人害怕\nterror  n.  惊恐\ndread  v.  惧怕；担心\nfrighten  v.  使害怕\n放进句子里\nShe dreaded the scene, and the sudden noise frightened her.\n她惧怕那个场景，突如其来的声响吓到了她。\n用法提醒\ndread 常指事前惧怕；frighten 指使人害怕。\n雅思应用\n口语 Part 2 | 描述一次紧张的经历\n轮到你了\n用 frighten 写一句虚构情节。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "She dreaded the scene, and the sudden noise frightened her.",
+    "example_zh": "她惧怕那个场景，突如其来的声响吓到了她。",
+    "examples": [
+      {
+        "en": "She dreaded the scene, and the sudden noise frightened her.",
+        "zh": "她惧怕那个场景，突如其来的声响吓到了她。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "dread 常指事前惧怕；frighten 指使人害怕。",
+    "scene": "Adult theatre workshop in a harmless haunted-play rehearsal: actor dreads an upcoming frightening scene while waiting; sudden stage ghost prop frightens an adult; terror label to intense fear reaction in a fictional illustrated performance inset. Clearly stage context, no injuries, gore or threat to real person.",
+    "palette": "舞台靛紫、惊吓亮橙与后台暖金。",
+    "ielts": "口语 Part 2 | 描述一次紧张的经历",
+    "practice": "用 frighten 写一句虚构情节。",
+    "answer": "The sudden noise frightened the audience.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/terror",
+      "https://dictionary.cambridge.org/dictionary/english/dread",
+      "https://dictionary.cambridge.org/dictionary/english/frighten"
+    ],
+    "image": "previews/41.webp"
+  },
+  {
+    "id": "42",
+    "page": 42,
+    "title": "糟糕与极好别混淆",
+    "kind": "contrast",
+    "targets": [
+      "terrible",
+      "horrible",
+      "terrific"
+    ],
+    "labels": [
+      {
+        "word": "terrible",
+        "pos": "adj.",
+        "zh": "糟糕的；可怕的"
+      },
+      {
+        "word": "horrible",
+        "pos": "adj.",
+        "zh": "糟糕的；可怕的"
+      },
+      {
+        "word": "terrific",
+        "pos": "adj.",
+        "zh": "极好的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "terrible",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "horrible",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "terrific",
+        "physical_page": 242,
+        "printed_page": 231
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 42\n词义辨析 | 沙场争锋\n糟糕与极好别混淆\nterrible  adj.  糟糕的；可怕的\nhorrible  adj.  糟糕的；可怕的\nterrific  adj.  极好的\n放进句子里\nThe weather was terrible, but the performance was terrific.\n天气很糟糕，但演出精彩极了。\n用法提醒\nterrific 常表示极好的，也可强调程度很大。\n雅思应用\n口语 Part 2 | 评价一次活动\n轮到你了\n用 terrific 写一句正面评价。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nTHEATRE",
+    "example_en": "The weather was terrible, but the performance was terrific.",
+    "example_zh": "天气很糟糕，但演出精彩极了。",
+    "examples": [
+      {
+        "en": "The weather was terrible, but the performance was terrific.",
+        "zh": "天气很糟糕，但演出精彩极了。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "terrific 常表示极好的，也可强调程度很大。",
+    "scene": "One theatre outing with contrasting moments: terrible heavy rain spoils arrival, horrible leak leaves a wet uncomfortable waiting area, then a terrific performance delights the audience in warm stage light. Three distinct meaningful tagged scenes, terrible/horrible overlapping not rigidly separate concepts.",
+    "palette": "糟糕天气冷灰蓝，精彩演出暖金与酒红。",
+    "ielts": "口语 Part 2 | 评价一次活动",
+    "practice": "用 terrific 写一句正面评价。",
+    "answer": "The concert was terrific.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/terrible",
+      "https://dictionary.cambridge.org/dictionary/english/horrible",
+      "https://dictionary.cambridge.org/dictionary/english/terrific"
+    ],
+    "image": "previews/42.webp"
+  },
+  {
+    "id": "43",
+    "page": 43,
+    "title": "turbulent",
+    "kind": "word",
+    "targets": [
+      "turbulent"
+    ],
+    "labels": [
+      {
+        "word": "turbulent",
+        "pos": "adj.",
+        "zh": "汹涌的；动荡的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "turbulent",
+        "physical_page": 242,
+        "printed_page": 231
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 43\n单词精讲 | 沙场争锋\nturbulent\n/'tɜ:bjə.lənt/  adj.\n汹涌的；动荡的\n剧烈变化、混乱不稳或波涛汹涌的。\n放进句子里\nThe boat stayed in the harbour because the sea was turbulent.\n由于海面波涛汹涌，船留在港内。\n常用搭配\nturbulent water  湍急的水\na turbulent period  动荡时期\nturbulent conditions  不稳定状况\n用法提醒\n可形容水流、空气，也可形容动荡的时期。\n雅思应用\n阅读 | 理解自然环境与比喻描写\n轮到你了\n用 turbulent 描述海面。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The boat stayed in the harbour because the sea was turbulent.",
+    "example_zh": "由于海面波涛汹涌，船留在港内。",
+    "examples": [
+      {
+        "en": "The boat stayed in the harbour because the sea was turbulent.",
+        "zh": "由于海面波涛汹涌，船留在港内。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "turbulent water",
+        "湍急的水"
+      ],
+      [
+        "a turbulent period",
+        "动荡时期"
+      ],
+      [
+        "turbulent conditions",
+        "不稳定状况"
+      ]
+    ],
+    "notes": "可形容水流、空气，也可形容动荡的时期。",
+    "scene": "Large word/IPA. Main seascape with irregular churning waves and dark wind-driven water, boat remains safely moored in harbour. A small secondary old diary page suggests a turbulent period without real war/current claims. No dangerous sailing instruction.",
+    "palette": "海水深蓝、浪花灰白与岸灯暖金，突出动荡。",
+    "ielts": "阅读 | 理解自然环境与比喻描写",
+    "practice": "用 turbulent 描述海面。",
+    "answer": "The sea was turbulent that evening.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/turbulent"
+    ],
+    "ipa": "/ˈtɜː.bjə.lənt/",
+    "definition": "剧烈变化、混乱不稳或波涛汹涌的。",
+    "image": "previews/43.webp"
+  },
+  {
+    "id": "44",
+    "page": 44,
+    "title": "紧张气氛与混乱",
+    "kind": "contrast",
+    "targets": [
+      "tension",
+      "turmoil"
+    ],
+    "labels": [
+      {
+        "word": "tension",
+        "pos": "n.",
+        "zh": "紧张"
+      },
+      {
+        "word": "turmoil",
+        "pos": "n.",
+        "zh": "混乱；骚动"
+      }
+    ],
+    "sources": [
+      {
+        "word": "tension",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "turmoil",
+        "physical_page": 242,
+        "printed_page": 231
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 44\n词义辨析 | 沙场争锋\n紧张气氛与混乱\ntension  n.  紧张\nturmoil  n.  混乱；骚动\nTension grew as the backstage confusion turned into turmoil.\n后台的混乱加剧，紧张气氛也随之上升。\n用法提醒\ntension 可指紧张气氛；turmoil 强调混乱状态。\n雅思应用\n阅读 | 理解情绪与场面描写\n轮到你了\n用 tension 写一句活动前的气氛。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "Tension grew as the backstage confusion turned into turmoil.",
+    "example_zh": "后台的混乱加剧，紧张气氛也随之上升。",
+    "examples": [
+      {
+        "en": "Tension grew as the backstage confusion turned into turmoil.",
+        "zh": "后台的混乱加剧，紧张气氛也随之上升。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "tension 可指紧张气氛；turmoil 强调混乱状态。",
+    "scene": "Theatre backstage before opening: silent anticipatory tension among waiting cast with clock and held breath; a separate moment of misplaced props and confused instructions creates turmoil. No disaster injury, both emotions/conditions visually concrete.",
+    "palette": "等待靛蓝、混乱橙紫与后台暖赭。",
+    "ielts": "阅读 | 理解情绪与场面描写",
+    "practice": "用 tension 写一句活动前的气氛。",
+    "answer": "There was tension before the performance.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/tension",
+      "https://dictionary.cambridge.org/dictionary/english/turmoil"
+    ],
+    "image": "previews/44.webp"
+  },
+  {
+    "id": "45",
+    "page": 45,
+    "title": "情境、场合与事件",
+    "kind": "scene",
+    "targets": [
+      "scenario",
+      "occasion",
+      "event",
+      "matter"
+    ],
+    "labels": [
+      {
+        "word": "scenario",
+        "pos": "n.",
+        "zh": "情境"
+      },
+      {
+        "word": "occasion",
+        "pos": "n.",
+        "zh": "场合"
+      },
+      {
+        "word": "event",
+        "pos": "n.",
+        "zh": "活动；事件"
+      },
+      {
+        "word": "matter",
+        "pos": "n.",
+        "zh": "事情；问题"
+      }
+    ],
+    "sources": [
+      {
+        "word": "scenario",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "occasion",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "event",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "matter",
+        "physical_page": 245,
+        "printed_page": 234
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 45\n场景词群 | 沙场争锋\n情境、场合与事件\nscenario  n.  情境\noccasion  n.  场合\nevent  n.  活动；事件\nmatter  n.  事情；问题\n放进句子里\nThe team discussed a rainy-day scenario before the opening event.\n团队在开幕活动前讨论了下雨的情境。\n用法提醒\noccasion 常指特定场合；matter 可指正在讨论的事情。\n雅思应用\n听力 Part 3 | 理解活动策划\n轮到你了\n用 scenario 写一句策划讨论。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nAgenda",
+    "example_en": "The team discussed a rainy-day scenario before the opening event.",
+    "example_zh": "团队在开幕活动前讨论了下雨的情境。",
+    "examples": [
+      {
+        "en": "The team discussed a rainy-day scenario before the opening event.",
+        "zh": "团队在开幕活动前讨论了下雨的情境。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "occasion 常指特定场合；matter 可指正在讨论的事情。",
+    "scene": "Community open-day planning: hypothetical rainy-day scenario drawn in thought inset, opening ceremony shown as special occasion, event brackets whole public open day, matter points to one practical issue being discussed on agenda. Main setting real preparations, four precise leaders; no repeated definitions strip.",
+    "palette": "活动绿橙、假设雨景青蓝和庆典暖金。",
+    "ielts": "听力 Part 3 | 理解活动策划",
+    "practice": "用 scenario 写一句策划讨论。",
+    "answer": "We discussed a scenario in which it rains.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/scenario",
+      "https://dictionary.cambridge.org/dictionary/english/occasion",
+      "https://dictionary.cambridge.org/dictionary/english/event",
+      "https://dictionary.cambridge.org/dictionary/english/matter"
+    ],
+    "image": "previews/45.webp"
+  },
+  {
+    "id": "46",
+    "page": 46,
+    "title": "界限、限度与缰绳",
+    "kind": "scene",
+    "targets": [
+      "limit",
+      "boundary",
+      "rein"
+    ],
+    "labels": [
+      {
+        "word": "limit",
+        "pos": "n.",
+        "zh": "限度"
+      },
+      {
+        "word": "boundary",
+        "pos": "n.",
+        "zh": "边界"
+      },
+      {
+        "word": "rein",
+        "pos": "n.",
+        "zh": "缰绳"
+      }
+    ],
+    "sources": [
+      {
+        "word": "limit",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "boundary",
+        "physical_page": 242,
+        "printed_page": 231
+      },
+      {
+        "word": "rein",
+        "physical_page": 243,
+        "printed_page": 232
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 46\n场景词群 | 沙场争锋\n界限、限度与缰绳\nlimit  n.  限度\nboundary  n.  边界\nrein  n.  缰绳\n放进句子里\nThe rider held the reins and stayed within the boundary of the practice area.\n骑手握着缰绳，留在练习区域的边界内。\n用法提醒\nrein 常用复数 reins；limit 强调限度，boundary 强调界线。\n雅思应用\n口语 Part 2 | 描述一次户外活动\n轮到你了\n用 boundary 描述活动区域。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The rider held the reins and stayed within the boundary of the practice area.",
+    "example_zh": "骑手握着缰绳，留在练习区域的边界内。",
+    "examples": [
+      {
+        "en": "The rider held the reins and stayed within the boundary of the practice area.",
+        "zh": "骑手握着缰绳，留在练习区域的边界内。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "rein 常用复数 reins；limit 强调限度，boundary 强调界线。",
+    "scene": "Calm riding-school paddock: fence marks property boundary, separate practice area has clear allowed-range limit marked by poles, an instructor holds a horse rein. Natural correct strap to bridle, no riding technique, harsh pulling or false legal claims. Main garden/horse scene generous.",
+    "palette": "牧场绿、木栏赭色与缰绳深棕。",
+    "ielts": "口语 Part 2 | 描述一次户外活动",
+    "practice": "用 boundary 描述活动区域。",
+    "answer": "A fence marks the boundary of the field.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/limit",
+      "https://dictionary.cambridge.org/dictionary/english/boundary",
+      "https://dictionary.cambridge.org/dictionary/english/rein"
+    ],
+    "image": "previews/46.webp"
+  },
+  {
+    "id": "47",
+    "page": 47,
+    "title": "比赛与竞争关系",
+    "kind": "scene",
+    "targets": [
+      "compete",
+      "contest",
+      "contend",
+      "rival",
+      "competitor"
+    ],
+    "labels": [
+      {
+        "word": "compete",
+        "pos": "v.",
+        "zh": "竞争；参赛"
+      },
+      {
+        "word": "contest",
+        "pos": "n.",
+        "zh": "比赛"
+      },
+      {
+        "word": "contend",
+        "pos": "v.",
+        "zh": "争夺"
+      },
+      {
+        "word": "rival",
+        "pos": "n.",
+        "zh": "对手"
+      },
+      {
+        "word": "competitor",
+        "pos": "n.",
+        "zh": "参赛者；竞争者"
+      }
+    ],
+    "sources": [
+      {
+        "word": "compete",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "contest",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "contend",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "rival",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "competitor",
+        "physical_page": 243,
+        "printed_page": 232
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 47\n场景词群 | 沙场争锋\n比赛与竞争关系\ncompete  v.  竞争；参赛\ncontest  n.  比赛\ncontend  v.  争夺\nrival  n.  对手\ncompetitor  n.  参赛者；竞争者\n放进句子里\nThe competitors competed in a contest and contended for the title.\n参赛者参加比赛，争夺冠军。\n用法提醒\ncontend for 可表示争夺；rival 与 competitor 可有重叠。\n雅思应用\n口语 Part 2 | 描述一场比赛\n轮到你了\n用 compete in 写一句参赛经历。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n217\n218",
+    "example_en": "The competitors competed in a contest and contended for the title.",
+    "example_zh": "参赛者参加比赛，争夺冠军。",
+    "examples": [
+      {
+        "en": "The competitors competed in a contest and contended for the title.",
+        "zh": "参赛者参加比赛，争夺冠军。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "contend for 可表示争夺；rival 与 competitor 可有重叠。",
+    "scene": "One track-and-field contest: contest bracket whole meet, competitor to one runner, rival label uses paired leader between two competing runners, compete to race action, contend to runners striving for title by finish-line trophy motif. Five complete tags placed with generous space; no claim rivalry means hostility or actual sport results.",
+    "palette": "跑道赤陶、参赛服蓝绿与终点金色。",
+    "ielts": "口语 Part 2 | 描述一场比赛",
+    "practice": "用 compete in 写一句参赛经历。",
+    "answer": "I competed in a local running contest.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/compete",
+      "https://dictionary.cambridge.org/dictionary/english/contest",
+      "https://dictionary.cambridge.org/dictionary/english/contend",
+      "https://dictionary.cambridge.org/dictionary/english/rival",
+      "https://dictionary.cambridge.org/dictionary/english/competitor"
+    ],
+    "image": "previews/47.webp"
+  },
+  {
+    "id": "48",
+    "page": 48,
+    "title": "enemy",
+    "kind": "word",
+    "targets": [
+      "enemy"
+    ],
+    "labels": [
+      {
+        "word": "enemy",
+        "pos": "n.",
+        "zh": "敌人；敌手"
+      }
+    ],
+    "sources": [
+      {
+        "word": "enemy",
+        "physical_page": 243,
+        "printed_page": 232
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 48\n单词精讲 | 沙场争锋\nenemy\n/'en.ə.mi/  n.\n敌人；敌手\n处于敌对关系的人或团体。\n放进句子里\nThe novel describes a meeting between former enemies.\n小说描述了昔日敌人之间的一次会面。\n常用搭配\na former enemy  昔日敌人\nface an enemy  面对敌人\nmake an enemy  树敌\n用法提醒\nenemy 强调敌对关系，不等于一般参赛对手。\n雅思应用\n阅读 | 理解人物关系的变化\n轮到你了\n用 former enemies 写一句故事介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The novel describes a meeting between former enemies.",
+    "example_zh": "小说描述了昔日敌人之间的一次会面。",
+    "examples": [
+      {
+        "en": "The novel describes a meeting between former enemies.",
+        "zh": "小说描述了昔日敌人之间的一次会面。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a former enemy",
+        "昔日敌人"
+      ],
+      [
+        "face an enemy",
+        "面对敌人"
+      ],
+      [
+        "make an enemy",
+        "树敌"
+      ]
+    ],
+    "notes": "enemy 强调敌对关系，不等于一般参赛对手。",
+    "scene": "Large word/IPA. Fictional historical novel exhibition: two formerly opposing characters meet across a table under separate plain banners, then discuss peace. No real country, uniforms, enemy identity inferred by ethnicity, dehumanization or violent act. Former opposition conveyed by crossed-out opposing arrows behind them.",
+    "palette": "对立冷蓝紫、和谈暖赭，表现敌对关系的变化。",
+    "ielts": "阅读 | 理解人物关系的变化",
+    "practice": "用 former enemies 写一句故事介绍。",
+    "answer": "Former enemies meet again in the story.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/enemy"
+    ],
+    "ipa": "/ˈen.ə.mi/",
+    "definition": "处于敌对关系的人或团体。",
+    "image": "previews/48.webp"
+  },
+  {
+    "id": "49",
+    "page": 49,
+    "title": "战略、战术与行动计划",
+    "kind": "contrast",
+    "targets": [
+      "strategy",
+      "tactic",
+      "manoeuvre",
+      "blueprint"
+    ],
+    "labels": [
+      {
+        "word": "strategy",
+        "pos": "n.",
+        "zh": "战略；策略"
+      },
+      {
+        "word": "tactic",
+        "pos": "n.",
+        "zh": "具体策略；战术"
+      },
+      {
+        "word": "manoeuvre",
+        "pos": "n.",
+        "zh": "巧妙动作"
+      },
+      {
+        "word": "blueprint",
+        "pos": "n.",
+        "zh": "详细计划；蓝图"
+      }
+    ],
+    "sources": [
+      {
+        "word": "strategy",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "tactic",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "manoeuvre",
+        "physical_page": 243,
+        "printed_page": 232
+      },
+      {
+        "word": "blueprint",
+        "physical_page": 243,
+        "printed_page": 232
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 49\n词义辨析 | 沙场争锋\n战略、战术与行动计划\nstrategy  n.  战略；策略\ntactic  n.  具体策略；战术\nmanoeuvre  n.  巧妙动作\nblueprint  n.  详细计划；蓝图\n放进句子里\nThe coach explained the strategy and demonstrated a useful tactic.\n教练解释了整体策略，并示范了一个具体战术。\n用法提醒\nstrategy 常着眼整体；tactic 常为具体办法。\n雅思应用\n阅读 | 理解计划与执行层次\n轮到你了\n用 strategy 写一句学习安排。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The coach explained the strategy and demonstrated a useful tactic.",
+    "example_zh": "教练解释了整体策略，并示范了一个具体战术。",
+    "examples": [
+      {
+        "en": "The coach explained the strategy and demonstrated a useful tactic.",
+        "zh": "教练解释了整体策略，并示范了一个具体战术。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "strategy 常着眼整体；tactic 常为具体办法。",
+    "scene": "Sports coaching workshop: season-long goal plan is strategy, a specific passing play is tactic, player skillfully turns around an obstacle for manoeuvre, detailed overall training plan is blueprint on coach board. Connected field and planning area, no real military tactics, exact routes or fabricated results. Four distinct labelled referents.",
+    "palette": "长期计划靛蓝、具体动作绿橙与详细蓝图青蓝。",
+    "ielts": "阅读 | 理解计划与执行层次",
+    "practice": "用 strategy 写一句学习安排。",
+    "answer": "I need a clear strategy for revision.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/strategy",
+      "https://dictionary.cambridge.org/dictionary/english/tactic",
+      "https://dictionary.cambridge.org/dictionary/english/manoeuvre",
+      "https://dictionary.cambridge.org/dictionary/english/blueprint"
+    ],
+    "image": "previews/49.webp"
+  },
+  {
+    "id": "50",
+    "page": 50,
+    "title": "迫使与使承担义务",
+    "kind": "contrast",
+    "targets": [
+      "compel",
+      "oblige"
+    ],
+    "labels": [
+      {
+        "word": "compel",
+        "pos": "v.",
+        "zh": "迫使"
+      },
+      {
+        "word": "oblige",
+        "pos": "v.",
+        "zh": "使承担义务"
+      }
+    ],
+    "sources": [
+      {
+        "word": "compel",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "oblige",
+        "physical_page": 244,
+        "printed_page": 233
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 50\n词义辨析 | 沙场争锋\n迫使与使承担义务\ncompel  v.  迫使\noblige  v.  使承担义务\n放进句子里\nThe storm compelled a change, and the agreement obliged us to return the equipment.\n风暴迫使安排改变，协议要求我们归还设备。\n用法提醒\n两词都可接 someone to do；oblige 也可表示帮忙。\n雅思应用\n阅读 | 理解外在压力与约定义务\n轮到你了\n用 compel someone to 写一句虚构安排变化。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nWorkshop (Indoor)\nEvent Agreement\nReturn borrowed equipment",
+    "example_en": "The storm compelled a change, and the agreement obliged us to return the equipment.",
+    "example_zh": "风暴迫使安排改变，协议要求我们归还设备。",
+    "examples": [
+      {
+        "en": "The storm compelled a change, and the agreement obliged us to return the equipment.",
+        "zh": "风暴迫使安排改变，协议要求我们归还设备。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "两词都可接 someone to do；oblige 也可表示帮忙。",
+    "scene": "Fictional workshop booking: heavy storm compels organisers to move indoors; signed event agreement obliges team to return borrowed equipment. Two related preparations at venue, leaders to external pressure/change and agreed duty respectively. No claim about actual law or universal contract rule.",
+    "palette": "风雨灰蓝、室内暖橙与承诺文件深绿。",
+    "ielts": "阅读 | 理解外在压力与约定义务",
+    "practice": "用 compel someone to 写一句虚构安排变化。",
+    "answer": "The storm compelled us to cancel the picnic.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/compel",
+      "https://dictionary.cambridge.org/dictionary/english/oblige"
+    ],
+    "image": "previews/50.webp"
+  },
+  {
+    "id": "51",
+    "page": 51,
+    "title": "might",
+    "kind": "word",
+    "targets": [
+      "might"
+    ],
+    "labels": [
+      {
+        "word": "might",
+        "pos": "n.",
+        "zh": "强大力量"
+      }
+    ],
+    "sources": [
+      {
+        "word": "might",
+        "physical_page": 244,
+        "printed_page": 233
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 51\n单词精讲 | 沙场争锋\nmight\n/maɪt/  n.\n强大力量\n强大而有影响力的力量。\n放进句子里\nThe painting captures the might of the waterfall.\n这幅画呈现了瀑布的强大力量。\n常用搭配\nthe might of nature  自然的强大力量\nmilitary might  军事实力\nwith all one’s might  竭尽全力\n用法提醒\n此处 might 是名词，不是表示“可能”的情态动词。\n雅思应用\n阅读 | 根据词性理解自然描写\n轮到你了\n用 the might of 写一句画面描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The painting captures the might of the waterfall.",
+    "example_zh": "这幅画呈现了瀑布的强大力量。",
+    "examples": [
+      {
+        "en": "The painting captures the might of the waterfall.",
+        "zh": "这幅画呈现了瀑布的强大力量。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "the might of nature",
+        "自然的强大力量"
+      ],
+      [
+        "military might",
+        "军事实力"
+      ],
+      [
+        "with all one’s might",
+        "竭尽全力"
+      ]
+    ],
+    "notes": "此处 might 是名词，不是表示“可能”的情态动词。",
+    "scene": "Large headword/IPA and noun meaning. Vast powerful waterfall fills main scene, tiny safe viewpoint adults understand immense natural might. No hydropower performance numbers, unsafe approach or small decorative-only waterfall. Word noun distinct from modal might.",
+    "palette": "瀑布深蓝白、山岩灰赭与少量阳光金色，突出力量。",
+    "ielts": "阅读 | 根据词性理解自然描写",
+    "practice": "用 the might of 写一句画面描述。",
+    "answer": "The photograph shows the might of the ocean.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/might"
+    ],
+    "ipa": "/maɪt/",
+    "definition": "强大而有影响力的力量。",
+    "image": "previews/51.webp"
+  },
+  {
+    "id": "52",
+    "page": 52,
+    "title": "作用力、加固与承受",
+    "kind": "scene",
+    "targets": [
+      "force",
+      "reinforce",
+      "withstand"
+    ],
+    "labels": [
+      {
+        "word": "force",
+        "pos": "n.",
+        "zh": "力；力量"
+      },
+      {
+        "word": "reinforce",
+        "pos": "v.",
+        "zh": "加固"
+      },
+      {
+        "word": "withstand",
+        "pos": "v.",
+        "zh": "承受；经受住"
+      }
+    ],
+    "sources": [
+      {
+        "word": "force",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "reinforce",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "withstand",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 52\n场景词群 | 沙场争锋\n作用力、加固与承受\nforce  n.  力；力量\nreinforce  v.  加固\nwithstand  v.  承受；经受住\n放进句子里\nThe team reinforced the model to withstand the force of the water.\n团队加固模型，使其承受水的作用力。\n用法提醒\nreinforce 强调增强；withstand 强调经受住。\n雅思应用\n阅读 | 理解结构与外力的关系\n轮到你了\n用 withstand 写一句模型测试介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The team reinforced the model to withstand the force of the water.",
+    "example_zh": "团队加固模型，使其承受水的作用力。",
+    "examples": [
+      {
+        "en": "The team reinforced the model to withstand the force of the water.",
+        "zh": "团队加固模型，使其承受水的作用力。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "reinforce 强调增强；withstand 强调经受住。",
+    "scene": "Fictional engineering classroom bridge model: water force represented by arrows pressing against supports, added braces reinforce the model, sturdy completed bridge withstands simulated flow. Correct force arrow from water to structure; no technical dimensions, structural guarantee, real design specification or dangerous test.",
+    "palette": "水流青蓝、支撑钢灰与加固木赭。",
+    "ielts": "阅读 | 理解结构与外力的关系",
+    "practice": "用 withstand 写一句模型测试介绍。",
+    "answer": "The model was designed to withstand pressure.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/force",
+      "https://dictionary.cambridge.org/dictionary/english/reinforce",
+      "https://dictionary.cambridge.org/dictionary/english/withstand"
+    ],
+    "image": "previews/52.webp"
+  },
+  {
+    "id": "53",
+    "page": 53,
+    "title": "削弱、减轻与安慰",
+    "kind": "scene",
+    "targets": [
+      "impair",
+      "mitigate",
+      "comfort"
+    ],
+    "labels": [
+      {
+        "word": "impair",
+        "pos": "v.",
+        "zh": "削弱；妨碍"
+      },
+      {
+        "word": "mitigate",
+        "pos": "v.",
+        "zh": "减轻；缓和"
+      },
+      {
+        "word": "comfort",
+        "pos": "v.",
+        "zh": "安慰"
+      }
+    ],
+    "sources": [
+      {
+        "word": "impair",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "mitigate",
+        "physical_page": 244,
+        "printed_page": 233
+      },
+      {
+        "word": "comfort",
+        "physical_page": 244,
+        "printed_page": 233
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 53\n场景词群 | 沙场争锋\n削弱、减轻与安慰\nimpair  v.  削弱；妨碍\nmitigate  v.  减轻；缓和\ncomfort  v.  安慰\n放进句子里\nThe storm impaired the work, but volunteers helped mitigate the damage and comfort residents.\n风暴妨碍了工作，但志愿者帮助减轻损失并安慰居民。\n用法提醒\nmitigate 表示减轻，不等于完全消除。\n雅思应用\n写作 Task 2 | 描述影响与应对\n轮到你了\n用 mitigate the damage 写一句应对措施。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nStorm Recovery Centre",
+    "example_en": "The storm impaired the work, but volunteers helped mitigate the damage and comfort residents.",
+    "example_zh": "风暴妨碍了工作，但志愿者帮助减轻损失并安慰居民。",
+    "examples": [
+      {
+        "en": "The storm impaired the work, but volunteers helped mitigate the damage and comfort residents.",
+        "zh": "风暴妨碍了工作，但志愿者帮助减轻损失并安慰居民。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "mitigate 表示减轻，不等于完全消除。",
+    "scene": "Fictional storm recovery centre: power outage impairs work shown idle lamp/computer, protective covers mitigate damage to supplies, volunteer comforts upset adult with supportive conversation. All three precise labels, no medical diagnosis, efficacy claims or numbers.",
+    "palette": "停电灰蓝、防护青绿与安慰暖橙。",
+    "ielts": "写作 Task 2 | 描述影响与应对",
+    "practice": "用 mitigate the damage 写一句应对措施。",
+    "answer": "The team acted quickly to mitigate the damage.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/impair",
+      "https://dictionary.cambridge.org/dictionary/english/mitigate",
+      "https://dictionary.cambridge.org/dictionary/english/comfort"
+    ],
+    "image": "previews/53.webp"
+  },
+  {
+    "id": "54",
+    "page": 54,
+    "title": "发生：日常与正式表达",
+    "kind": "contrast",
+    "targets": [
+      "happen",
+      "occur"
+    ],
+    "labels": [
+      {
+        "word": "happen",
+        "pos": "v.",
+        "zh": "发生"
+      },
+      {
+        "word": "occur",
+        "pos": "v.",
+        "zh": "发生"
+      }
+    ],
+    "sources": [
+      {
+        "word": "happen",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "occur",
+        "physical_page": 245,
+        "printed_page": 234
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 54\n词义辨析 | 沙场争锋\n发生：日常与正式表达\nhappen  v.  发生\noccur  v.  发生\nThe storm happened during the concert; the report states that it occurred at noon.\n暴风雨发生在音乐会期间；报告记载其发生于中午。\n用法提醒\nhappen 较日常；occur 较正式，含义常有重叠。\n雅思应用\n写作 | 用正式措辞记录事件\n轮到你了\n用 occur 写一句虚构事件记录。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nIncident Record",
+    "example_en": "The storm happened during the concert; the report states that it occurred at noon.",
+    "example_zh": "暴风雨发生在音乐会期间；报告记载其发生于中午。",
+    "examples": [
+      {
+        "en": "The storm happened during the concert; the report states that it occurred at noon.",
+        "zh": "暴风雨发生在音乐会期间；报告记载其发生于中午。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "happen 较日常；occur 较正式，含义常有重叠。",
+    "scene": "One harmless unexpected rain shower interrupts outdoor concert; friends describe what happened informally, organiser writes a formal incident record of the same event. Two labels attach to the event in spoken and report contexts, not two different event types. No duplicate glossary or quoted extra text.",
+    "palette": "骤雨蓝灰、日常交流暖橙与记录深蓝。",
+    "ielts": "写作 | 用正式措辞记录事件",
+    "practice": "用 occur 写一句虚构事件记录。",
+    "answer": "The incident occurred during the afternoon.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/happen",
+      "https://dictionary.cambridge.org/dictionary/english/occur"
+    ],
+    "image": "previews/54.webp"
+  },
+  {
+    "id": "55",
+    "page": 55,
+    "title": "猛烈与恶劣的描述",
+    "kind": "contrast",
+    "targets": [
+      "savage",
+      "fierce",
+      "foul"
+    ],
+    "labels": [
+      {
+        "word": "savage",
+        "pos": "adj.",
+        "zh": "猛烈的；凶猛的"
+      },
+      {
+        "word": "fierce",
+        "pos": "adj.",
+        "zh": "猛烈的"
+      },
+      {
+        "word": "foul",
+        "pos": "adj.",
+        "zh": "恶劣的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "savage",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "fierce",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "foul",
+        "physical_page": 245,
+        "printed_page": 234
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 55\n词义辨析 | 沙场争锋\n猛烈与恶劣的描述\nsavage  adj.  猛烈的；凶猛的\nfierce  adj.  猛烈的\nfoul  adj.  恶劣的\n放进句子里\nFierce winds and foul weather kept visitors indoors.\n猛烈的风与恶劣天气让参观者留在室内。\n用法提醒\nsavage 与 fierce 可强调猛烈；不把 savage 用作给人群贴标签的名词。\n雅思应用\n阅读 | 理解天气描写的语气\n轮到你了\n用 foul weather 写一句活动变化。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "Fierce winds and foul weather kept visitors indoors.",
+    "example_zh": "猛烈的风与恶劣天气让参观者留在室内。",
+    "examples": [
+      {
+        "en": "Fierce winds and foul weather kept visitors indoors.",
+        "zh": "猛烈的风与恶劣天气让参观者留在室内。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "savage 与 fierce 可强调猛烈；不把 savage 用作给人群贴标签的名词。",
+    "scene": "Stormy coast viewed safely through visitor-centre window: savage sea lashes empty rocks, fierce wind bends distant trees, foul weather brackets rain/wind as unpleasant whole. No people endangered, injured animals, human group labeled savage or real storm claim.",
+    "palette": "狂风深蓝、恶劣雨幕灰紫与岩石暗赭。",
+    "ielts": "阅读 | 理解天气描写的语气",
+    "practice": "用 foul weather 写一句活动变化。",
+    "answer": "Foul weather delayed the trip.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/savage",
+      "https://dictionary.cambridge.org/dictionary/english/fierce",
+      "https://dictionary.cambridge.org/dictionary/english/foul"
+    ],
+    "image": "previews/55.webp"
+  },
+  {
+    "id": "56",
+    "page": 56,
+    "title": "reckless",
+    "kind": "word",
+    "targets": [
+      "reckless"
+    ],
+    "labels": [
+      {
+        "word": "reckless",
+        "pos": "adj.",
+        "zh": "鲁莽的；不计后果的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "reckless",
+        "physical_page": 245,
+        "printed_page": 234
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 56\n单词精讲 | 沙场争锋\nreckless\n/'rek.ləs/  adj.\n鲁莽的；不计后果的\n不顾可能风险或后果的。\n放进句子里\nRiding through a busy crossing without looking is reckless.\n不看路就骑车穿过繁忙路口是鲁莽的。\n常用搭配\nreckless behaviour  鲁莽行为\na reckless decision  鲁莽决定\nreckless driving  鲁莽驾驶\n用法提醒\nreckless 强调不顾风险和后果。\n雅思应用\n写作 Task 2 | 讨论行为与责任\n轮到你了\n用 reckless 写一句虚构人物评价。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "Riding through a busy crossing without looking is reckless.",
+    "example_zh": "不看路就骑车穿过繁忙路口是鲁莽的。",
+    "examples": [
+      {
+        "en": "Riding through a busy crossing without looking is reckless.",
+        "zh": "不看路就骑车穿过繁忙路口是鲁莽的。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "reckless behaviour",
+        "鲁莽行为"
+      ],
+      [
+        "a reckless decision",
+        "鲁莽决定"
+      ],
+      [
+        "reckless driving",
+        "鲁莽驾驶"
+      ]
+    ],
+    "notes": "reckless 强调不顾风险和后果。",
+    "scene": "Large word/IPA. Fictional illustrated road-safety story: adult cyclist rushes toward a busy crossing while looking away, a clear thoughtless-risk motif; other riders wait calmly. No collision, injury, traffic advice checklist, numbers or dangerous skill tutorial. Meaning is disregard of likely consequences.",
+    "palette": "鲁莽动作珊瑚红、路口灰蓝与等待安全绿。",
+    "ielts": "写作 Task 2 | 讨论行为与责任",
+    "practice": "用 reckless 写一句虚构人物评价。",
+    "answer": "The character made a reckless decision.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/reckless"
+    ],
+    "ipa": "/ˈrek.ləs/",
+    "definition": "不顾可能风险或后果的。",
+    "image": "previews/56.webp"
+  },
+  {
+    "id": "57",
+    "page": 57,
+    "title": "故事中的邪恶与地狱",
+    "kind": "scene",
+    "targets": [
+      "evil",
+      "devil",
+      "hell"
+    ],
+    "labels": [
+      {
+        "word": "evil",
+        "pos": "adj.",
+        "zh": "邪恶的"
+      },
+      {
+        "word": "devil",
+        "pos": "n.",
+        "zh": "魔鬼"
+      },
+      {
+        "word": "hell",
+        "pos": "n.",
+        "zh": "地狱"
+      }
+    ],
+    "sources": [
+      {
+        "word": "evil",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "devil",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "hell",
+        "physical_page": 246,
+        "printed_page": 235
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 57\n场景词群 | 沙场争锋\n故事中的邪恶与地狱\nevil  adj.  邪恶的\ndevil  n.  魔鬼\nhell  n.  地狱\nThe story places an evil devil in an imaginary hell.\n故事把一个邪恶的魔鬼放在想象中的地狱里。\n用法提醒\n这些词可用于文学或宗教文本，需按语境理解。\n雅思应用\n阅读 | 理解神话与幻想作品\n轮到你了\n用 evil 写一句虚构人物描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The story places an evil devil in an imaginary hell.",
+    "example_zh": "故事把一个邪恶的魔鬼放在想象中的地狱里。",
+    "examples": [
+      {
+        "en": "The story places an evil devil in an imaginary hell.",
+        "zh": "故事把一个邪恶的魔鬼放在想象中的地狱里。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "这些词可用于文学或宗教文本，需按语境理解。",
+    "scene": "Open fantasy storybook, clearly fictional mythology: an evil act symbolised by villain breaking a promise in unlettered story inset, generic mythical devil character with horns (no real group), imagined hell as dark barren fiery landscape on another page. No gore, torture, real religious truth claim, named copyrighted character or cultural group judgement.",
+    "palette": "幻想深紫、地狱暗红和古籍赭金，服务故事语境。",
+    "ielts": "阅读 | 理解神话与幻想作品",
+    "practice": "用 evil 写一句虚构人物描述。",
+    "answer": "The novel includes an evil character.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/evil",
+      "https://dictionary.cambridge.org/dictionary/english/devil",
+      "https://dictionary.cambridge.org/dictionary/english/hell"
+    ],
+    "image": "previews/57.webp"
+  },
+  {
+    "id": "58",
+    "page": 58,
+    "title": "落实计划与悬挂展品",
+    "kind": "scene",
+    "targets": [
+      "execute",
+      "hang"
+    ],
+    "labels": [
+      {
+        "word": "execute",
+        "pos": "v.",
+        "zh": "执行；实施"
+      },
+      {
+        "word": "hang",
+        "pos": "v.",
+        "zh": "悬挂"
+      }
+    ],
+    "sources": [
+      {
+        "word": "execute",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "hang",
+        "physical_page": 245,
+        "printed_page": 234
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 58\n场景词群 | 沙场争锋\n落实计划与悬挂展品\nexecute  v.  执行；实施\nhang  v.  悬挂\n放进句子里\nThe team executed the plan and hung the paintings.\n团队落实计划，并挂起画作。\n用法提醒\nhang 表示悬挂时，过去式常用 hung。\n雅思应用\n听力 Part 3 | 理解展览准备工作\n轮到你了\n用 execute a plan 写一句工作安排。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The team executed the plan and hung the paintings.",
+    "example_zh": "团队落实计划，并挂起画作。",
+    "examples": [
+      {
+        "en": "The team executed the plan and hung the paintings.",
+        "zh": "团队落实计划，并挂起画作。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "hang 表示悬挂时，过去式常用 hung。",
+    "scene": "Gallery installation: curator executes a clear exhibition plan by matching layout drawing to actual prepared room; technician hangs a framed picture on wall. execute label brackets carrying out plan, hang leader to suspended frame. No punishment, execution, hanging bodies or self-harm.",
+    "palette": "展厅米白、实施计划青蓝与画框暖木。",
+    "ielts": "听力 Part 3 | 理解展览准备工作",
+    "practice": "用 execute a plan 写一句工作安排。",
+    "answer": "The team will execute the plan carefully.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/execute",
+      "https://dictionary.cambridge.org/dictionary/english/hang"
+    ],
+    "image": "previews/58.webp"
+  },
+  {
+    "id": "59",
+    "page": 59,
+    "title": "punishment",
+    "kind": "word",
+    "targets": [
+      "punishment"
+    ],
+    "labels": [
+      {
+        "word": "punishment",
+        "pos": "n.",
+        "zh": "惩罚；处罚"
+      }
+    ],
+    "sources": [
+      {
+        "word": "punishment",
+        "physical_page": 245,
+        "printed_page": 234
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 59\n单词精讲 | 沙场争锋\npunishment\n/'pʌn.ɪʃ.mənt/  n.\n惩罚；处罚\n因违反规则或做错事而受到的处罚。\n放进句子里\nThe game included a punishment for breaking the rules.\n游戏对违反规则的行为设有惩罚。\n常用搭配\nreceive punishment  受到惩罚\na fair punishment  公正的处罚\npunishment for breaking rules  违反规则的惩罚\n用法提醒\npunishment 是名词；punish 是动词。\n雅思应用\n阅读 | 理解规则与行为后果\n轮到你了\n用 punishment 写一句虚构规则。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n跳过一轮",
+    "example_en": "The game included a punishment for breaking the rules.",
+    "example_zh": "游戏对违反规则的行为设有惩罚。",
+    "examples": [
+      {
+        "en": "The game included a punishment for breaking the rules.",
+        "zh": "游戏对违反规则的行为设有惩罚。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "receive punishment",
+        "受到惩罚"
+      ],
+      [
+        "a fair punishment",
+        "公正的处罚"
+      ],
+      [
+        "punishment for breaking rules",
+        "违反规则的惩罚"
+      ]
+    ],
+    "notes": "punishment 是名词；punish 是动词。",
+    "scene": "Large word/IPA. Harmless fictional board-game club: player who breaks an agreed game rule loses a turn, illustrated by skipped player marker on score sheet and disappointed but unhurt adult. No corporal punishment, humiliation, legal penalties or real institution policy.",
+    "palette": "规则深蓝、跳过一轮琥珀色与桌游绿橙。",
+    "ielts": "阅读 | 理解规则与行为后果",
+    "practice": "用 punishment 写一句虚构规则。",
+    "answer": "In this game, missing a turn is the punishment for breaking a rule.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/punishment"
+    ],
+    "ipa": "/ˈpʌn.ɪʃ.mənt/",
+    "definition": "因违反规则或做错事而受到的处罚。",
+    "image": "previews/59.webp"
+  },
+  {
+    "id": "60",
+    "page": 60,
+    "title": "付出、投入与贡献",
+    "kind": "scene",
+    "targets": [
+      "sacrifice",
+      "devote",
+      "contribute",
+      "owe"
+    ],
+    "labels": [
+      {
+        "word": "sacrifice",
+        "pos": "n.",
+        "zh": "牺牲；付出"
+      },
+      {
+        "word": "devote",
+        "pos": "v.",
+        "zh": "投入；奉献"
+      },
+      {
+        "word": "contribute",
+        "pos": "v.",
+        "zh": "贡献"
+      },
+      {
+        "word": "owe",
+        "pos": "v.",
+        "zh": "归功于；欠"
+      }
+    ],
+    "sources": [
+      {
+        "word": "sacrifice",
+        "physical_page": 245,
+        "printed_page": 234
+      },
+      {
+        "word": "devote",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "contribute",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "owe",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 60\n场景词群 | 沙场争锋\n付出、投入与贡献\nsacrifice  n.  牺牲；付出\ndevote  v.  投入；奉献\ncontribute  v.  贡献\nowe  v.  归功于；欠\n放进句子里\nVolunteers devoted their time and contributed books; the project owed much to their sacrifice.\n志愿者投入时间并捐出书籍，项目很大程度上有赖于他们的付出。\n用法提醒\ndevote time to；contribute to；owe success to。\n雅思应用\n口语 Part 2 | 描述一次志愿活动\n轮到你了\n用 devote time to 写一句投入。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n周末（原计划）自由时间\n周末（改为）参与项目",
+    "example_en": "Volunteers devoted their time and contributed books; the project owed much to their sacrifice.",
+    "example_zh": "志愿者投入时间并捐出书籍，项目很大程度上有赖于他们的付出。",
+    "examples": [
+      {
+        "en": "Volunteers devoted their time and contributed books; the project owed much to their sacrifice.",
+        "zh": "志愿者投入时间并捐出书籍，项目很大程度上有赖于他们的付出。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "devote time to；contribute to；owe success to。",
+    "scene": "Community-library volunteers: one gives up a free weekend (calendar before/after sacrifice), devotes time restoring shelves, contributes books, project leader credits success to volunteers with appreciative gesture (owe). Same connected project, no imposed obligation or guaranteed outcomes; four complete tags positioned at actions/relationship.",
+    "palette": "志愿服务青绿、付出日历橙赭与感谢暖金。",
+    "ielts": "口语 Part 2 | 描述一次志愿活动",
+    "practice": "用 devote time to 写一句投入。",
+    "answer": "I devote time to helping at the library.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/sacrifice",
+      "https://dictionary.cambridge.org/dictionary/english/devote",
+      "https://dictionary.cambridge.org/dictionary/english/contribute",
+      "https://dictionary.cambridge.org/dictionary/english/owe"
+    ],
+    "image": "previews/60.webp"
+  },
+  {
+    "id": "61",
+    "page": 61,
+    "title": "casualty",
+    "kind": "word",
+    "targets": [
+      "casualty"
+    ],
+    "labels": [
+      {
+        "word": "casualty",
+        "pos": "n.",
+        "zh": "伤亡人员"
+      }
+    ],
+    "sources": [
+      {
+        "word": "casualty",
+        "physical_page": 246,
+        "printed_page": 235
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 61\n单词精讲 | 沙场争锋\ncasualty\n/'kæʒ.ju.əl.ti/  n.\n伤亡人员\n在事故、灾难或战争中受伤或死亡的人。\n放进句子里\nThe report recorded the number of casualties.\n报告记录了伤亡人数。\n常用搭配\ncivilian casualties  平民伤亡人员\nthe number of casualties  伤亡人数\nreport casualties  报告伤亡情况\n用法提醒\ncasualty 可指受伤者或死者；复数 casualties。\n雅思应用\n阅读 | 准确理解灾情报道\n轮到你了\n用 casualties 写一句虚构报告内容。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nPRESS",
+    "example_en": "The report recorded the number of casualties.",
+    "example_zh": "报告记录了伤亡人数。",
+    "examples": [
+      {
+        "en": "The report recorded the number of casualties.",
+        "zh": "报告记录了伤亡人数。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "civilian casualties",
+        "平民伤亡人员"
+      ],
+      [
+        "the number of casualties",
+        "伤亡人数"
+      ],
+      [
+        "report casualties",
+        "报告伤亡情况"
+      ]
+    ],
+    "notes": "casualty 可指受伤者或死者；复数 casualties。",
+    "scene": "Large word/IPA. Non-graphic fictional news report scene: relief worker assists an adult with a simple arm bandage after a storm; reporter records casualty count on unnumbered sheet. Respectful adults, no blood, open wounds, dead bodies or treatment instructions. Definition includes injured or killed, image only injured person.",
+    "palette": "救援青蓝、绷带米白与援助暖橙。",
+    "ielts": "阅读 | 准确理解灾情报道",
+    "practice": "用 casualties 写一句虚构报告内容。",
+    "answer": "The article reports the number of casualties.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/casualty"
+    ],
+    "ipa": "/ˈkæʒ.ju.əl.ti/",
+    "definition": "在事故、灾难或战争中受伤或死亡的人。",
+    "image": "previews/61.webp"
+  },
+  {
+    "id": "62",
+    "page": 62,
+    "title": "葬礼与安葬",
+    "kind": "scene",
+    "targets": [
+      "funeral",
+      "bury"
+    ],
+    "labels": [
+      {
+        "word": "funeral",
+        "pos": "n.",
+        "zh": "葬礼"
+      },
+      {
+        "word": "bury",
+        "pos": "v.",
+        "zh": "安葬；埋藏"
+      }
+    ],
+    "sources": [
+      {
+        "word": "funeral",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "bury",
+        "physical_page": 246,
+        "printed_page": 235
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 62\n场景词群 | 沙场争锋\n葬礼与安葬\nfuneral  n.  葬礼\nbury  v.  安葬；埋藏\n放进句子里\nThe family held a funeral before burying their relative.\n家人在安葬亲人前举行了葬礼。\n用法提醒\nfuneral 指仪式；bury 指安葬或埋藏的动作。\n雅思应用\n阅读 | 理解纪念与习俗题材\n轮到你了\n用 funeral 写一句文章主题。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The family held a funeral before burying their relative.",
+    "example_zh": "家人在安葬亲人前举行了葬礼。",
+    "examples": [
+      {
+        "en": "The family held a funeral before burying their relative.",
+        "zh": "家人在安葬亲人前举行了葬礼。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "funeral 指仪式；bury 指安葬或埋藏的动作。",
+    "scene": "Respectful generic remembrance ceremony: family attend a funeral around a fully closed coffin with flowers, later distant burial scene with closed coffin being lowered into ground. No body visible, gore, specific religious ritual claim or burial instructions. funeral brackets ceremony, bury to later act.",
+    "palette": "肃穆蓝灰、鲜花米白与土地暖赭。",
+    "ielts": "阅读 | 理解纪念与习俗题材",
+    "practice": "用 funeral 写一句文章主题。",
+    "answer": "The article describes a traditional funeral.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/funeral",
+      "https://dictionary.cambridge.org/dictionary/english/bury"
+    ],
+    "image": "previews/62.webp"
+  },
+  {
+    "id": "63",
+    "page": 63,
+    "title": "墓穴与墓室",
+    "kind": "contrast",
+    "targets": [
+      "grave",
+      "tomb"
+    ],
+    "labels": [
+      {
+        "word": "grave",
+        "pos": "n.",
+        "zh": "坟墓"
+      },
+      {
+        "word": "tomb",
+        "pos": "n.",
+        "zh": "坟墓；墓室"
+      }
+    ],
+    "sources": [
+      {
+        "word": "grave",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "tomb",
+        "physical_page": 246,
+        "printed_page": 235
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 63\n词义辨析 | 沙场争锋\n墓穴与墓室\ngrave  n.  坟墓\ntomb  n.  坟墓；墓室\n放进句子里\nThe guide compared a grave with an ancient stone tomb.\n导览员比较了一处坟墓与一座古代石墓。\n用法提醒\n两词有重叠；tomb 常用于石墓或墓室等语境。\n雅思应用\n听力 Part 2 | 理解历史遗址导览\n轮到你了\n用 tomb 写一句参观介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The guide compared a grave with an ancient stone tomb.",
+    "example_zh": "导览员比较了一处坟墓与一座古代石墓。",
+    "examples": [
+      {
+        "en": "The guide compared a grave with an ancient stone tomb.",
+        "zh": "导览员比较了一处坟墓与一座古代石墓。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "两词有重叠；tomb 常用于石墓或墓室等语境。",
+    "scene": "Quiet historical cemetery tour: simple grave with stone marker and flowers at ground level; nearby larger historical stone tomb structure. Labels to whole sites, no exposed remains, entry map or claim every grave/tomb must have these forms. Natural trees, respectful visitors.",
+    "palette": "石材灰蓝、纪念花米白与安静林绿。",
+    "ielts": "听力 Part 2 | 理解历史遗址导览",
+    "practice": "用 tomb 写一句参观介绍。",
+    "answer": "We visited an ancient tomb.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/grave",
+      "https://dictionary.cambridge.org/dictionary/english/tomb"
+    ],
+    "image": "previews/63.webp"
+  },
+  {
+    "id": "64",
+    "page": 64,
+    "title": "海事、海军与部队",
+    "kind": "scene",
+    "targets": [
+      "maritime",
+      "naval",
+      "fleet",
+      "troop",
+      "military"
+    ],
+    "labels": [
+      {
+        "word": "maritime",
+        "pos": "adj.",
+        "zh": "海事的；海上的"
+      },
+      {
+        "word": "naval",
+        "pos": "adj.",
+        "zh": "海军的"
+      },
+      {
+        "word": "fleet",
+        "pos": "n.",
+        "zh": "舰队；船队"
+      },
+      {
+        "word": "troop",
+        "pos": "n.",
+        "zh": "一队士兵"
+      },
+      {
+        "word": "military",
+        "pos": "adj.",
+        "zh": "军事的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "maritime",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "naval",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "fleet",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "troop",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "military",
+        "physical_page": 247,
+        "printed_page": 236
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 64\n场景词群 | 沙场争锋\n海事、海军与部队\nmaritime  adj.  海事的；海上的\nnaval  adj.  海军的\nfleet  n.  舰队；船队\ntroop  n.  一队士兵\nmilitary  adj.  军事的\n放进句子里\nThe exhibition explores maritime history and the role of a naval fleet.\n展览探讨海事历史与海军舰队的作用。\n用法提醒\nmaritime 泛指涉海；naval 特指海军相关。troops 常指军队。\n雅思应用\n阅读 | 区分海事与军事描述\n轮到你了\n用 maritime history 写一句展览介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The exhibition explores maritime history and the role of a naval fleet.",
+    "example_zh": "展览探讨海事历史与海军舰队的作用。",
+    "examples": [
+      {
+        "en": "The exhibition explores maritime history and the role of a naval fleet.",
+        "zh": "展览探讨海事历史与海军舰队的作用。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "maritime 泛指涉海；naval 特指海军相关。troops 常指军队。",
+    "scene": "Broad fictional harbour museum panorama: maritime brackets harbour activities, naval points to a generic navy vessel, fleet brackets several ships, troop points to one group of soldiers at exhibition dock, military brackets service-related exhibition zone. Five complete tags, no weapon use, real nations, operational locations or rank/number claims.",
+    "palette": "海港深蓝、军舰灰蓝与码头暖赭，形容词对应各自范围。",
+    "ielts": "阅读 | 区分海事与军事描述",
+    "practice": "用 maritime history 写一句展览介绍。",
+    "answer": "The museum explores maritime history.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/maritime",
+      "https://dictionary.cambridge.org/dictionary/english/naval",
+      "https://dictionary.cambridge.org/dictionary/english/fleet",
+      "https://dictionary.cambridge.org/dictionary/english/troop",
+      "https://dictionary.cambridge.org/dictionary/english/military"
+    ],
+    "image": "previews/64.webp"
+  },
+  {
+    "id": "65",
+    "page": 65,
+    "title": "悬停与着陆",
+    "kind": "scene",
+    "targets": [
+      "hover",
+      "landing"
+    ],
+    "labels": [
+      {
+        "word": "hover",
+        "pos": "v.",
+        "zh": "悬停"
+      },
+      {
+        "word": "landing",
+        "pos": "n.",
+        "zh": "着陆"
+      }
+    ],
+    "sources": [
+      {
+        "word": "hover",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "landing",
+        "physical_page": 246,
+        "printed_page": 235
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 65\n场景词群 | 沙场争锋\n悬停与着陆\nhover  v.  悬停\nlanding  n.  着陆\n放进句子里\nThe helicopter hovered above the pad before landing.\n直升机着陆前在停机坪上方悬停。\n用法提醒\nhover 强调保持在空中某处；landing 为着陆动作。\n雅思应用\n听力 Part 2 | 理解飞行活动描述\n轮到你了\n用 hover 写一句画面描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The helicopter hovered above the pad before landing.",
+    "example_zh": "直升机着陆前在停机坪上方悬停。",
+    "examples": [
+      {
+        "en": "The helicopter hovered above the pad before landing.",
+        "zh": "直升机着陆前在停机坪上方悬停。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "hover 强调保持在空中某处；landing 为着陆动作。",
+    "scene": "Two clearly connected moments of a generic civilian rescue helicopter at an empty heliport: hover above pad with steady level body; landing later wheels just touch pad, downward gentle arrow only. No rescue instructions, weapons, technical specs, actual location or dangerous approach by people.",
+    "palette": "直升机橙白、天空青蓝与停机坪灰绿。",
+    "ielts": "听力 Part 2 | 理解飞行活动描述",
+    "practice": "用 hover 写一句画面描述。",
+    "answer": "The helicopter hovered above the field.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/hover",
+      "https://dictionary.cambridge.org/dictionary/english/landing"
+    ],
+    "image": "previews/65.webp"
+  },
+  {
+    "id": "66",
+    "page": 66,
+    "title": "继续进行与取得进展",
+    "kind": "contrast",
+    "targets": [
+      "proceed",
+      "progress"
+    ],
+    "labels": [
+      {
+        "word": "proceed",
+        "pos": "v.",
+        "zh": "继续进行"
+      },
+      {
+        "word": "progress",
+        "pos": "n.",
+        "zh": "进展"
+      }
+    ],
+    "sources": [
+      {
+        "word": "proceed",
+        "physical_page": 246,
+        "printed_page": 235
+      },
+      {
+        "word": "progress",
+        "physical_page": 246,
+        "printed_page": 235
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 66\n词义辨析 | 沙场争锋\n继续进行与取得进展\nproceed  v.  继续进行\nprogress  n.  进展\n放进句子里\nWork proceeded, and the team made steady progress.\n工作继续进行，团队取得稳步进展。\n用法提醒\nprogress 作名词通常不可数；常用 make progress。\n雅思应用\n写作 Task 1 | 描述工作进展\n轮到你了\n用 make progress 写一句学习情况。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n任务卡\n继续进行下一步\n取得进展（从雏形到成品）",
+    "example_en": "Work proceeded, and the team made steady progress.",
+    "example_zh": "工作继续进行，团队取得稳步进展。",
+    "examples": [
+      {
+        "en": "Work proceeded, and the team made steady progress.",
+        "zh": "工作继续进行，团队取得稳步进展。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "progress 作名词通常不可数；常用 make progress。",
+    "scene": "Community craft project building a model boat: group proceeds to next work step after reviewing task card, series of partially completed models shows tangible progress toward finished boat. Precise leaders to continuation action and whole improvement sequence, no duplicate glossary.",
+    "palette": "模型木色、进展青绿与步骤青蓝。",
+    "ielts": "写作 Task 1 | 描述工作进展",
+    "practice": "用 make progress 写一句学习情况。",
+    "answer": "I am making steady progress in English.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/proceed",
+      "https://dictionary.cambridge.org/dictionary/english/progress"
+    ],
+    "image": "previews/66.webp"
+  },
+  {
+    "id": "67",
+    "page": 67,
+    "title": "nuclear",
+    "kind": "word",
+    "targets": [
+      "nuclear"
+    ],
+    "labels": [
+      {
+        "word": "nuclear",
+        "pos": "adj.",
+        "zh": "核能的；原子核的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "nuclear",
+        "physical_page": 247,
+        "printed_page": 236
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 67\n单词精讲 | 沙场争锋\nnuclear\n/'nju:.klɪə/  adj.\n核能的；原子核的\n与原子核或核能有关的。\n放进句子里\nThe lecture compared nuclear energy with other energy sources.\n讲座比较了核能与其他能源。\n常用搭配\nnuclear energy  核能\nnuclear power  核电\na nuclear family  核心家庭\n用法提醒\nnuclear energy 指核能；nuclear family 另指核心家庭。\n雅思应用\n阅读 | 理解能源话题\n轮到你了\n用 nuclear energy 写一句课程介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\n能源博物馆",
+    "example_en": "The lecture compared nuclear energy with other energy sources.",
+    "example_zh": "讲座比较了核能与其他能源。",
+    "examples": [
+      {
+        "en": "The lecture compared nuclear energy with other energy sources.",
+        "zh": "讲座比较了核能与其他能源。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "nuclear energy",
+        "核能"
+      ],
+      [
+        "nuclear power",
+        "核电"
+      ],
+      [
+        "a nuclear family",
+        "核心家庭"
+      ]
+    ],
+    "notes": "nuclear energy 指核能；nuclear family 另指核心家庭。",
+    "scene": "Large word/IPA. Energy museum main exterior scene of generic nuclear power station with cooling structures and electricity transmission, plus small natural educational atom symbol, no reactor internals, technical details, fuel processing, weapons, benefits/health statistics or specific station. Keep scientific illustration high level.",
+    "palette": "能源海蓝、设施灰白与电力暖金，突出能源主题。",
+    "ielts": "阅读 | 理解能源话题",
+    "practice": "用 nuclear energy 写一句课程介绍。",
+    "answer": "The course includes a lesson on nuclear energy.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/nuclear"
+    ],
+    "ipa": "/ˈnjuː.klɪə/",
+    "definition": "与原子核或核能有关的。",
+    "image": "previews/67.webp"
+  },
+  {
+    "id": "68",
+    "page": 68,
+    "title": "毒物与有害影响",
+    "kind": "scene",
+    "targets": [
+      "poison",
+      "harmful"
+    ],
+    "labels": [
+      {
+        "word": "poison",
+        "pos": "n.",
+        "zh": "毒物"
+      },
+      {
+        "word": "harmful",
+        "pos": "adj.",
+        "zh": "有害的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "poison",
+        "physical_page": 247,
+        "printed_page": 236
+      },
+      {
+        "word": "harmful",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 68\n场景词群 | 沙场争锋\n毒物与有害影响\npoison  n.  毒物\nharmful  adj.  有害的\n放进句子里\nThe lesson explains why some poisons are harmful to living things.\n课堂解释了某些毒物为何对生物有害。\n用法提醒\nharmful to 表示对……有害；poison 也可作动词。\n雅思应用\n阅读 | 理解环境影响的表达\n轮到你了\n用 harmful to 写一句课程主题。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The lesson explains why some poisons are harmful to living things.",
+    "example_zh": "课堂解释了某些毒物为何对生物有害。",
+    "examples": [
+      {
+        "en": "The lesson explains why some poisons are harmful to living things.",
+        "zh": "课堂解释了某些毒物为何对生物有害。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "harmful to 表示对……有害；poison 也可作动词。",
+    "scene": "Environmental learning centre: generic sealed hazard-labelled bottle represents poison, poster shows pollution harming a plant and stream as harmful. No named substance, dose, extraction, use, ingestion, poisoning scene or experiment. Adults view exhibits safely, no false efficacy/medical claims.",
+    "palette": "警示暗橙、瓶体灰蓝与受影响植物暗绿。",
+    "ielts": "阅读 | 理解环境影响的表达",
+    "practice": "用 harmful to 写一句课程主题。",
+    "answer": "The course explains why some substances are harmful to plants.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/poison",
+      "https://dictionary.cambridge.org/dictionary/english/harmful"
+    ],
+    "image": "previews/68.webp"
+  },
+  {
+    "id": "69",
+    "page": 69,
+    "title": "灾难、毁坏与倒塌",
+    "kind": "scene",
+    "targets": [
+      "devastate",
+      "catastrophe",
+      "collapse",
+      "damage"
+    ],
+    "labels": [
+      {
+        "word": "devastate",
+        "pos": "v.",
+        "zh": "严重毁坏"
+      },
+      {
+        "word": "catastrophe",
+        "pos": "n.",
+        "zh": "大灾难"
+      },
+      {
+        "word": "collapse",
+        "pos": "v.",
+        "zh": "倒塌"
+      },
+      {
+        "word": "damage",
+        "pos": "n.",
+        "zh": "损害"
+      }
+    ],
+    "sources": [
+      {
+        "word": "devastate",
+        "physical_page": 247,
+        "printed_page": 236
+      },
+      {
+        "word": "catastrophe",
+        "physical_page": 247,
+        "printed_page": 236
+      },
+      {
+        "word": "collapse",
+        "physical_page": 247,
+        "printed_page": 236
+      },
+      {
+        "word": "damage",
+        "physical_page": 247,
+        "printed_page": 236
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 69\n场景词群 | 沙场争锋\n灾难、毁坏与倒塌\ndevastate  v.  严重毁坏\ncatastrophe  n.  大灾难\ncollapse  v.  倒塌\ndamage  n.  损害\n放进句子里\nThe catastrophe devastated the town and caused extensive damage.\n这场灾难严重毁坏城镇，造成大面积损害。\n用法提醒\ndevastate 强调严重毁坏；damage 作名词时通常不可数。\n雅思应用\n写作 Task 2 | 描述灾害影响\n轮到你了\n用 extensive damage 写一句虚构报道。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The catastrophe devastated the town and caused extensive damage.",
+    "example_zh": "这场灾难严重毁坏城镇，造成大面积损害。",
+    "examples": [
+      {
+        "en": "The catastrophe devastated the town and caused extensive damage.",
+        "zh": "这场灾难严重毁坏城镇，造成大面积损害。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "devastate 强调严重毁坏；damage 作名词时通常不可数。",
+    "scene": "Fictional storm aftermath viewed through a detailed exhibition diorama: widespread severe destruction devastates town, catastrophe bracket whole disaster, collapse points to fallen unoccupied building in illustrative before/after, damage points to broken bridge and roofs. Volunteers rebuilding in foreground. No injuries, bodies, causes involving attack methods or real event claim.",
+    "palette": "灾后灰蓝、受损砖赭与修复暖橙，体现范围与程度。",
+    "ielts": "写作 Task 2 | 描述灾害影响",
+    "practice": "用 extensive damage 写一句虚构报道。",
+    "answer": "The storm caused extensive damage.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/devastate",
+      "https://dictionary.cambridge.org/dictionary/english/catastrophe",
+      "https://dictionary.cambridge.org/dictionary/english/collapse",
+      "https://dictionary.cambridge.org/dictionary/english/damage"
+    ],
+    "image": "previews/69.webp"
+  },
+  {
+    "id": "70",
+    "page": 70,
+    "title": "风险、险境与冒险经历",
+    "kind": "scene",
+    "targets": [
+      "risk",
+      "peril",
+      "adventure"
+    ],
+    "labels": [
+      {
+        "word": "risk",
+        "pos": "n.",
+        "zh": "风险"
+      },
+      {
+        "word": "peril",
+        "pos": "n.",
+        "zh": "险境；危险"
+      },
+      {
+        "word": "adventure",
+        "pos": "n.",
+        "zh": "冒险经历"
+      }
+    ],
+    "sources": [
+      {
+        "word": "risk",
+        "physical_page": 247,
+        "printed_page": 236
+      },
+      {
+        "word": "peril",
+        "physical_page": 247,
+        "printed_page": 236
+      },
+      {
+        "word": "adventure",
+        "physical_page": 247,
+        "printed_page": 236
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 70\n场景词群 | 沙场争锋\n风险、险境与冒险经历\nrisk  n.  风险\nperil  n.  险境；危险\nadventure  n.  冒险经历\n放进句子里\nThe guide assessed the risk before the adventure.\n向导在冒险行程前评估风险。\n用法提醒\nperil 较正式，常强调较大危险；risk 强调风险。\n雅思应用\n口语 Part 2 | 描述一次户外经历\n轮到你了\n用 adventure 写一句经历介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The guide assessed the risk before the adventure.",
+    "example_zh": "向导在冒险行程前评估风险。",
+    "examples": [
+      {
+        "en": "The guide assessed the risk before the adventure.",
+        "zh": "向导在冒险行程前评估风险。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "peril 较正式，常强调较大危险；risk 强调风险。",
+    "scene": "Fictional guided hike: whole journey adventure brackets friendly prepared hiking group, damaged bridge at a distance signifies peril, guide assesses risk on a simple unlettered condition card and chooses a broad safe alternative. No detailed route or hazardous crossing, no actual location or safety guarantee.",
+    "palette": "山林青绿、险境暗橙与徒步装备蓝色。",
+    "ielts": "口语 Part 2 | 描述一次户外经历",
+    "practice": "用 adventure 写一句经历介绍。",
+    "answer": "The hike was a memorable adventure.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/risk",
+      "https://dictionary.cambridge.org/dictionary/english/peril",
+      "https://dictionary.cambridge.org/dictionary/english/adventure"
+    ],
+    "image": "previews/70.webp"
+  },
+  {
+    "id": "71",
+    "page": 71,
+    "title": "torture",
+    "kind": "word",
+    "targets": [
+      "torture"
+    ],
+    "labels": [
+      {
+        "word": "torture",
+        "pos": "n.",
+        "zh": "折磨；酷刑"
+      }
+    ],
+    "sources": [
+      {
+        "word": "torture",
+        "physical_page": 247,
+        "printed_page": 236
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 71\n单词精讲 | 沙场争锋\ntorture\n/'tɔ:.tʃə/  n.\n折磨；酷刑\n极大的痛苦或折磨，也可指酷刑。\n放进句子里\nThe long wait felt like torture.\n漫长的等待简直是一种折磨。\n常用搭配\nfeel like torture  像一种折磨\nthe torture of waiting  等待的煎熬\npsychological torture  精神折磨\n用法提醒\n此句是比喻；torture 也可指酷刑。\n雅思应用\n口语 Part 2 | 描述一次漫长等待\n轮到你了\n用 feel like torture 写一句虚构等待经历。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nAudition Room",
+    "example_en": "The long wait felt like torture.",
+    "example_zh": "漫长的等待简直是一种折磨。",
+    "examples": [
+      {
+        "en": "The long wait felt like torture.",
+        "zh": "漫长的等待简直是一种折磨。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "feel like torture",
+        "像一种折磨"
+      ],
+      [
+        "the torture of waiting",
+        "等待的煎熬"
+      ],
+      [
+        "psychological torture",
+        "精神折磨"
+      ]
+    ],
+    "notes": "此句是比喻；torture 也可指酷刑。",
+    "scene": "Large word/IPA. Harmless figurative meaning: adult waiting a very long time outside audition room, multiple clock moments and anxious posture make the wait feel like torture. No actual torture, restraints, violence, injuries, threatening authority or physical harm. Clearly everyday metaphor.",
+    "palette": "等待冷蓝、焦虑灰紫与门缝暖金。",
+    "ielts": "口语 Part 2 | 描述一次漫长等待",
+    "practice": "用 feel like torture 写一句虚构等待经历。",
+    "answer": "Waiting for the results felt like torture.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/torture"
+    ],
+    "ipa": "/ˈtɔː.tʃə/",
+    "definition": "极大的痛苦或折磨，也可指酷刑。",
+    "image": "previews/71.webp"
+  },
+  {
+    "id": "72",
+    "page": 72,
+    "title": "humiliate",
+    "kind": "word",
+    "targets": [
+      "humiliate"
+    ],
+    "labels": [
+      {
+        "word": "humiliate",
+        "pos": "v.",
+        "zh": "使受辱；使难堪"
+      }
+    ],
+    "sources": [
+      {
+        "word": "humiliate",
+        "physical_page": 247,
+        "printed_page": 236
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 72\n单词精讲 | 沙场争锋\nhumiliate\n/hju:'mɪl.i.eɪt/  v.\n使受辱；使难堪\n使某人感到羞耻、难堪或尊严受损。\n放进句子里\nThe rude comments humiliated the performer.\n粗鲁的评论让表演者感到受辱。\n常用搭配\nhumiliate someone  使某人受辱\nfeel humiliated  感到受辱\npublic humiliation  公开羞辱\n用法提醒\nhumiliate 强调伤害尊严，不等于一般指出错误。\n雅思应用\n阅读 | 理解人物感受\n轮到你了\n用 humiliate 写一句虚构情节。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The rude comments humiliated the performer.",
+    "example_zh": "粗鲁的评论让表演者感到受辱。",
+    "examples": [
+      {
+        "en": "The rude comments humiliated the performer.",
+        "zh": "粗鲁的评论让表演者感到受辱。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "humiliate someone",
+        "使某人受辱"
+      ],
+      [
+        "feel humiliated",
+        "感到受辱"
+      ],
+      [
+        "public humiliation",
+        "公开羞辱"
+      ]
+    ],
+    "notes": "humiliate 强调伤害尊严，不等于一般指出错误。",
+    "scene": "Large word/IPA. Fictional rehearsal: a rude judge publicly belittles an adult performer with disapproving gesture, performer feels ashamed and friend supports them after. No quoted insults, protected identity, physical abuse or cruel spectacle. Focus harm to dignity and contrast respectful support.",
+    "palette": "难堪灰紫、严厉暗橙与支持暖绿。",
+    "ielts": "阅读 | 理解人物感受",
+    "practice": "用 humiliate 写一句虚构情节。",
+    "answer": "The character felt humiliated by the public criticism.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/humiliate"
+    ],
+    "ipa": "/hjuːˈmɪl.i.eɪt/",
+    "definition": "使某人感到羞耻、难堪或尊严受损。",
+    "image": "previews/72.webp"
+  },
+  {
+    "id": "73",
+    "page": 73,
+    "title": "误导、打扰与打断",
+    "kind": "contrast",
+    "targets": [
+      "mislead",
+      "disturb",
+      "interfere",
+      "interrupt"
+    ],
+    "labels": [
+      {
+        "word": "mislead",
+        "pos": "v.",
+        "zh": "误导"
+      },
+      {
+        "word": "disturb",
+        "pos": "v.",
+        "zh": "打扰"
+      },
+      {
+        "word": "interfere",
+        "pos": "v.",
+        "zh": "妨碍；干扰"
+      },
+      {
+        "word": "interrupt",
+        "pos": "v.",
+        "zh": "打断"
+      }
+    ],
+    "sources": [
+      {
+        "word": "mislead",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "disturb",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "interfere",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "interrupt",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 73\n词义辨析 | 沙场争锋\n误导、打扰与打断\nmislead  v.  误导\ndisturb  v.  打扰\ninterfere  v.  妨碍；干扰\ninterrupt  v.  打断\n放进句子里\nThe noise disturbed readers and interrupted the talk.\n噪声打扰了读者，并打断了讲座。\n用法提醒\ninterfere with 常指妨碍；interrupt 强调中断过程。\n雅思应用\n听力 Part 3 | 理解沟通中的问题\n轮到你了\n用 interfere with 写一句影响学习的情况。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The noise disturbed readers and interrupted the talk.",
+    "example_zh": "噪声打扰了读者，并打断了讲座。",
+    "examples": [
+      {
+        "en": "The noise disturbed readers and interrupted the talk.",
+        "zh": "噪声打扰了读者，并打断了讲座。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "interfere with 常指妨碍；interrupt 强调中断过程。",
+    "scene": "One generous library communication scene: incorrect direction sign misleads visitor toward wrong room, loud chatter disturbs readers, trolley blocking work station interferes with work, ringing phone interrupts a talk. Four distinct exact leaders, no universal absolute distinctions or extra word list.",
+    "palette": "错误指向橙红、交流青蓝与图书馆暖木。",
+    "ielts": "听力 Part 3 | 理解沟通中的问题",
+    "practice": "用 interfere with 写一句影响学习的情况。",
+    "answer": "Noise can interfere with my study.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/mislead",
+      "https://dictionary.cambridge.org/dictionary/english/disturb",
+      "https://dictionary.cambridge.org/dictionary/english/interfere",
+      "https://dictionary.cambridge.org/dictionary/english/interrupt"
+    ],
+    "image": "previews/73.webp"
+  },
+  {
+    "id": "74",
+    "page": 74,
+    "title": "后撤、撤离与投降",
+    "kind": "contrast",
+    "targets": [
+      "retreat",
+      "withdraw",
+      "surrender"
+    ],
+    "labels": [
+      {
+        "word": "retreat",
+        "pos": "v.",
+        "zh": "后撤"
+      },
+      {
+        "word": "withdraw",
+        "pos": "v.",
+        "zh": "撤离；撤回"
+      },
+      {
+        "word": "surrender",
+        "pos": "v.",
+        "zh": "投降；放弃抵抗"
+      }
+    ],
+    "sources": [
+      {
+        "word": "retreat",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "withdraw",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "surrender",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 74\n词义辨析 | 沙场争锋\n后撤、撤离与投降\nretreat  v.  后撤\nwithdraw  v.  撤离；撤回\nsurrender  v.  投降；放弃抵抗\n放进句子里\nThe account describes troops retreating, withdrawing and eventually surrendering.\n记述描写了部队后撤、撤离，并最终投降。\n用法提醒\n三词侧重点不同，不能在所有语境互换。\n雅思应用\n阅读 | 准确理解历史事件的变化\n轮到你了\n用 withdraw 写一句虚构历史记述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nretreat /rɪ'tri:t/\nwithdraw /wɪð'drɔ:/\nsurrender /sə'rendə/",
+    "example_en": "The account describes troops retreating, withdrawing and eventually surrendering.",
+    "example_zh": "记述描写了部队后撤、撤离，并最终投降。",
+    "examples": [
+      {
+        "en": "The account describes troops retreating, withdrawing and eventually surrendering.",
+        "zh": "记述描写了部队后撤、撤离，并最终投降。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "三词侧重点不同，不能在所有语境互换。",
+    "scene": "Three independent fictional historical-book vignettes: retreat means moving back from encounter, withdraw means removing troops from a place, surrender means unarmed figures laying aside opposition with raised empty hands. Generic distant scenes, no operational map, routes, tactics, injury, real sides or claim these always form sequential stages. Leaders to actions, no graphic violence.",
+    "palette": "后撤灰蓝、撤离青灰与投降暖灰，保持中性历史语境。",
+    "ielts": "阅读 | 准确理解历史事件的变化",
+    "practice": "用 withdraw 写一句虚构历史记述。",
+    "answer": "The troops withdrew from the town.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/retreat",
+      "https://dictionary.cambridge.org/dictionary/english/withdraw",
+      "https://dictionary.cambridge.org/dictionary/english/surrender"
+    ],
+    "image": "previews/74.webp"
+  },
+  {
+    "id": "75",
+    "page": 75,
+    "title": "shrink",
+    "kind": "word",
+    "targets": [
+      "shrink"
+    ],
+    "labels": [
+      {
+        "word": "shrink",
+        "pos": "v.",
+        "zh": "收缩；缩水"
+      }
+    ],
+    "sources": [
+      {
+        "word": "shrink",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 75\n单词精讲 | 沙场争锋\nshrink\n/ʃrɪŋk/  v.\n收缩；缩水\n体积、范围或数量变小；衣物可指缩水。\n放进句子里\nThe sweater shrank after washing.\n毛衣洗后缩水了。\n常用搭配\nshrink after washing  洗后缩水\nshrink in size  尺寸变小\na shrinking population  减少的人口\n用法提醒\nshrink 的过去式常为 shrank，过去分词为 shrunk。\n雅思应用\n口语 Part 2 | 描述物品的变化\n轮到你了\n用 shrink 写一句衣物变化。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The sweater shrank after washing.",
+    "example_zh": "毛衣洗后缩水了。",
+    "examples": [
+      {
+        "en": "The sweater shrank after washing.",
+        "zh": "毛衣洗后缩水了。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "shrink after washing",
+        "洗后缩水"
+      ],
+      [
+        "shrink in size",
+        "尺寸变小"
+      ],
+      [
+        "a shrinking population",
+        "减少的人口"
+      ]
+    ],
+    "notes": "shrink 的过去式常为 shrank，过去分词为 shrunk。",
+    "scene": "Large word/IPA. Same wool sweater shown before and after washing hanging beside unlettered outline of original size, clear smaller final dimensions with proportional arrows inward. No actual temperature instructions, exaggerated magic transformation or duplicate vocabulary labels.",
+    "palette": "毛衣柔蓝、原尺寸淡灰与缩水箭头珊瑚橙。",
+    "ielts": "口语 Part 2 | 描述物品的变化",
+    "practice": "用 shrink 写一句衣物变化。",
+    "answer": "My sweater shrank in the wash.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/shrink"
+    ],
+    "ipa": "/ʃrɪŋk/",
+    "definition": "体积、范围或数量变小；衣物可指缩水。",
+    "image": "previews/75.webp"
+  },
+  {
+    "id": "76",
+    "page": 76,
+    "title": "compromise",
+    "kind": "word",
+    "targets": [
+      "compromise"
+    ],
+    "labels": [
+      {
+        "word": "compromise",
+        "pos": "n.",
+        "zh": "妥协；折中方案"
+      }
+    ],
+    "sources": [
+      {
+        "word": "compromise",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 76\n单词精讲 | 沙场争锋\ncompromise\n/'kɒm.prə.maɪz/  n.\n妥协；折中方案\n各方作出让步后达成的折中办法。\n放进句子里\nThey reached a compromise about the garden.\n他们就花园安排达成了妥协。\n常用搭配\nreach a compromise  达成妥协\na reasonable compromise  合理折中\ncompromise on an issue  在问题上妥协\n用法提醒\n常用 reach a compromise；也可作动词。\n雅思应用\n口语 Part 3 | 讨论合作与分歧\n轮到你了\n用 reach a compromise 写一句讨论结果。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "They reached a compromise about the garden.",
+    "example_zh": "他们就花园安排达成了妥协。",
+    "examples": [
+      {
+        "en": "They reached a compromise about the garden.",
+        "zh": "他们就花园安排达成了妥协。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "reach a compromise",
+        "达成妥协"
+      ],
+      [
+        "a reasonable compromise",
+        "合理折中"
+      ],
+      [
+        "compromise on an issue",
+        "在问题上妥协"
+      ]
+    ],
+    "notes": "常用 reach a compromise；也可作动词。",
+    "scene": "Large word/IPA. Two neighbours planning shared garden: one wants all flowers, other vegetables, they agree to allocate space to both; two original thought bubbles become balanced combined garden plan. Concrete mutual concessions, not one-sided surrender, no legal guarantee.",
+    "palette": "花圃粉橙、蔬菜绿与共同方案蓝绿，呈现折中。",
+    "ielts": "口语 Part 3 | 讨论合作与分歧",
+    "practice": "用 reach a compromise 写一句讨论结果。",
+    "answer": "We reached a compromise about the schedule.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/compromise"
+    ],
+    "ipa": "/ˈkɒm.prə.maɪz/",
+    "definition": "各方作出让步后达成的折中办法。",
+    "image": "previews/76.webp"
+  },
+  {
+    "id": "77",
+    "page": 77,
+    "title": "脱离危险与避开问题",
+    "kind": "contrast",
+    "targets": [
+      "escape",
+      "avoid"
+    ],
+    "labels": [
+      {
+        "word": "escape",
+        "pos": "v.",
+        "zh": "逃离；脱离"
+      },
+      {
+        "word": "avoid",
+        "pos": "v.",
+        "zh": "避开；避免"
+      }
+    ],
+    "sources": [
+      {
+        "word": "escape",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "avoid",
+        "physical_page": 248,
+        "printed_page": 237
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 77\n词义辨析 | 沙场争锋\n脱离危险与避开问题\nescape  v.  逃离；脱离\navoid  v.  避开；避免\n放进句子里\nThe hikers escaped the rising water and avoided the flooded path.\n徒步者脱离上涨的洪水，避开被淹的小路。\n用法提醒\nescape 常接 from；avoid 后可接动名词。\n雅思应用\n阅读 | 区分脱离与避开\n轮到你了\n用 avoid doing 写一句计划。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The hikers escaped the rising water and avoided the flooded path.",
+    "example_zh": "徒步者脱离上涨的洪水，避开被淹的小路。",
+    "examples": [
+      {
+        "en": "The hikers escaped the rising water and avoided the flooded path.",
+        "zh": "徒步者脱离上涨的洪水，避开被淹的小路。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "escape 常接 from；avoid 后可接动名词。",
+    "scene": "Fictional guided hike after rising water: group already escapes flooded low ground to a clear dry area, guide avoids a separately closed flooded path by turning away. High-level story scene, no hazardous crossing, detailed survival directions, real location or guarantee. Leaders to leaving danger and not entering a problem.",
+    "palette": "洪水灰蓝、避开路线青绿与干燥地面暖赭。",
+    "ielts": "阅读 | 区分脱离与避开",
+    "practice": "用 avoid doing 写一句计划。",
+    "answer": "We plan to avoid taking the flooded path.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/escape",
+      "https://dictionary.cambridge.org/dictionary/english/avoid"
+    ],
+    "image": "previews/77.webp"
+  },
+  {
+    "id": "78",
+    "page": 78,
+    "title": "不同方式的放弃",
+    "kind": "contrast",
+    "targets": [
+      "quit",
+      "abandon",
+      "forgo",
+      "discard"
+    ],
+    "labels": [
+      {
+        "word": "quit",
+        "pos": "v.",
+        "zh": "停止；退出"
+      },
+      {
+        "word": "abandon",
+        "pos": "v.",
+        "zh": "放弃"
+      },
+      {
+        "word": "forgo",
+        "pos": "v.",
+        "zh": "放弃享用"
+      },
+      {
+        "word": "discard",
+        "pos": "v.",
+        "zh": "丢弃"
+      }
+    ],
+    "sources": [
+      {
+        "word": "quit",
+        "physical_page": 248,
+        "printed_page": 237
+      },
+      {
+        "word": "abandon",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "forgo",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "discard",
+        "physical_page": 249,
+        "printed_page": 238
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 78\n词义辨析 | 沙场争锋\n不同方式的放弃\nquit  v.  停止；退出\nabandon  v.  放弃\nforgo  v.  放弃享用\ndiscard  v.  丢弃\n放进句子里\nShe quit the club, abandoned the project and discarded the notes.\n她退出社团，放弃项目，并丢弃笔记。\n用法提醒\nforgo 常指放弃本可享有的事物；discard 常指丢弃。\n雅思应用\n阅读 | 根据宾语理解“放弃”\n轮到你了\n用 forgo 写一句取舍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "She quit the club, abandoned the project and discarded the notes.",
+    "example_zh": "她退出社团，放弃项目，并丢弃笔记。",
+    "examples": [
+      {
+        "en": "She quit the club, abandoned the project and discarded the notes.",
+        "zh": "她退出社团，放弃项目，并丢弃笔记。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "forgo 常指放弃本可享有的事物；discard 常指丢弃。",
+    "scene": "Community art workshop with four related actions: member quits a club by leaving membership badge, team abandons an unworkable project model, volunteer forgoes a coffee break to finish work, artist discards unusable paper into recycling. Four precise objects/actions in one spacious studio, no absolute exclusive definitions.",
+    "palette": "退出灰蓝、弃案暗橙、取舍暖金与回收青绿。",
+    "ielts": "阅读 | 根据宾语理解“放弃”",
+    "practice": "用 forgo 写一句取舍。",
+    "answer": "I decided to forgo a break to finish the task.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/quit",
+      "https://dictionary.cambridge.org/dictionary/english/abandon",
+      "https://dictionary.cambridge.org/dictionary/english/forgo",
+      "https://dictionary.cambridge.org/dictionary/english/discard"
+    ],
+    "image": "previews/78.webp"
+  },
+  {
+    "id": "79",
+    "page": 79,
+    "title": "rid",
+    "kind": "word",
+    "targets": [
+      "rid"
+    ],
+    "labels": [
+      {
+        "word": "rid",
+        "pos": "v.",
+        "zh": "使摆脱；清除"
+      }
+    ],
+    "sources": [
+      {
+        "word": "rid",
+        "physical_page": 249,
+        "printed_page": 238
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 79\n单词精讲 | 沙场争锋\nrid\n/rɪd/  v.\n使摆脱；清除\n使某人或某地摆脱不需要或有害的东西。\n放进句子里\nThe volunteers helped rid the garden of litter.\n志愿者帮助清除花园里的垃圾。\n常用搭配\nrid a place of litter  清除某地垃圾\nget rid of something  去除某物\nbe rid of something  摆脱某物\n用法提醒\nrid something of something；get rid of 常表示去除。\n雅思应用\n写作 Task 2 | 描述环境改善\n轮到你了\n用 rid something of 写一句清理行动。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The volunteers helped rid the garden of litter.",
+    "example_zh": "志愿者帮助清除花园里的垃圾。",
+    "examples": [
+      {
+        "en": "The volunteers helped rid the garden of litter.",
+        "zh": "志愿者帮助清除花园里的垃圾。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "rid a place of litter",
+        "清除某地垃圾"
+      ],
+      [
+        "get rid of something",
+        "去除某物"
+      ],
+      [
+        "be rid of something",
+        "摆脱某物"
+      ]
+    ],
+    "notes": "rid something of something；get rid of 常表示去除。",
+    "scene": "Large word/IPA. Community volunteers remove unwanted litter from a garden, clear before/after patch with clean area behind them. No chemicals, extermination advice or person removed. The garden is freed from rubbish, visible bags collected for proper disposal.",
+    "palette": "杂物灰赭、清理后绿与志愿者暖橙。",
+    "ielts": "写作 Task 2 | 描述环境改善",
+    "practice": "用 rid something of 写一句清理行动。",
+    "answer": "We helped rid the park of litter.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/rid"
+    ],
+    "ipa": "/rɪd/",
+    "definition": "使某人或某地摆脱不需要或有害的东西。",
+    "image": "previews/79.webp"
+  },
+  {
+    "id": "80",
+    "page": 80,
+    "title": "保护与抵抗外力",
+    "kind": "scene",
+    "targets": [
+      "defend",
+      "safeguard",
+      "resist"
+    ],
+    "labels": [
+      {
+        "word": "defend",
+        "pos": "v.",
+        "zh": "保护；防御"
+      },
+      {
+        "word": "safeguard",
+        "pos": "v.",
+        "zh": "保护；保障"
+      },
+      {
+        "word": "resist",
+        "pos": "v.",
+        "zh": "抵抗；抵御"
+      }
+    ],
+    "sources": [
+      {
+        "word": "defend",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "safeguard",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "resist",
+        "physical_page": 249,
+        "printed_page": 238
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 80\n场景词群 | 沙场争锋\n保护与抵抗外力\ndefend  v.  保护；防御\nsafeguard  v.  保护；保障\nresist  v.  抵抗；抵御\n放进句子里\nThe team worked to safeguard the books and defend the archive against the storm.\n团队努力保护书籍，并防护档案馆抵御风暴。\n用法提醒\ndefend against；resist 后可直接接名词或动名词。\n雅思应用\n写作 Task 2 | 讨论文化遗产保护\n轮到你了\n用 safeguard 写一句保护目标。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The team worked to safeguard the books and defend the archive against the storm.",
+    "example_zh": "团队努力保护书籍，并防护档案馆抵御风暴。",
+    "examples": [
+      {
+        "en": "The team worked to safeguard the books and defend the archive against the storm.",
+        "zh": "团队努力保护书籍，并防护档案馆抵御风暴。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "defend against；resist 后可直接接名词或动名词。",
+    "scene": "Community archive during fictional storm preparation: staff defend entrance against rain with a barrier, safeguard rare books under covers, water-resistant sample material resists a gentle simulated spray on educational display. No construction specs, medical efficacy or guarantee. Three labelled protection relationships concrete.",
+    "palette": "雨水青蓝、防护深绿与珍本书暖赭。",
+    "ielts": "写作 Task 2 | 讨论文化遗产保护",
+    "practice": "用 safeguard 写一句保护目标。",
+    "answer": "We need to safeguard the archive.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/defend",
+      "https://dictionary.cambridge.org/dictionary/english/safeguard",
+      "https://dictionary.cambridge.org/dictionary/english/resist"
+    ],
+    "image": "previews/80.webp"
+  },
+  {
+    "id": "81",
+    "page": 81,
+    "title": "击败、捕获与胜利",
+    "kind": "scene",
+    "targets": [
+      "defeat",
+      "capture",
+      "victory",
+      "triumph"
+    ],
+    "labels": [
+      {
+        "word": "defeat",
+        "pos": "v.",
+        "zh": "击败"
+      },
+      {
+        "word": "capture",
+        "pos": "v.",
+        "zh": "吃子；捕获"
+      },
+      {
+        "word": "victory",
+        "pos": "n.",
+        "zh": "胜利"
+      },
+      {
+        "word": "triumph",
+        "pos": "n.",
+        "zh": "重大胜利"
+      }
+    ],
+    "sources": [
+      {
+        "word": "defeat",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "capture",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "victory",
+        "physical_page": 249,
+        "printed_page": 238
+      },
+      {
+        "word": "triumph",
+        "physical_page": 249,
+        "printed_page": 238
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 81\n场景词群 | 沙场争锋\n击败、捕获与胜利\ndefeat  v.  击败\ncapture  v.  吃子；捕获\nvictory  n.  胜利\ntriumph  n.  重大胜利\n放进句子里\nThe player captured a piece and later achieved a memorable victory.\n棋手吃掉一枚棋子，随后取得了一场难忘的胜利。\n用法提醒\ncapture 在棋类中可指吃子；triumph 常强调重大成功。\n雅思应用\n口语 Part 2 | 描述一次成功\n轮到你了\n用 victory 写一句比赛结果。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The player captured a piece and later achieved a memorable victory.",
+    "example_zh": "棋手吃掉一枚棋子，随后取得了一场难忘的胜利。",
+    "examples": [
+      {
+        "en": "The player captured a piece and later achieved a memorable victory.",
+        "zh": "棋手吃掉一枚棋子，随后取得了一场难忘的胜利。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "capture 在棋类中可指吃子；triumph 常强调重大成功。",
+    "scene": "Fictional chess tournament: capturing a piece shown as normal board-game move, final result defeats opponent, victory bracket whole win, winner celebrates a meaningful personal triumph after long practice. Not every capture leads to win; several moments are clearly separate in a connected tournament composition. No actual data or cheating.",
+    "palette": "棋盘木赭、胜负青蓝与成功金色。",
+    "ielts": "口语 Part 2 | 描述一次成功",
+    "practice": "用 victory 写一句比赛结果。",
+    "answer": "The team celebrated its first victory.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/defeat",
+      "https://dictionary.cambridge.org/dictionary/english/capture",
+      "https://dictionary.cambridge.org/dictionary/english/victory",
+      "https://dictionary.cambridge.org/dictionary/english/triumph"
+    ],
+    "image": "previews/81.webp"
+  },
+  {
+    "id": "82",
+    "page": 82,
+    "title": "纪念碑、碑匾与雕像",
+    "kind": "scene",
+    "targets": [
+      "monument",
+      "tablet",
+      "statue"
+    ],
+    "labels": [
+      {
+        "word": "monument",
+        "pos": "n.",
+        "zh": "纪念碑"
+      },
+      {
+        "word": "tablet",
+        "pos": "n.",
+        "zh": "碑；匾"
+      },
+      {
+        "word": "statue",
+        "pos": "n.",
+        "zh": "雕像"
+      }
+    ],
+    "sources": [
+      {
+        "word": "monument",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "tablet",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "statue",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 82\n场景词群 | 沙场争锋\n纪念碑、碑匾与雕像\nmonument  n.  纪念碑\ntablet  n.  碑；匾\nstatue  n.  雕像\n放进句子里\nThe park contains a monument, a memorial tablet and a statue.\n公园里有一座纪念碑、一块纪念碑匾和一座雕像。\n用法提醒\ntablet 此处为碑匾；也可指平板电脑或药片。\n雅思应用\n听力 Part 2 | 根据导览识别纪念设施\n轮到你了\n用 statue 写一句公园介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The park contains a monument, a memorial tablet and a statue.",
+    "example_zh": "公园里有一座纪念碑、一块纪念碑匾和一座雕像。",
+    "examples": [
+      {
+        "en": "The park contains a monument, a memorial tablet and a statue.",
+        "zh": "公园里有一座纪念碑、一块纪念碑匾和一座雕像。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "tablet 此处为碑匾；也可指平板电脑或药片。",
+    "scene": "One fictional memorial park: large commemorative monument as whole, stone tablet set into base with unlettered inscription lines, nearby freestanding statue of generic historical figure. Leaders to whole monument, specific tablet and statue; no real historical claim or readable invented biography.",
+    "palette": "石材灰蓝、铭牌暖赭与公园林绿。",
+    "ielts": "听力 Part 2 | 根据导览识别纪念设施",
+    "practice": "用 statue 写一句公园介绍。",
+    "answer": "There is a statue near the entrance.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/monument",
+      "https://dictionary.cambridge.org/dictionary/english/tablet",
+      "https://dictionary.cambridge.org/dictionary/english/statue"
+    ],
+    "image": "previews/82.webp"
+  },
+  {
+    "id": "83",
+    "page": 83,
+    "title": "奖章、荣誉与光荣成就",
+    "kind": "scene",
+    "targets": [
+      "medal",
+      "honour",
+      "glorious"
+    ],
+    "labels": [
+      {
+        "word": "medal",
+        "pos": "n.",
+        "zh": "奖章；勋章"
+      },
+      {
+        "word": "honour",
+        "pos": "n.",
+        "zh": "荣誉"
+      },
+      {
+        "word": "glorious",
+        "pos": "adj.",
+        "zh": "光荣的；辉煌的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "medal",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "honour",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "glorious",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 83\n场景词群 | 沙场争锋\n奖章、荣誉与光荣成就\nmedal  n.  奖章；勋章\nhonour  n.  荣誉\nglorious  adj.  光荣的；辉煌的\n放进句子里\nWinning the medal was a glorious moment and a great honour.\n赢得奖章是光荣的一刻，也是极大的荣誉。\n用法提醒\nhonour 也写作 honor；glorious 可形容光荣成就。\n雅思应用\n口语 Part 2 | 描述获得认可的经历\n轮到你了\n用 a great honour 写一句感受。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "Winning the medal was a glorious moment and a great honour.",
+    "example_zh": "赢得奖章是光荣的一刻，也是极大的荣誉。",
+    "examples": [
+      {
+        "en": "Winning the medal was a glorious moment and a great honour.",
+        "zh": "赢得奖章是光荣的一刻，也是极大的荣誉。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "honour 也写作 honor；glorious 可形容光荣成就。",
+    "scene": "Fictional local sports award ceremony: athlete receives medal, whole recognition ceremony conveys honour, large photo of hard-earned finishing success represents glorious achievement. No real award, national ranking or guaranteed success. Precise tags and dignified ordinary participants.",
+    "palette": "奖章金色、赛服蓝绿与庆典暖赭。",
+    "ielts": "口语 Part 2 | 描述获得认可的经历",
+    "practice": "用 a great honour 写一句感受。",
+    "answer": "It was a great honour to receive the award.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/medal",
+      "https://dictionary.cambridge.org/dictionary/english/honour",
+      "https://dictionary.cambridge.org/dictionary/english/glorious"
+    ],
+    "image": "previews/83.webp"
+  },
+  {
+    "id": "84",
+    "page": 84,
+    "title": "巡逻与警卫",
+    "kind": "scene",
+    "targets": [
+      "patrol",
+      "guard"
+    ],
+    "labels": [
+      {
+        "word": "patrol",
+        "pos": "v.",
+        "zh": "巡逻"
+      },
+      {
+        "word": "guard",
+        "pos": "n.",
+        "zh": "警卫"
+      }
+    ],
+    "sources": [
+      {
+        "word": "patrol",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "guard",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 84\n场景词群 | 沙场争锋\n巡逻与警卫\npatrol  v.  巡逻\nguard  n.  警卫\n放进句子里\nA guard patrolled the gallery after the visitors left.\n游客离开后，一名警卫在展厅巡逻。\n用法提醒\npatrol 是巡逻动作；guard 此处指警卫。\n雅思应用\n听力 Part 2 | 理解场所人员职责\n轮到你了\n用 patrol 写一句工作描述。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "A guard patrolled the gallery after the visitors left.",
+    "example_zh": "游客离开后，一名警卫在展厅巡逻。",
+    "examples": [
+      {
+        "en": "A guard patrolled the gallery after the visitors left.",
+        "zh": "游客离开后，一名警卫在展厅巡逻。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "patrol 是巡逻动作；guard 此处指警卫。",
+    "scene": "Quiet museum evening: one staff member patrols corridors on a broad unlettered loop, a guard stands at entry checking visitors. No actual security schedule, routes, vulnerabilities, bypass instructions or real location. Labels to patrol action and guard role; not universal static/moving division.",
+    "palette": "夜间靛蓝、制服青灰与展馆暖灯。",
+    "ielts": "听力 Part 2 | 理解场所人员职责",
+    "practice": "用 patrol 写一句工作描述。",
+    "answer": "Staff patrol the museum corridors.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/patrol",
+      "https://dictionary.cambridge.org/dictionary/english/guard"
+    ],
+    "image": "previews/84.webp"
+  },
+  {
+    "id": "85",
+    "page": 85,
+    "title": "自然伪装与地洞",
+    "kind": "scene",
+    "targets": [
+      "camouflage",
+      "burrow"
+    ],
+    "labels": [
+      {
+        "word": "camouflage",
+        "pos": "n.",
+        "zh": "伪装"
+      },
+      {
+        "word": "burrow",
+        "pos": "n.",
+        "zh": "地洞"
+      }
+    ],
+    "sources": [
+      {
+        "word": "camouflage",
+        "physical_page": 250,
+        "printed_page": 239
+      },
+      {
+        "word": "burrow",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 85\n场景词群 | 沙场争锋\n自然伪装与地洞\ncamouflage  n.  伪装\nburrow  n.  地洞\n放进句子里\nThe rabbit used its camouflage and stayed close to its burrow.\n兔子利用自身伪装，并待在地洞附近。\n用法提醒\ncamouflage 可指天然伪装；burrow 可作名词或动词。\n雅思应用\n阅读 | 理解动物适应环境\n轮到你了\n用 camouflage 描述动物的保护色。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The rabbit used its camouflage and stayed close to its burrow.",
+    "example_zh": "兔子利用自身伪装，并待在地洞附近。",
+    "examples": [
+      {
+        "en": "The rabbit used its camouflage and stayed close to its burrow.",
+        "zh": "兔子利用自身伪装，并待在地洞附近。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "camouflage 可指天然伪装；burrow 可作名词或动词。",
+    "scene": "Rich natural meadow cross-section: rabbit fur blends with dry grass as camouflage while nearby visible tunnel/burrow entrance and underground shelter show burrow. Correct rabbit anatomy, no predator attack, no construction instructions or claim specific species colour-change. Labels to blending relation and whole tunnel.",
+    "palette": "草地褐绿、兔毛棕灰与地下土赭，颜色本身解释伪装。",
+    "ielts": "阅读 | 理解动物适应环境",
+    "practice": "用 camouflage 描述动物的保护色。",
+    "answer": "The animal has natural camouflage.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/camouflage",
+      "https://dictionary.cambridge.org/dictionary/english/burrow"
+    ],
+    "image": "previews/85.webp"
+  },
+  {
+    "id": "86",
+    "page": 86,
+    "title": "obstacle",
+    "kind": "word",
+    "targets": [
+      "obstacle"
+    ],
+    "labels": [
+      {
+        "word": "obstacle",
+        "pos": "n.",
+        "zh": "障碍；障碍物"
+      }
+    ],
+    "sources": [
+      {
+        "word": "obstacle",
+        "physical_page": 250,
+        "printed_page": 239
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 86\n单词精讲 | 沙场争锋\nobstacle\n/'ɒb.stə.kəl/  n.\n障碍；障碍物\n阻挡道路或妨碍实现目标的事物。\n放进句子里\nThe fallen tree was an obstacle on the path.\n倒下的树是小路上的障碍物。\n常用搭配\nan obstacle to progress  进步的障碍\novercome an obstacle  克服障碍\nremove obstacles  消除障碍\n用法提醒\n也可比喻阻碍目标实现的困难。\n雅思应用\n写作 Task 2 | 分析实现目标的障碍\n轮到你了\n用 an obstacle to 写一句困难。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nProject Plan\nFunding\nStaff\nEquipment",
+    "example_en": "The fallen tree was an obstacle on the path.",
+    "example_zh": "倒下的树是小路上的障碍物。",
+    "examples": [
+      {
+        "en": "The fallen tree was an obstacle on the path.",
+        "zh": "倒下的树是小路上的障碍物。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "an obstacle to progress",
+        "进步的障碍"
+      ],
+      [
+        "overcome an obstacle",
+        "克服障碍"
+      ],
+      [
+        "remove obstacles",
+        "消除障碍"
+      ]
+    ],
+    "notes": "也可比喻阻碍目标实现的困难。",
+    "scene": "Large word/IPA. A fallen tree blocks a gentle woodland walking path; hikers stop and consider a clearly open safe alternative path. Physical obstacle foreground, a small project-plan inset shows metaphorical obstacle as missing resources. No risky climbing or directions at real location.",
+    "palette": "林地青绿、倒木暖棕与改道提示橙色。",
+    "ielts": "写作 Task 2 | 分析实现目标的障碍",
+    "practice": "用 an obstacle to 写一句困难。",
+    "answer": "Lack of time is an obstacle to regular practice.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/obstacle"
+    ],
+    "ipa": "/ˈɒb.stə.kəl/",
+    "definition": "阻挡道路或妨碍实现目标的事物。",
+    "image": "previews/86.webp"
+  },
+  {
+    "id": "87",
+    "page": 87,
+    "title": "间谍与侦察员",
+    "kind": "contrast",
+    "targets": [
+      "spy",
+      "scout"
+    ],
+    "labels": [
+      {
+        "word": "spy",
+        "pos": "n.",
+        "zh": "间谍"
+      },
+      {
+        "word": "scout",
+        "pos": "n.",
+        "zh": "侦察员"
+      }
+    ],
+    "sources": [
+      {
+        "word": "spy",
+        "physical_page": 251,
+        "printed_page": 240
+      },
+      {
+        "word": "scout",
+        "physical_page": 251,
+        "printed_page": 240
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 87\n词义辨析 | 沙场争锋\n间谍与侦察员\nspy  n.  间谍\nscout  n.  侦察员\n放进句子里\nThe novel includes a spy and a scout with different tasks.\n小说中有一名间谍和一名任务不同的侦察员。\n用法提醒\nspy 强调秘密搜集情报；scout 也可指童子军。\n雅思应用\n阅读 | 识别冒险故事中的角色\n轮到你了\n用 scout 写一句虚构人物介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题",
+    "example_en": "The novel includes a spy and a scout with different tasks.",
+    "example_zh": "小说中有一名间谍和一名任务不同的侦察员。",
+    "examples": [
+      {
+        "en": "The novel includes a spy and a scout with different tasks.",
+        "zh": "小说中有一名间谍和一名任务不同的侦察员。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "spy 强调秘密搜集情报；scout 也可指童子军。",
+    "scene": "Fictional historical adventure-book spread: spy character secretly gathers information in generic story setting, scout observes unfamiliar countryside for a group. Only broad roles, no actual surveillance technology, practical espionage tradecraft, routes, real secrets, invasion methods or real people. Labels identify fictional roles.",
+    "palette": "秘密灰紫、户外侦察林绿与故事纸赭。",
+    "ielts": "阅读 | 识别冒险故事中的角色",
+    "practice": "用 scout 写一句虚构人物介绍。",
+    "answer": "The scout explored the countryside in the story.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/spy",
+      "https://dictionary.cambridge.org/dictionary/english/scout"
+    ],
+    "image": "previews/87.webp"
+  },
+  {
+    "id": "88",
+    "page": 88,
+    "title": "将军、士兵与老兵",
+    "kind": "scene",
+    "targets": [
+      "general",
+      "soldier",
+      "veteran"
+    ],
+    "labels": [
+      {
+        "word": "general",
+        "pos": "n.",
+        "zh": "将军"
+      },
+      {
+        "word": "soldier",
+        "pos": "n.",
+        "zh": "士兵"
+      },
+      {
+        "word": "veteran",
+        "pos": "n.",
+        "zh": "老兵；老手"
+      }
+    ],
+    "sources": [
+      {
+        "word": "general",
+        "physical_page": 251,
+        "printed_page": 240
+      },
+      {
+        "word": "soldier",
+        "physical_page": 251,
+        "printed_page": 240
+      },
+      {
+        "word": "veteran",
+        "physical_page": 251,
+        "printed_page": 240
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 88\n场景词群 | 沙场争锋\n将军、士兵与老兵\ngeneral  n.  将军\nsoldier  n.  士兵\nveteran  n.  老兵；老手\n放进句子里\nThe exhibition includes the memories of a general, a soldier and a veteran.\n展览收录了一名将军、一名士兵和一名老兵的回忆。\n用法提醒\nveteran 也可指某一领域经验丰富的老手。\n雅思应用\n阅读 | 理解口述历史中的身份\n轮到你了\n用 veteran 写一句人物介绍。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\noral-history exhibition",
+    "example_en": "The exhibition includes the memories of a general, a soldier and a veteran.",
+    "example_zh": "展览收录了一名将军、一名士兵和一名老兵的回忆。",
+    "examples": [
+      {
+        "en": "The exhibition includes the memories of a general, a soldier and a veteran.",
+        "zh": "展览收录了一名将军、一名士兵和一名老兵的回忆。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "veteran 也可指某一领域经验丰富的老手。",
+    "scene": "Fictional oral-history exhibition: generic general portrait (no actual insignia/rank-system claims), a serving soldier in ordinary generic uniform speaks with visitors, a veteran shares a memory holding an old photograph. Complete labels to each role, no ethnicity-based identity inference, wounded figures, war glorification or real historical person.",
+    "palette": "制服青灰、回忆照片赭棕与访谈暖金。",
+    "ielts": "阅读 | 理解口述历史中的身份",
+    "practice": "用 veteran 写一句人物介绍。",
+    "answer": "A veteran shared a memory in the interview.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/general",
+      "https://dictionary.cambridge.org/dictionary/english/soldier",
+      "https://dictionary.cambridge.org/dictionary/english/veteran"
+    ],
+    "image": "previews/88.webp"
+  },
+  {
+    "id": "89",
+    "page": 89,
+    "title": "禁止、阻止与保持秩序",
+    "kind": "scene",
+    "targets": [
+      "deter",
+      "forbid",
+      "prohibit",
+      "order"
+    ],
+    "labels": [
+      {
+        "word": "deter",
+        "pos": "v.",
+        "zh": "阻止；使不敢"
+      },
+      {
+        "word": "forbid",
+        "pos": "v.",
+        "zh": "禁止"
+      },
+      {
+        "word": "prohibit",
+        "pos": "v.",
+        "zh": "禁止"
+      },
+      {
+        "word": "order",
+        "pos": "n.",
+        "zh": "秩序"
+      }
+    ],
+    "sources": [
+      {
+        "word": "deter",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "forbid",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "prohibit",
+        "physical_page": 240,
+        "printed_page": 229
+      },
+      {
+        "word": "order",
+        "physical_page": 244,
+        "printed_page": 233
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 89\n场景词群 | 沙场争锋\n禁止、阻止与保持秩序\ndeter  v.  阻止；使不敢\nforbid  v.  禁止\nprohibit  v.  禁止\norder  n.  秩序\nThe rules prohibit flash photography and help maintain order.\n规定禁止闪光摄影，并帮助维持秩序。\n用法提醒\nforbid 与 prohibit 意义相近；deter 常接 from doing。\n雅思应用\n阅读 | 理解规定与行为管理\n轮到你了\n用 maintain order 写一句场所管理。\n第18章 沙场争锋 · 原创例句与练习 · 非真题\nMuseum\nprohibit  v. 禁止",
+    "example_en": "The rules prohibit flash photography and help maintain order.",
+    "example_zh": "规定禁止闪光摄影，并帮助维持秩序。",
+    "examples": [
+      {
+        "en": "The rules prohibit flash photography and help maintain order.",
+        "zh": "规定禁止闪光摄影，并帮助维持秩序。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "forbid 与 prohibit 意义相近；deter 常接 from doing。",
+    "scene": "Fictional museum entrance: steward verbally forbids flash photography, written venue notice prohibits the same action, visible staff presence is intended to deter rule breaking, orderly visitor queue shows order. Four complete tags to oral instruction, written notice, deterrence relationship and whole queue. No security vulnerabilities, real policy, universal legal claims or claim all deterrence succeeds.",
+    "palette": "规定深蓝、禁止提示橙色与秩序柔绿。",
+    "ielts": "阅读 | 理解规定与行为管理",
+    "practice": "用 maintain order 写一句场所管理。",
+    "answer": "The staff help maintain order in the gallery.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/deter",
+      "https://dictionary.cambridge.org/dictionary/english/forbid",
+      "https://dictionary.cambridge.org/dictionary/english/prohibit",
+      "https://dictionary.cambridge.org/dictionary/english/order"
+    ],
+    "image": "previews/89.webp"
+  }
+]

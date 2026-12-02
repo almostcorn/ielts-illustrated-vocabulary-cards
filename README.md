@@ -2,7 +2,7 @@
 
 用画面理解词义，用例句走进语境，再用练习把词汇说出来。
 
-**821 张插画学习卡 · 17 个完整章节 · 持续更新**
+**910 张插画学习卡 · 18 个完整章节 · 持续更新**
 
 [按章节开始学习](#章节目录) · [下载 PDF 和高清原图](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases) · [查看制作原则](DESIGN.md)
 
@@ -39,12 +39,13 @@
 | 15 | 国家政府 | 58 | 149 | [打开章节](chapters/ch15-国家政府/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.11.24-ch15/ch15-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.11.24-ch15/ch15-study-pack.zip) |
 | 16 | 社会经济 | 77 | 171 | [打开章节](chapters/ch16-社会经济/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.11.24-ch16/ch16-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.11.24-ch16/ch16-study-pack.zip) |
 | 17 | 法律法规 | 57 | 117 | [打开章节](chapters/ch17-法律法规/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch17/ch17-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch17/ch17-study-pack.zip) |
+| 18 | 沙场争锋 | 89 | 213 | [打开章节](chapters/ch18-沙场争锋/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch18/ch18-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch18/ch18-study-pack.zip) |
 
-全书共 22 章。第 1–17 章已完成，第 18–22 章共 5 章待制作。章内词头合计 2,604 项，跨章出现的同一个词分别计入各章。
+全书共 22 章。第 1–18 章已完成，第 19–22 章共 4 章待制作。章内词头合计 2,817 项，跨章出现的同一个词分别计入各章。
 
 ## 文件说明
 
-- `chapters/`：821张在线预览，以及学习文稿、练习、独立答案、词头覆盖表和可编辑内容。
+- `chapters/`：910张在线预览，以及学习文稿、练习、独立答案、词头覆盖表和可编辑内容。
 - `catalog.json`：章节与卡片索引，便于检索或继续制作。
 - [Releases](https://github.com/Eva-Lau/ielts-illustrated-vocabulary-cards/releases)：每章合订PDF与含高清PNG的完整学习包；预览图做了网页压缩，高清原图保持发布版本。
 

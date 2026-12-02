@@ -2,7 +2,7 @@
   "title": "IELTS 插画词汇手记",
   "updated": "2026-12-02",
   "repository": "https://github.com/Eva-Lau/ielts-illustrated-vocabulary-cards",
-  "release_tag": "v2026.12.02-ch17",
+  "release_tag": "v2026.12.02-ch18",
   "chapters": [
     {
       "chapter": 1,
@@ -8702,9 +8702,857 @@
           "preview": "previews/57.webp"
         }
       ]
+    },
+    {
+      "chapter": 18,
+      "title": "沙场争锋",
+      "status": "chapter_complete",
+      "cards": 89,
+      "headwords": 213,
+      "path": "chapters/ch18-沙场争锋",
+      "pdf": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch18/ch18-learning-cards.pdf",
+      "download": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch18/ch18-study-pack.zip",
+      "index": [
+        {
+          "number": 1,
+          "title": "冲突、战斗与战役",
+          "words": [
+            "conflict",
+            "battle",
+            "campaign"
+          ],
+          "preview": "previews/01.webp"
+        },
+        {
+          "number": 2,
+          "title": "暴力与攻击行为",
+          "words": [
+            "violence",
+            "attack",
+            "assault"
+          ],
+          "preview": "previews/02.webp"
+        },
+        {
+          "number": 3,
+          "title": "面对挑战并克服困难",
+          "words": [
+            "struggle",
+            "challenge",
+            "conquer"
+          ],
+          "preview": "previews/03.webp"
+        },
+        {
+          "number": 4,
+          "title": "enormity",
+          "words": [
+            "enormity"
+          ],
+          "preview": "previews/04.webp"
+        },
+        {
+          "number": 5,
+          "title": "突袭与围攻",
+          "words": [
+            "raid",
+            "siege"
+          ],
+          "preview": "previews/05.webp"
+        },
+        {
+          "number": 6,
+          "title": "bombard",
+          "words": [
+            "bombard"
+          ],
+          "preview": "previews/06.webp"
+        },
+        {
+          "number": 7,
+          "title": "爆炸物、爆炸与冲击",
+          "words": [
+            "bomb",
+            "explosion",
+            "blast"
+          ],
+          "preview": "previews/07.webp"
+        },
+        {
+          "number": 8,
+          "title": "burst",
+          "words": [
+            "burst"
+          ],
+          "preview": "previews/08.webp"
+        },
+        {
+          "number": 9,
+          "title": "火花、火焰与骤亮的火光",
+          "words": [
+            "spark",
+            "flame",
+            "flare"
+          ],
+          "preview": "previews/09.webp"
+        },
+        {
+          "number": 10,
+          "title": "闪烁、闪耀与柔光",
+          "words": [
+            "twinkle",
+            "glitter",
+            "glow"
+          ],
+          "preview": "previews/10.webp"
+        },
+        {
+          "number": 11,
+          "title": "gunpowder",
+          "words": [
+            "gunpowder"
+          ],
+          "preview": "previews/11.webp"
+        },
+        {
+          "number": 12,
+          "title": "展馆中的大型军事装备",
+          "words": [
+            "tank",
+            "cannon",
+            "missile"
+          ],
+          "preview": "previews/12.webp"
+        },
+        {
+          "number": 13,
+          "title": "武器类别与具体物件",
+          "words": [
+            "weapon",
+            "pistol",
+            "rifle",
+            "bullet"
+          ],
+          "preview": "previews/13.webp"
+        },
+        {
+          "number": 14,
+          "title": "目标与改变方向",
+          "words": [
+            "target",
+            "deflect"
+          ],
+          "preview": "previews/14.webp"
+        },
+        {
+          "number": 15,
+          "title": "为任务做好准备",
+          "words": [
+            "mission",
+            "equip",
+            "prepare"
+          ],
+          "preview": "previews/15.webp"
+        },
+        {
+          "number": 16,
+          "title": "提供物资与调派团队",
+          "words": [
+            "provide",
+            "deploy"
+          ],
+          "preview": "previews/16.webp"
+        },
+        {
+          "number": 17,
+          "title": "工具与工具的刃部",
+          "words": [
+            "blade",
+            "ax",
+            "hammer"
+          ],
+          "preview": "previews/17.webp"
+        },
+        {
+          "number": 18,
+          "title": "古代装备的不同名称",
+          "words": [
+            "sword",
+            "bow",
+            "arrow",
+            "spear",
+            "helmet",
+            "shield"
+          ],
+          "preview": "previews/18.webp"
+        },
+        {
+          "number": 19,
+          "title": "击打与节拍",
+          "words": [
+            "hit",
+            "beat",
+            "strike"
+          ],
+          "preview": "previews/19.webp"
+        },
+        {
+          "number": 20,
+          "title": "punch",
+          "words": [
+            "punch"
+          ],
+          "preview": "previews/20.webp"
+        },
+        {
+          "number": 21,
+          "title": "切碎与刺入的动作",
+          "words": [
+            "chop",
+            "stab"
+          ],
+          "preview": "previews/21.webp"
+        },
+        {
+          "number": 22,
+          "title": "dilemma",
+          "words": [
+            "dilemma"
+          ],
+          "preview": "previews/22.webp"
+        },
+        {
+          "number": 23,
+          "title": "困境与一无所有",
+          "words": [
+            "plight",
+            "destitute"
+          ],
+          "preview": "previews/23.webp"
+        },
+        {
+          "number": 24,
+          "title": "饥荒与食物匮乏",
+          "words": [
+            "famine",
+            "starve",
+            "deprive"
+          ],
+          "preview": "previews/24.webp"
+        },
+        {
+          "number": 25,
+          "title": "pitfall",
+          "words": [
+            "pitfall"
+          ],
+          "preview": "previews/25.webp"
+        },
+        {
+          "number": 26,
+          "title": "conspiracy",
+          "words": [
+            "conspiracy"
+          ],
+          "preview": "previews/26.webp"
+        },
+        {
+          "number": 27,
+          "title": "抓住机会与追求目标",
+          "words": [
+            "seize",
+            "pursue"
+          ],
+          "preview": "previews/27.webp"
+        },
+        {
+          "number": 28,
+          "title": "威胁、警告与预防",
+          "words": [
+            "threat",
+            "warn",
+            "alarm",
+            "prevent"
+          ],
+          "preview": "previews/28.webp"
+        },
+        {
+          "number": 29,
+          "title": "冒犯与咄咄逼人的态度",
+          "words": [
+            "offend",
+            "aggressive"
+          ],
+          "preview": "previews/29.webp"
+        },
+        {
+          "number": 30,
+          "title": "归责与责备",
+          "words": [
+            "blame",
+            "reproach"
+          ],
+          "preview": "previews/30.webp"
+        },
+        {
+          "number": 31,
+          "title": "边界与侵扰",
+          "words": [
+            "invade",
+            "trespass",
+            "intrude",
+            "violate"
+          ],
+          "preview": "previews/31.webp"
+        },
+        {
+          "number": 32,
+          "title": "环绕与围住",
+          "words": [
+            "surround",
+            "enclose"
+          ],
+          "preview": "previews/32.webp"
+        },
+        {
+          "number": 33,
+          "title": "暂停、停下与停止",
+          "words": [
+            "pause",
+            "halt",
+            "cease"
+          ],
+          "preview": "previews/33.webp"
+        },
+        {
+          "number": 34,
+          "title": "反对、抗议与反驳",
+          "words": [
+            "oppose",
+            "protest",
+            "counter",
+            "refute"
+          ],
+          "preview": "previews/34.webp"
+        },
+        {
+          "number": 35,
+          "title": "oppress",
+          "words": [
+            "oppress"
+          ],
+          "preview": "previews/35.webp"
+        },
+        {
+          "number": 36,
+          "title": "反抗与反抗者",
+          "words": [
+            "revolt",
+            "rebel"
+          ],
+          "preview": "previews/36.webp"
+        },
+        {
+          "number": 37,
+          "title": "背叛与背叛者",
+          "words": [
+            "betray",
+            "traitor"
+          ],
+          "preview": "previews/37.webp"
+        },
+        {
+          "number": 38,
+          "title": "treason",
+          "words": [
+            "treason"
+          ],
+          "preview": "previews/38.webp"
+        },
+        {
+          "number": 39,
+          "title": "patriot",
+          "words": [
+            "patriot"
+          ],
+          "preview": "previews/39.webp"
+        },
+        {
+          "number": 40,
+          "title": "证据与证明",
+          "words": [
+            "evidence",
+            "proof"
+          ],
+          "preview": "previews/40.webp"
+        },
+        {
+          "number": 41,
+          "title": "恐惧、惧怕与使人害怕",
+          "words": [
+            "terror",
+            "dread",
+            "frighten"
+          ],
+          "preview": "previews/41.webp"
+        },
+        {
+          "number": 42,
+          "title": "糟糕与极好别混淆",
+          "words": [
+            "terrible",
+            "horrible",
+            "terrific"
+          ],
+          "preview": "previews/42.webp"
+        },
+        {
+          "number": 43,
+          "title": "turbulent",
+          "words": [
+            "turbulent"
+          ],
+          "preview": "previews/43.webp"
+        },
+        {
+          "number": 44,
+          "title": "紧张气氛与混乱",
+          "words": [
+            "tension",
+            "turmoil"
+          ],
+          "preview": "previews/44.webp"
+        },
+        {
+          "number": 45,
+          "title": "情境、场合与事件",
+          "words": [
+            "scenario",
+            "occasion",
+            "event",
+            "matter"
+          ],
+          "preview": "previews/45.webp"
+        },
+        {
+          "number": 46,
+          "title": "界限、限度与缰绳",
+          "words": [
+            "limit",
+            "boundary",
+            "rein"
+          ],
+          "preview": "previews/46.webp"
+        },
+        {
+          "number": 47,
+          "title": "比赛与竞争关系",
+          "words": [
+            "compete",
+            "contest",
+            "contend",
+            "rival",
+            "competitor"
+          ],
+          "preview": "previews/47.webp"
+        },
+        {
+          "number": 48,
+          "title": "enemy",
+          "words": [
+            "enemy"
+          ],
+          "preview": "previews/48.webp"
+        },
+        {
+          "number": 49,
+          "title": "战略、战术与行动计划",
+          "words": [
+            "strategy",
+            "tactic",
+            "manoeuvre",
+            "blueprint"
+          ],
+          "preview": "previews/49.webp"
+        },
+        {
+          "number": 50,
+          "title": "迫使与使承担义务",
+          "words": [
+            "compel",
+            "oblige"
+          ],
+          "preview": "previews/50.webp"
+        },
+        {
+          "number": 51,
+          "title": "might",
+          "words": [
+            "might"
+          ],
+          "preview": "previews/51.webp"
+        },
+        {
+          "number": 52,
+          "title": "作用力、加固与承受",
+          "words": [
+            "force",
+            "reinforce",
+            "withstand"
+          ],
+          "preview": "previews/52.webp"
+        },
+        {
+          "number": 53,
+          "title": "削弱、减轻与安慰",
+          "words": [
+            "impair",
+            "mitigate",
+            "comfort"
+          ],
+          "preview": "previews/53.webp"
+        },
+        {
+          "number": 54,
+          "title": "发生：日常与正式表达",
+          "words": [
+            "happen",
+            "occur"
+          ],
+          "preview": "previews/54.webp"
+        },
+        {
+          "number": 55,
+          "title": "猛烈与恶劣的描述",
+          "words": [
+            "savage",
+            "fierce",
+            "foul"
+          ],
+          "preview": "previews/55.webp"
+        },
+        {
+          "number": 56,
+          "title": "reckless",
+          "words": [
+            "reckless"
+          ],
+          "preview": "previews/56.webp"
+        },
+        {
+          "number": 57,
+          "title": "故事中的邪恶与地狱",
+          "words": [
+            "evil",
+            "devil",
+            "hell"
+          ],
+          "preview": "previews/57.webp"
+        },
+        {
+          "number": 58,
+          "title": "落实计划与悬挂展品",
+          "words": [
+            "execute",
+            "hang"
+          ],
+          "preview": "previews/58.webp"
+        },
+        {
+          "number": 59,
+          "title": "punishment",
+          "words": [
+            "punishment"
+          ],
+          "preview": "previews/59.webp"
+        },
+        {
+          "number": 60,
+          "title": "付出、投入与贡献",
+          "words": [
+            "sacrifice",
+            "devote",
+            "contribute",
+            "owe"
+          ],
+          "preview": "previews/60.webp"
+        },
+        {
+          "number": 61,
+          "title": "casualty",
+          "words": [
+            "casualty"
+          ],
+          "preview": "previews/61.webp"
+        },
+        {
+          "number": 62,
+          "title": "葬礼与安葬",
+          "words": [
+            "funeral",
+            "bury"
+          ],
+          "preview": "previews/62.webp"
+        },
+        {
+          "number": 63,
+          "title": "墓穴与墓室",
+          "words": [
+            "grave",
+            "tomb"
+          ],
+          "preview": "previews/63.webp"
+        },
+        {
+          "number": 64,
+          "title": "海事、海军与部队",
+          "words": [
+            "maritime",
+            "naval",
+            "fleet",
+            "troop",
+            "military"
+          ],
+          "preview": "previews/64.webp"
+        },
+        {
+          "number": 65,
+          "title": "悬停与着陆",
+          "words": [
+            "hover",
+            "landing"
+          ],
+          "preview": "previews/65.webp"
+        },
+        {
+          "number": 66,
+          "title": "继续进行与取得进展",
+          "words": [
+            "proceed",
+            "progress"
+          ],
+          "preview": "previews/66.webp"
+        },
+        {
+          "number": 67,
+          "title": "nuclear",
+          "words": [
+            "nuclear"
+          ],
+          "preview": "previews/67.webp"
+        },
+        {
+          "number": 68,
+          "title": "毒物与有害影响",
+          "words": [
+            "poison",
+            "harmful"
+          ],
+          "preview": "previews/68.webp"
+        },
+        {
+          "number": 69,
+          "title": "灾难、毁坏与倒塌",
+          "words": [
+            "devastate",
+            "catastrophe",
+            "collapse",
+            "damage"
+          ],
+          "preview": "previews/69.webp"
+        },
+        {
+          "number": 70,
+          "title": "风险、险境与冒险经历",
+          "words": [
+            "risk",
+            "peril",
+            "adventure"
+          ],
+          "preview": "previews/70.webp"
+        },
+        {
+          "number": 71,
+          "title": "torture",
+          "words": [
+            "torture"
+          ],
+          "preview": "previews/71.webp"
+        },
+        {
+          "number": 72,
+          "title": "humiliate",
+          "words": [
+            "humiliate"
+          ],
+          "preview": "previews/72.webp"
+        },
+        {
+          "number": 73,
+          "title": "误导、打扰与打断",
+          "words": [
+            "mislead",
+            "disturb",
+            "interfere",
+            "interrupt"
+          ],
+          "preview": "previews/73.webp"
+        },
+        {
+          "number": 74,
+          "title": "后撤、撤离与投降",
+          "words": [
+            "retreat",
+            "withdraw",
+            "surrender"
+          ],
+          "preview": "previews/74.webp"
+        },
+        {
+          "number": 75,
+          "title": "shrink",
+          "words": [
+            "shrink"
+          ],
+          "preview": "previews/75.webp"
+        },
+        {
+          "number": 76,
+          "title": "compromise",
+          "words": [
+            "compromise"
+          ],
+          "preview": "previews/76.webp"
+        },
+        {
+          "number": 77,
+          "title": "脱离危险与避开问题",
+          "words": [
+            "escape",
+            "avoid"
+          ],
+          "preview": "previews/77.webp"
+        },
+        {
+          "number": 78,
+          "title": "不同方式的放弃",
+          "words": [
+            "quit",
+            "abandon",
+            "forgo",
+            "discard"
+          ],
+          "preview": "previews/78.webp"
+        },
+        {
+          "number": 79,
+          "title": "rid",
+          "words": [
+            "rid"
+          ],
+          "preview": "previews/79.webp"
+        },
+        {
+          "number": 80,
+          "title": "保护与抵抗外力",
+          "words": [
+            "defend",
+            "safeguard",
+            "resist"
+          ],
+          "preview": "previews/80.webp"
+        },
+        {
+          "number": 81,
+          "title": "击败、捕获与胜利",
+          "words": [
+            "defeat",
+            "capture",
+            "victory",
+            "triumph"
+          ],
+          "preview": "previews/81.webp"
+        },
+        {
+          "number": 82,
+          "title": "纪念碑、碑匾与雕像",
+          "words": [
+            "monument",
+            "tablet",
+            "statue"
+          ],
+          "preview": "previews/82.webp"
+        },
+        {
+          "number": 83,
+          "title": "奖章、荣誉与光荣成就",
+          "words": [
+            "medal",
+            "honour",
+            "glorious"
+          ],
+          "preview": "previews/83.webp"
+        },
+        {
+          "number": 84,
+          "title": "巡逻与警卫",
+          "words": [
+            "patrol",
+            "guard"
+          ],
+          "preview": "previews/84.webp"
+        },
+        {
+          "number": 85,
+          "title": "自然伪装与地洞",
+          "words": [
+            "camouflage",
+            "burrow"
+          ],
+          "preview": "previews/85.webp"
+        },
+        {
+          "number": 86,
+          "title": "obstacle",
+          "words": [
+            "obstacle"
+          ],
+          "preview": "previews/86.webp"
+        },
+        {
+          "number": 87,
+          "title": "间谍与侦察员",
+          "words": [
+            "spy",
+            "scout"
+          ],
+          "preview": "previews/87.webp"
+        },
+        {
+          "number": 88,
+          "title": "将军、士兵与老兵",
+          "words": [
+            "general",
+            "soldier",
+            "veteran"
+          ],
+          "preview": "previews/88.webp"
+        },
+        {
+          "number": 89,
+          "title": "禁止、阻止与保持秩序",
+          "words": [
+            "deter",
+            "forbid",
+            "prohibit",
+            "order"
+          ],
+          "preview": "previews/89.webp"
+        }
+      ]
     }
   ],
-  "total_cards": 821,
-  "chapter_coverage_items": 2604,
-  "counting_note": "2,604 为各章词头覆盖项相加，跨章不去重。第 1–17 章均已完成。"
+  "total_cards": 910,
+  "chapter_coverage_items": 2817,
+  "counting_note": "2,817 为各章词头覆盖项相加，跨章不去重。第 1–18 章均已完成。"
 }
