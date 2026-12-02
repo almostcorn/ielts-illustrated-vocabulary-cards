@@ -1,8 +1,8 @@
 {
   "title": "IELTS 插画词汇手记",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "repository": "https://github.com/Eva-Lau/ielts-illustrated-vocabulary-cards",
-  "release_tag": "v2026.12.02-ch18",
+  "release_tag": "v2026.12.03-ch19",
   "chapters": [
     {
       "chapter": 1,
@@ -9550,9 +9550,548 @@
           "preview": "previews/89.webp"
         }
       ]
+    },
+    {
+      "chapter": 19,
+      "title": "社会角色",
+      "status": "chapter_complete",
+      "cards": 58,
+      "headwords": 121,
+      "path": "chapters/ch19-社会角色",
+      "pdf": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.03-ch19/ch19-learning-cards.pdf",
+      "download": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.03-ch19/ch19-study-pack.zip",
+      "index": [
+        {
+          "number": 1,
+          "title": "开创与接续",
+          "words": [
+            "pioneer",
+            "successor"
+          ],
+          "preview": "previews/01.webp"
+        },
+        {
+          "number": 2,
+          "title": "预言与传报",
+          "words": [
+            "prophet",
+            "herald"
+          ],
+          "preview": "previews/02.webp"
+        },
+        {
+          "number": 3,
+          "title": "heir",
+          "words": [
+            "heir"
+          ],
+          "preview": "previews/03.webp"
+        },
+        {
+          "number": 4,
+          "title": "surname",
+          "words": [
+            "surname"
+          ],
+          "preview": "previews/04.webp"
+        },
+        {
+          "number": 5,
+          "title": "gender",
+          "words": [
+            "gender"
+          ],
+          "preview": "previews/05.webp"
+        },
+        {
+          "number": 6,
+          "title": "一家三代与亲属",
+          "words": [
+            "generation",
+            "grandfather",
+            "relative",
+            "kin"
+          ],
+          "preview": "previews/06.webp"
+        },
+        {
+          "number": 7,
+          "title": "兄弟姐妹与堂表亲",
+          "words": [
+            "sibling",
+            "cousin"
+          ],
+          "preview": "previews/07.webp"
+        },
+        {
+          "number": 8,
+          "title": "侄辈关系看参照人",
+          "words": [
+            "nephew",
+            "niece"
+          ],
+          "preview": "previews/08.webp"
+        },
+        {
+          "number": 9,
+          "title": "father-in-law",
+          "words": [
+            "father-in-law"
+          ],
+          "preview": "previews/09.webp"
+        },
+        {
+          "number": 10,
+          "title": "伴侣与亲密表达",
+          "words": [
+            "couple",
+            "spouse",
+            "husband",
+            "kiss"
+          ],
+          "preview": "previews/10.webp"
+        },
+        {
+          "number": 11,
+          "title": "gay",
+          "words": [
+            "gay"
+          ],
+          "preview": "previews/11.webp"
+        },
+        {
+          "number": 12,
+          "title": "从婴儿到青少年",
+          "words": [
+            "infant",
+            "youngster",
+            "teenager"
+          ],
+          "preview": "previews/12.webp"
+        },
+        {
+          "number": 13,
+          "title": "adolescence",
+          "words": [
+            "adolescence"
+          ],
+          "preview": "previews/13.webp"
+        },
+        {
+          "number": 14,
+          "title": "年轻群体与当地人",
+          "words": [
+            "youth",
+            "gang",
+            "folk"
+          ],
+          "preview": "previews/14.webp"
+        },
+        {
+          "number": 15,
+          "title": "juvenile",
+          "words": [
+            "juvenile"
+          ],
+          "preview": "previews/15.webp"
+        },
+        {
+          "number": 16,
+          "title": "twin",
+          "words": [
+            "twin"
+          ],
+          "preview": "previews/16.webp"
+        },
+        {
+          "number": 17,
+          "title": "embryo",
+          "words": [
+            "embryo"
+          ],
+          "preview": "previews/17.webp"
+        },
+        {
+          "number": 18,
+          "title": "orphan",
+          "words": [
+            "orphan"
+          ],
+          "preview": "previews/18.webp"
+        },
+        {
+          "number": 19,
+          "title": "widow",
+          "words": [
+            "widow"
+          ],
+          "preview": "previews/19.webp"
+        },
+        {
+          "number": 20,
+          "title": "亲爱的与深爱的",
+          "words": [
+            "dear",
+            "darling",
+            "beloved"
+          ],
+          "preview": "previews/20.webp"
+        },
+        {
+          "number": 21,
+          "title": "lover",
+          "words": [
+            "lover"
+          ],
+          "preview": "previews/21.webp"
+        },
+        {
+          "number": 22,
+          "title": "一户人家与家务",
+          "words": [
+            "household",
+            "chore",
+            "housewife"
+          ],
+          "preview": "previews/22.webp"
+        },
+        {
+          "number": 23,
+          "title": "主人、客人与礼貌称呼",
+          "words": [
+            "host",
+            "hostess",
+            "guest",
+            "madam"
+          ],
+          "preview": "previews/23.webp"
+        },
+        {
+          "number": 24,
+          "title": "房东与租客",
+          "words": [
+            "landlord",
+            "landlady",
+            "tenant"
+          ],
+          "preview": "previews/24.webp"
+        },
+        {
+          "number": 25,
+          "title": "旧式称谓要看语境",
+          "words": [
+            "maid",
+            "maiden",
+            "mistress"
+          ],
+          "preview": "previews/25.webp"
+        },
+        {
+          "number": 26,
+          "title": "顾客、客户与收银员",
+          "words": [
+            "customer",
+            "client",
+            "cashier"
+          ],
+          "preview": "previews/26.webp"
+        },
+        {
+          "number": 27,
+          "title": "偶遇、追赶与陪伴",
+          "words": [
+            "encounter",
+            "chase",
+            "accompany"
+          ],
+          "preview": "previews/27.webp"
+        },
+        {
+          "number": 28,
+          "title": "miss",
+          "words": [
+            "miss"
+          ],
+          "preview": "previews/28.webp"
+        },
+        {
+          "number": 29,
+          "title": "appointment",
+          "words": [
+            "appointment"
+          ],
+          "preview": "previews/29.webp"
+        },
+        {
+          "number": 30,
+          "title": "dependent",
+          "words": [
+            "dependent"
+          ],
+          "preview": "previews/30.webp"
+        },
+        {
+          "number": 31,
+          "title": "从求婚到蜜月",
+          "words": [
+            "propose",
+            "engagement",
+            "marry",
+            "wedding",
+            "honeymoon"
+          ],
+          "preview": "previews/31.webp"
+        },
+        {
+          "number": 32,
+          "title": "分居与离婚",
+          "words": [
+            "separate",
+            "divorce"
+          ],
+          "preview": "previews/32.webp"
+        },
+        {
+          "number": 33,
+          "title": "一个与唯一",
+          "words": [
+            "single",
+            "sole"
+          ],
+          "preview": "previews/33.webp"
+        },
+        {
+          "number": 34,
+          "title": "各自、每个与个人",
+          "words": [
+            "respective",
+            "each",
+            "individual"
+          ],
+          "preview": "previews/34.webp"
+        },
+        {
+          "number": 35,
+          "title": "通勤者、社区与成员",
+          "words": [
+            "commuter",
+            "neighbourhood",
+            "member"
+          ],
+          "preview": "previews/35.webp"
+        },
+        {
+          "number": 36,
+          "title": "老板、经理与副手",
+          "words": [
+            "boss",
+            "manager",
+            "deputy"
+          ],
+          "preview": "previews/36.webp"
+        },
+        {
+          "number": 37,
+          "title": "主管与下属",
+          "words": [
+            "supervisor",
+            "subordinate"
+          ],
+          "preview": "previews/37.webp"
+        },
+        {
+          "number": 38,
+          "title": "伙伴、朋友与同事",
+          "words": [
+            "partner",
+            "mate",
+            "colleague"
+          ],
+          "preview": "previews/38.webp"
+        },
+        {
+          "number": 39,
+          "title": "comrade",
+          "words": [
+            "comrade"
+          ],
+          "preview": "previews/39.webp"
+        },
+        {
+          "number": 40,
+          "title": "相识的人与陌生人",
+          "words": [
+            "acquaintance",
+            "stranger"
+          ],
+          "preview": "previews/40.webp"
+        },
+        {
+          "number": 41,
+          "title": "友谊、喜爱与亲密",
+          "words": [
+            "friendship",
+            "affection",
+            "intimate"
+          ],
+          "preview": "previews/41.webp"
+        },
+        {
+          "number": 42,
+          "title": "学徒、专家与顾问",
+          "words": [
+            "apprentice",
+            "specialist",
+            "consultant"
+          ],
+          "preview": "previews/42.webp"
+        },
+        {
+          "number": 43,
+          "title": "银幕角色与电影工作者",
+          "words": [
+            "hero",
+            "heroine",
+            "actress",
+            "director"
+          ],
+          "preview": "previews/43.webp"
+        },
+        {
+          "number": 44,
+          "title": "chancellor",
+          "words": [
+            "chancellor"
+          ],
+          "preview": "previews/44.webp"
+        },
+        {
+          "number": 45,
+          "title": "commander",
+          "words": [
+            "commander"
+          ],
+          "preview": "previews/45.webp"
+        },
+        {
+          "number": 46,
+          "title": "支持者、代表与议事组织",
+          "words": [
+            "proponent",
+            "committee",
+            "council",
+            "delegate"
+          ],
+          "preview": "previews/46.webp"
+        },
+        {
+          "number": 47,
+          "title": "兽医场景中的人物与记录",
+          "words": [
+            "veterinary",
+            "nurse",
+            "sex",
+            "female"
+          ],
+          "preview": "previews/47.webp"
+        },
+        {
+          "number": 48,
+          "title": "counsellor",
+          "words": [
+            "counsellor"
+          ],
+          "preview": "previews/48.webp"
+        },
+        {
+          "number": 49,
+          "title": "律师称谓看地区语境",
+          "words": [
+            "solicitor",
+            "attorney"
+          ],
+          "preview": "previews/49.webp"
+        },
+        {
+          "number": 50,
+          "title": "umpire",
+          "words": [
+            "umpire"
+          ],
+          "preview": "previews/50.webp"
+        },
+        {
+          "number": 51,
+          "title": "社区里的职业",
+          "words": [
+            "fireman",
+            "gardener",
+            "fisherman",
+            "butcher"
+          ],
+          "preview": "previews/51.webp"
+        },
+        {
+          "number": 52,
+          "title": "理发师与一次理发",
+          "words": [
+            "barber",
+            "haircut"
+          ],
+          "preview": "previews/52.webp"
+        },
+        {
+          "number": 53,
+          "title": "groom",
+          "words": [
+            "groom"
+          ],
+          "preview": "previews/53.webp"
+        },
+        {
+          "number": 54,
+          "title": "toil",
+          "words": [
+            "toil"
+          ],
+          "preview": "previews/54.webp"
+        },
+        {
+          "number": 55,
+          "title": "hostage",
+          "words": [
+            "hostage"
+          ],
+          "preview": "previews/55.webp"
+        },
+        {
+          "number": 56,
+          "title": "beggar",
+          "words": [
+            "beggar"
+          ],
+          "preview": "previews/56.webp"
+        },
+        {
+          "number": 57,
+          "title": "slave",
+          "words": [
+            "slave"
+          ],
+          "preview": "previews/57.webp"
+        },
+        {
+          "number": 58,
+          "title": "coward",
+          "words": [
+            "coward"
+          ],
+          "preview": "previews/58.webp"
+        }
+      ]
     }
   ],
-  "total_cards": 910,
-  "chapter_coverage_items": 2817,
-  "counting_note": "2,817 为各章词头覆盖项相加，跨章不去重。第 1–18 章均已完成。"
+  "total_cards": 968,
+  "chapter_coverage_items": 2938,
+  "counting_note": "2,938 为各章词头覆盖项相加，跨章不去重。第 1–19 章均已完成。"
 }

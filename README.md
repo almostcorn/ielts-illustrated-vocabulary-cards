@@ -2,7 +2,7 @@
 
 用画面理解词义，用例句走进语境，再用练习把词汇说出来。
 
-**910 张插画学习卡 · 18 个完整章节 · 持续更新**
+**968 张插画学习卡 · 19 个完整章节 · 持续更新**
 
 [按章节开始学习](#章节目录) · [下载 PDF 和高清原图](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases) · [查看制作原则](DESIGN.md)
 
@@ -40,12 +40,13 @@
 | 16 | 社会经济 | 77 | 171 | [打开章节](chapters/ch16-社会经济/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.11.24-ch16/ch16-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.11.24-ch16/ch16-study-pack.zip) |
 | 17 | 法律法规 | 57 | 117 | [打开章节](chapters/ch17-法律法规/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch17/ch17-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch17/ch17-study-pack.zip) |
 | 18 | 沙场争锋 | 89 | 213 | [打开章节](chapters/ch18-沙场争锋/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch18/ch18-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.02-ch18/ch18-study-pack.zip) |
+| 19 | 社会角色 | 58 | 121 | [打开章节](chapters/ch19-社会角色/README.md) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.03-ch19/ch19-learning-cards.pdf) | [下载](https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.03-ch19/ch19-study-pack.zip) |
 
-全书共 22 章。第 1–18 章已完成，第 19–22 章共 4 章待制作。章内词头合计 2,817 项，跨章出现的同一个词分别计入各章。
+全书共 22 章。第 1–19 章已完成，第 20–22 章共 3 章待制作。章内词头合计 2,938 项，跨章出现的同一个词分别计入各章。
 
 ## 文件说明
 
-- `chapters/`：910张在线预览，以及学习文稿、练习、独立答案、词头覆盖表和可编辑内容。
+- `chapters/`：968张在线预览，以及学习文稿、练习、独立答案、词头覆盖表和可编辑内容。
 - `catalog.json`：章节与卡片索引，便于检索或继续制作。
 - [Releases](https://github.com/Eva-Lau/ielts-illustrated-vocabulary-cards/releases)：每章合订PDF与含高清PNG的完整学习包；预览图做了网页压缩，高清原图保持发布版本。
 
@@ -57,7 +58,7 @@
 
 公开仓库用于分享与学习，目前未另行授予统一的开源内容许可；转载、再发布或商业使用请先联系维护者。
 
-维护者：[Evelyn](https://github.com/Eva-Lau) · 更新于2026-12-02
+维护者：[Evelyn](https://github.com/Eva-Lau) · 更新于2026-12-03
 
 ## 章节文件夹命名
 

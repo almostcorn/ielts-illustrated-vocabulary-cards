@@ -1,0 +1,3700 @@
+[
+  {
+    "id": "01",
+    "page": 1,
+    "title": "开创与接续",
+    "kind": "contrast",
+    "targets": [
+      "pioneer",
+      "successor"
+    ],
+    "labels": [
+      {
+        "word": "pioneer",
+        "pos": "n.",
+        "zh": "开创者"
+      },
+      {
+        "word": "successor",
+        "pos": "n.",
+        "zh": "接任者"
+      }
+    ],
+    "sources": [
+      {
+        "word": "pioneer",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "successor",
+        "physical_page": 253,
+        "printed_page": 242
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 01\n词义辨析 | 社会角色\n开创与接续\npioneer  n.  开创者\nsuccessor  n.  接任者\n放进句子里\nThe pioneer built the project, and her successor continued it.\n这位开创者建立了项目，她的接任者继续推进。\n用法提醒\npioneer 强调开创；successor 强调接任。\n雅思应用\n口语 Part 2 | 介绍有影响的人\n轮到你了\n用 successor 写一句接任后的行动。\n第19章 社会角色 · 原创例句与练习 · 非真题\n我来开办这座社区图书馆，让阅读走进更多人的生活。\n现在我把图书馆的钥匙和项目交给你，希望你继续把它做得更好。\n我会接过这份工作，继续推进这个项目，让它服务更多社区居民。",
+    "example_en": "The pioneer built the project, and her successor continued it.",
+    "example_zh": "这位开创者建立了项目，她的接任者继续推进。",
+    "examples": [
+      {
+        "en": "The pioneer built the project, and her successor continued it.",
+        "zh": "这位开创者建立了项目，她的接任者继续推进。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "pioneer 强调开创；successor 强调接任。",
+    "scene": "Fictional community library in two connected time scenes. First a woman opens an empty library, later she hands its keys and ongoing project to a new leader. pioneer points to founder in first event, successor to later person continuing her work. Do not imply these are opposites.",
+    "palette": "开创时的晨金、接续时的书页绿。",
+    "ielts": "口语 Part 2 | 介绍有影响的人",
+    "practice": "用 successor 写一句接任后的行动。",
+    "answer": "Her successor expanded the library.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/pioneer",
+      "https://dictionary.cambridge.org/dictionary/english/successor"
+    ],
+    "image": "previews/01.webp"
+  },
+  {
+    "id": "02",
+    "page": 2,
+    "title": "预言与传报",
+    "kind": "contrast",
+    "targets": [
+      "prophet",
+      "herald"
+    ],
+    "labels": [
+      {
+        "word": "prophet",
+        "pos": "n.",
+        "zh": "预言者"
+      },
+      {
+        "word": "herald",
+        "pos": "n.",
+        "zh": "传令官"
+      }
+    ],
+    "sources": [
+      {
+        "word": "prophet",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "herald",
+        "physical_page": 253,
+        "printed_page": 242
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 02\n词义辨析 | 社会角色\n预言与传报\nprophet  n.  预言者\nherald  n.  传令官\n放进句子里\nThe novel introduces a prophet and a royal herald.\n小说介绍了一位预言者和一位王室传令官。\n用法提醒\nherald 也可指预兆，或作动词表示预示。\n雅思应用\n阅读 | 根据叙事判断人物职责\n轮到你了\n用 prophet 介绍一个虚构角色。\n第19章 社会角色 · 原创例句与练习 · 非真题\n我预见：未来的城市将更加繁荣。\n我奉王室之命宣布：我们已收到前方的最新消息！",
+    "example_en": "The novel introduces a prophet and a royal herald.",
+    "example_zh": "小说介绍了一位预言者和一位王室传令官。",
+    "examples": [
+      {
+        "en": "The novel introduces a prophet and a royal herald.",
+        "zh": "小说介绍了一位预言者和一位王室传令官。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "herald 也可指预兆，或作动词表示预示。",
+    "scene": "An open fictional fantasy storybook becomes two rich scenes: a prophet imagines a future city in a translucent vision; a royal herald announces already received news to a town. Neither is a real religious figure. Leaders precisely separate prediction from announcing.",
+    "palette": "未来幻象靛紫、传报城镇铜金。",
+    "ielts": "阅读 | 根据叙事判断人物职责",
+    "practice": "用 prophet 介绍一个虚构角色。",
+    "answer": "The prophet appears at the start of the story.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/prophet",
+      "https://dictionary.cambridge.org/dictionary/english/herald"
+    ],
+    "image": "previews/02.webp"
+  },
+  {
+    "id": "03",
+    "page": 3,
+    "title": "heir",
+    "kind": "word",
+    "targets": [
+      "heir"
+    ],
+    "labels": [
+      {
+        "word": "heir",
+        "pos": "n.",
+        "zh": "继承人"
+      }
+    ],
+    "sources": [
+      {
+        "word": "heir",
+        "physical_page": 253,
+        "printed_page": 242
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 03\n单词精讲 | 社会角色\nheir\n/eə/  n.\n继承人\n将继承财产、头衔等的人。\n放进句子里\nThe novel follows an heir who returns to the family home.\n小说讲述了一位继承人回到家族老宅的故事。\n常用搭配\nan heir to a fortune  一笔财产的继承人\nan only heir  唯一继承人\nthe heir to a title  爵位继承人\n用法提醒\nheir to 后接将继承的财产、头衔等。\n雅思应用\n阅读 | 理解小说人物关系\n轮到你了\n用 heir to 写一句虚构人物介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题\nInheritance Letter",
+    "example_en": "The novel follows an heir who returns to the family home.",
+    "example_zh": "小说讲述了一位继承人回到家族老宅的故事。",
+    "examples": [
+      {
+        "en": "The novel follows an heir who returns to the family home.",
+        "zh": "小说讲述了一位继承人回到家族老宅的故事。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "an heir to a fortune",
+        "一笔财产的继承人"
+      ],
+      [
+        "an only heir",
+        "唯一继承人"
+      ],
+      [
+        "the heir to a title",
+        "爵位继承人"
+      ]
+    ],
+    "notes": "heir to 后接将继承的财产、头衔等。",
+    "scene": "Fictional novel scene: adult heir returns to an ancestral house, receives an old house key beside a family archive and a clearly fictional inheritance letter. Architectural house and archive make inheritance concrete, not automatic real-world legal rules.",
+    "palette": "老宅赭金、家族档案深棕。",
+    "ielts": "阅读 | 理解小说人物关系",
+    "practice": "用 heir to 写一句虚构人物介绍。",
+    "answer": "She is the heir to a large estate.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/heir"
+    ],
+    "ipa": "/eə/",
+    "definition": "将继承财产、头衔等的人。",
+    "image": "previews/03.webp"
+  },
+  {
+    "id": "04",
+    "page": 4,
+    "title": "surname",
+    "kind": "word",
+    "targets": [
+      "surname"
+    ],
+    "labels": [
+      {
+        "word": "surname",
+        "pos": "n.",
+        "zh": "姓"
+      }
+    ],
+    "sources": [
+      {
+        "word": "surname",
+        "physical_page": 253,
+        "printed_page": 242
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 04\n单词精讲 | 社会角色\nsurname\n/'sɜ:neɪm/  n.\n姓\n姓名中表示家族的部分，也叫 family name。\n放进句子里\nThe surname on the form is Chen.\n表格上的姓是 Chen。\n常用搭配\na family surname  家族姓氏\na common surname  常见的姓\nspell your surname  拼写你的姓\n用法提醒\nsurname 也叫 family name；姓名顺序因语境而异。\n雅思应用\n听力 | 填写个人信息表\n轮到你了\n用 surname 写一句确认表格信息的话。\n第19章 社会角色 · 原创例句与练习 · 非真题\nGiven name: Lin\nSurname: Chen",
+    "example_en": "The surname on the form is Chen.",
+    "example_zh": "表格上的姓是 Chen。",
+    "examples": [
+      {
+        "en": "The surname on the form is Chen.",
+        "zh": "表格上的姓是 Chen。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a family surname",
+        "家族姓氏"
+      ],
+      [
+        "a common surname",
+        "常见的姓"
+      ],
+      [
+        "spell your surname",
+        "拼写你的姓"
+      ]
+    ],
+    "notes": "surname 也叫 family name；姓名顺序因语境而异。",
+    "scene": "A library registration desk: fictional adult Lin Chen checks an enlarged form with only the necessary labels Given name: Lin and Surname: Chen. Family album beside form connects Chen family surname across people. Do not prescribe universal name order.",
+    "palette": "登记纸米白、档案墨蓝。",
+    "ielts": "听力 | 填写个人信息表",
+    "practice": "用 surname 写一句确认表格信息的话。",
+    "answer": "Please check the surname on the form.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/surname"
+    ],
+    "ipa": "/ˈsɜː.neɪm/",
+    "definition": "姓名中表示家族的部分，也叫 family name。",
+    "image": "previews/04.webp"
+  },
+  {
+    "id": "05",
+    "page": 5,
+    "title": "gender",
+    "kind": "word",
+    "targets": [
+      "gender"
+    ],
+    "labels": [
+      {
+        "word": "gender",
+        "pos": "n.",
+        "zh": "性别；社会性别"
+      }
+    ],
+    "sources": [
+      {
+        "word": "gender",
+        "physical_page": 253,
+        "printed_page": 242
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 05\n单词精讲 | 社会角色\ngender\n/'dʒen.də/  n.\n性别；社会性别\n具体含义随语境而异，也可涉及性别身份。\n放进句子里\nThe survey asks participants to describe their gender.\n调查请参与者描述自己的性别。\n常用搭配\ngender identity  性别身份\ngender equality  性别平等\na question about gender  关于性别的问题\n用法提醒\ngender 与 sex 的侧重点依语境而异，不宜只靠外貌判断。\n雅思应用\n阅读 | 理解社会调查中的词义。\n轮到你了\n用 gender 写一句调查内容说明。\n第19章 社会角色 · 原创例句与练习 · 非真题\nSurvey\nGender:\nYour description (optional):",
+    "example_en": "The survey asks participants to describe their gender.",
+    "example_zh": "调查请参与者描述自己的性别。",
+    "examples": [
+      {
+        "en": "The survey asks participants to describe their gender.",
+        "zh": "调查请参与者描述自己的性别。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "gender identity",
+        "性别身份"
+      ],
+      [
+        "gender equality",
+        "性别平等"
+      ],
+      [
+        "a question about gender",
+        "关于性别的问题"
+      ]
+    ],
+    "notes": "gender 与 sex 的侧重点依语境而异，不宜只靠外貌判断。",
+    "scene": "Fictional adults independently fill in a survey at a community research table. Main focus is a self-completed profile field Gender and an open blank response area, with many varied adults choosing their own descriptions. No binary colour coding, no identity inferred from faces, clothing or jobs.",
+    "palette": "调查表清墨、开放交流暖橙。",
+    "ielts": "阅读 | 理解社会调查中的词义",
+    "practice": "用 gender 写一句调查内容说明。",
+    "answer": "The form includes a question about gender.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/gender"
+    ],
+    "ipa": "/ˈdʒen.də/",
+    "definition": "具体含义随语境而异，也可涉及性别身份。",
+    "image": "previews/05.webp"
+  },
+  {
+    "id": "06",
+    "page": 6,
+    "title": "一家三代与亲属",
+    "kind": "scene",
+    "targets": [
+      "generation",
+      "grandfather",
+      "relative",
+      "kin"
+    ],
+    "labels": [
+      {
+        "word": "generation",
+        "pos": "n.",
+        "zh": "一代人"
+      },
+      {
+        "word": "grandfather",
+        "pos": "n.",
+        "zh": "祖父；外祖父"
+      },
+      {
+        "word": "relative",
+        "pos": "n.",
+        "zh": "亲属"
+      },
+      {
+        "word": "kin",
+        "pos": "n.",
+        "zh": "家属；亲属（统称）"
+      }
+    ],
+    "sources": [
+      {
+        "word": "generation",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "grandfather",
+        "physical_page": 254,
+        "printed_page": 243
+      },
+      {
+        "word": "relative",
+        "physical_page": 255,
+        "printed_page": 244
+      },
+      {
+        "word": "kin",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 06\n场景词群 | 社会角色\n一家三代与亲属\ngeneration  n.  一代人\ngrandfather  n.  祖父；外祖父\nrelative  n.  亲属\nkin  n.  家属；亲属（统称）\nThree generations of her kin gathered at her grandfather's home.\n她的三代亲属聚在祖父家。\n用法提醒\nkin 统称亲属；relative 可指一位亲属。\n雅思应用\n口语 Part 2 | 描述一次家庭聚会\n轮到你了\n用 three generations 写一句家庭聚会。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "Three generations of her kin gathered at her grandfather's home.",
+    "example_zh": "她的三代亲属聚在祖父家。",
+    "examples": [
+      {
+        "en": "Three generations of her kin gathered at her grandfather's home.",
+        "zh": "她的三代亲属聚在祖父家。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "kin 统称亲属；relative 可指一位亲属。",
+    "scene": "Warm fictional family album becomes a large garden gathering. Three clearly connected generational tiers, an older grandfather with child and grandchild; generation brackets one age tier, grandfather points to stated grandfather, relative points to one adult cousin, kin brackets the family group. Roles established by album connections, not looks alone.",
+    "palette": "家庭相册蜂蜜金、庭院叶绿。",
+    "ielts": "口语 Part 2 | 描述一次家庭聚会",
+    "practice": "用 three generations 写一句家庭聚会。",
+    "answer": "Three generations gathered for dinner.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/generation",
+      "https://dictionary.cambridge.org/dictionary/english/grandfather",
+      "https://dictionary.cambridge.org/dictionary/english/relative",
+      "https://dictionary.cambridge.org/dictionary/english/kin"
+    ],
+    "image": "previews/06.webp"
+  },
+  {
+    "id": "07",
+    "page": 7,
+    "title": "兄弟姐妹与堂表亲",
+    "kind": "contrast",
+    "targets": [
+      "sibling",
+      "cousin"
+    ],
+    "labels": [
+      {
+        "word": "sibling",
+        "pos": "n.",
+        "zh": "兄弟姐妹"
+      },
+      {
+        "word": "cousin",
+        "pos": "n.",
+        "zh": "堂亲；表亲"
+      }
+    ],
+    "sources": [
+      {
+        "word": "sibling",
+        "physical_page": 254,
+        "printed_page": 243
+      },
+      {
+        "word": "cousin",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 07\n词义辨析 | 社会角色\n兄弟姐妹与堂表亲\nsibling  n.  兄弟姐妹\ncousin  n.  堂亲；表亲\n放进句子里\nMei is Lin's sibling, and Tao is his cousin.\nMei 是 Lin 的姐妹，Tao 是他的表亲。\n用法提醒\nsibling 指兄弟姐妹；cousin 指堂亲或表亲。\n雅思应用\n听力 | 根据家谱判断亲属关系\n轮到你了\n补全：Mei and Lin share the same parents. Mei is his ____.\n第19章 社会角色 · 原创例句与练习 · 非真题\nLin 和 Mei 的父母（共同的父母）\nLin 母亲的姐姐（阿姨）\nLin（我）\nMei（我的姐妹）\nTao（我的表亲）\n兄弟姐妹\n堂表亲\n以 Lin 为参照",
+    "example_en": "Mei is Lin's sibling, and Tao is his cousin.",
+    "example_zh": "Mei 是 Lin 的姐妹，Tao 是他的表亲。",
+    "examples": [
+      {
+        "en": "Mei is Lin's sibling, and Tao is his cousin.",
+        "zh": "Mei 是 Lin 的姐妹，Tao 是他的表亲。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "sibling 指兄弟姐妹；cousin 指堂亲或表亲。",
+    "scene": "A coherent fictional family tree with illustrated people. Perspective adult Lin. Lin and Mei share the same two parents. Tao is child of Lin mother's sister. Clear parent lines, no romantic couple ambiguity. Print extra context exactly 以 Lin 为参照; use names Lin Mei Tao only. sibling leader to Mei; cousin leader to Tao.",
+    "palette": "共享父母的暖绿、旁系关系的湖蓝。",
+    "ielts": "听力 | 根据家谱判断亲属关系",
+    "practice": "补全：Mei and Lin share the same parents. Mei is his ____.",
+    "answer": "sibling",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/sibling",
+      "https://dictionary.cambridge.org/dictionary/english/cousin"
+    ],
+    "image": "previews/07.webp"
+  },
+  {
+    "id": "08",
+    "page": 8,
+    "title": "侄辈关系看参照人",
+    "kind": "contrast",
+    "targets": [
+      "nephew",
+      "niece"
+    ],
+    "labels": [
+      {
+        "word": "nephew",
+        "pos": "n.",
+        "zh": "侄子；外甥"
+      },
+      {
+        "word": "niece",
+        "pos": "n.",
+        "zh": "侄女；外甥女"
+      }
+    ],
+    "sources": [
+      {
+        "word": "nephew",
+        "physical_page": 254,
+        "printed_page": 243
+      },
+      {
+        "word": "niece",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 08\n词义辨析 | 社会角色\n侄辈关系看参照人\nnephew  n.  侄子；外甥\nniece  n.  侄女；外甥女\n放进句子里\nLin visits his nephew and niece at the weekend.\nLin 周末去探望他的外甥和外甥女。\n用法提醒\n同一英文词可对应中文父系或母系的不同称呼。\n雅思应用\n听力 | 理解家庭关系介绍\n轮到你了\n姐姐的女儿，对 Lin 来说是 nephew 还是 niece？\n第19章 社会角色 · 原创例句与练习 · 非真题\nLin（参照人）\n姐姐（Lin 的姐姐）",
+    "example_en": "Lin visits his nephew and niece at the weekend.",
+    "example_zh": "Lin 周末去探望他的外甥和外甥女。",
+    "examples": [
+      {
+        "en": "Lin visits his nephew and niece at the weekend.",
+        "zh": "Lin 周末去探望他的外甥和外甥女。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "同一英文词可对应中文父系或母系的不同称呼。",
+    "scene": "Family album diagram perspective adult Lin. Lin and his older sister connected as siblings; below sister her son and daughter. Print context 以 Lin 为参照：姐姐的儿女. nephew leader to sister's son, niece to sister's daughter. Context explicit, no label on Lin's own children.",
+    "palette": "姐姐家庭杏橙、关系线深蓝。",
+    "ielts": "听力 | 理解家庭关系介绍",
+    "practice": "姐姐的女儿，对 Lin 来说是 nephew 还是 niece？",
+    "answer": "niece",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/nephew",
+      "https://dictionary.cambridge.org/dictionary/english/niece"
+    ],
+    "image": "previews/08.webp"
+  },
+  {
+    "id": "09",
+    "page": 9,
+    "title": "father-in-law",
+    "kind": "word",
+    "targets": [
+      "father-in-law"
+    ],
+    "labels": [
+      {
+        "word": "father-in-law",
+        "pos": "n.",
+        "zh": "岳父；公公"
+      }
+    ],
+    "sources": [
+      {
+        "word": "father-in-law",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 09\n单词精讲 | 社会角色\nfather-in-law\n/'fɑ:ðər.ɪn.lɔ:/  n.\n岳父；公公\n配偶的父亲。\n放进句子里\nLin invited his father-in-law to dinner.\nLin 邀请岳父共进晚餐。\n常用搭配\nmy father-in-law  我的岳父／公公\nmeet her father-in-law  见她的公公\nhis father-in-law's home  他岳父的家\n用法提醒\n指配偶的父亲；中文称呼要看参照人。\n雅思应用\n口语 | 清楚介绍家庭成员\n轮到你了\n用 father-in-law 写一句家庭邀请。\n第19章 社会角色 · 原创例句与练习 · 非真题\n以 Lin 为参照\nMei 的父亲（岳父）\nLin（丈夫）\nMei（妻子）",
+    "example_en": "Lin invited his father-in-law to dinner.",
+    "example_zh": "Lin 邀请岳父共进晚餐。",
+    "examples": [
+      {
+        "en": "Lin invited his father-in-law to dinner.",
+        "zh": "Lin 邀请岳父共进晚餐。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "my father-in-law",
+        "我的岳父／公公"
+      ],
+      [
+        "meet her father-in-law",
+        "见她的公公"
+      ],
+      [
+        "his father-in-law's home",
+        "他岳父的家"
+      ]
+    ],
+    "notes": "指配偶的父亲；中文称呼要看参照人。",
+    "scene": "Coherent fictional family meal: perspective Lin, his wife Mei beside him, Mei's father above on a clear small family diagram continuing into dinner scene. Print necessary context 以 Lin 为参照 and names Lin Mei only. Main relationship conveyed by Mei connecting her father to her spouse Lin.",
+    "palette": "家庭餐桌暖陶、亲属线靛蓝。",
+    "ielts": "口语 | 清楚介绍家庭成员",
+    "practice": "用 father-in-law 写一句家庭邀请。",
+    "answer": "I invited my father-in-law to dinner.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/father-in-law"
+    ],
+    "ipa": "/ˈfɑː.ðər.ɪn.lɔː/",
+    "definition": "配偶的父亲。",
+    "image": "previews/09.webp"
+  },
+  {
+    "id": "10",
+    "page": 10,
+    "title": "伴侣与亲密表达",
+    "kind": "scene",
+    "targets": [
+      "couple",
+      "spouse",
+      "husband",
+      "kiss"
+    ],
+    "labels": [
+      {
+        "word": "couple",
+        "pos": "n.",
+        "zh": "一对伴侣"
+      },
+      {
+        "word": "spouse",
+        "pos": "n.",
+        "zh": "配偶"
+      },
+      {
+        "word": "husband",
+        "pos": "n.",
+        "zh": "丈夫"
+      },
+      {
+        "word": "kiss",
+        "pos": "v.",
+        "zh": "亲吻"
+      }
+    ],
+    "sources": [
+      {
+        "word": "couple",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "spouse",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "husband",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "kiss",
+        "physical_page": 258,
+        "printed_page": 247
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 10\n场景词群 | 社会角色\n伴侣与亲密表达\ncouple  n.  一对伴侣\nspouse  n.  配偶\nhusband  n.  丈夫\nkiss  v.  亲吻\n放进句子里\nShe kissed her husband as the couple posed for a photograph.\n这对伴侣拍照时，她亲吻了丈夫。\n用法提醒\nspouse 指配偶；couple 指一对，也可表示两个。\n雅思应用\n口语 Part 2 | 描述一张照片\n轮到你了\n用 couple 写一句照片描述。\n第19章 社会角色 · 原创例句与练习 · 非真题\n我们结婚已经三年了，一直很幸福。",
+    "example_en": "She kissed her husband as the couple posed for a photograph.",
+    "example_zh": "这对伴侣拍照时，她亲吻了丈夫。",
+    "examples": [
+      {
+        "en": "She kissed her husband as the couple posed for a photograph.",
+        "zh": "这对伴侣拍照时，她亲吻了丈夫。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "spouse 指配偶；couple 指一对，也可表示两个。",
+    "scene": "Fictional explicitly married adult couple in a sunny park. Wife kisses husband on cheek. couple bracket surrounds both adults; spouse tag points to one relative to other with clear marriage album cue; husband points to man; kiss points to gentle cheek kiss action. Nonsexual affectionate everyday scene.",
+    "palette": "公园桃金、合照湖绿。",
+    "ielts": "口语 Part 2 | 描述一张照片",
+    "practice": "用 couple 写一句照片描述。",
+    "answer": "The couple are smiling in the park.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/couple",
+      "https://dictionary.cambridge.org/dictionary/english/spouse",
+      "https://dictionary.cambridge.org/dictionary/english/husband",
+      "https://dictionary.cambridge.org/dictionary/english/kiss"
+    ],
+    "image": "previews/10.webp"
+  },
+  {
+    "id": "11",
+    "page": 11,
+    "title": "gay",
+    "kind": "word",
+    "targets": [
+      "gay"
+    ],
+    "labels": [
+      {
+        "word": "gay",
+        "pos": "adj.",
+        "zh": "同性恋的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "gay",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 11\n单词精讲 | 社会角色\ngay\n/ɡeɪ/  adj.\n同性恋的\n现代常用义为同性恋的，依具体语境理解。\n放进句子里\nHis novel tells the story of a gay couple.\n他的小说讲述了一对同性恋伴侣的故事。\n常用搭配\na gay couple  一对同性恋伴侣\na gay character  一个同性恋角色\ngay rights  同性恋者的权利\n用法提醒\n旧文中 gay 可有快乐的之义；现代常用义不同。\n雅思应用\n口语 | 介绍小说或电影中的人物\n轮到你了\n用 gay couple 写一句虚构小说介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "His novel tells the story of a gay couple.",
+    "example_zh": "他的小说讲述了一对同性恋伴侣的故事。",
+    "examples": [
+      {
+        "en": "His novel tells the story of a gay couple.",
+        "zh": "他的小说讲述了一对同性恋伴侣的故事。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a gay couple",
+        "一对同性恋伴侣"
+      ],
+      [
+        "a gay character",
+        "一个同性恋角色"
+      ],
+      [
+        "gay rights",
+        "同性恋者的权利"
+      ]
+    ],
+    "notes": "旧文中 gay 可有快乐的之义；现代常用义不同。",
+    "scene": "A clearly fictional novel opens into a tender everyday scene of two adult men who are explicitly the gay couple of the story, holding hands while buying books at a public fair. A book and story framing make this a fictional identity, not an inference about real people. No stereotyped costumes, no sexual activity.",
+    "palette": "书市明黄、日常生活暖蓝。",
+    "ielts": "口语 | 介绍小说或电影中的人物",
+    "practice": "用 gay couple 写一句虚构小说介绍。",
+    "answer": "The novel follows a gay couple in a small town.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/gay"
+    ],
+    "ipa": "/ɡeɪ/",
+    "definition": "现代常用义为同性恋的，依具体语境理解。",
+    "image": "previews/11.webp"
+  },
+  {
+    "id": "12",
+    "page": 12,
+    "title": "从婴儿到青少年",
+    "kind": "scene",
+    "targets": [
+      "infant",
+      "youngster",
+      "teenager"
+    ],
+    "labels": [
+      {
+        "word": "infant",
+        "pos": "n.",
+        "zh": "婴儿"
+      },
+      {
+        "word": "youngster",
+        "pos": "n.",
+        "zh": "年轻人；孩子"
+      },
+      {
+        "word": "teenager",
+        "pos": "n.",
+        "zh": "青少年"
+      }
+    ],
+    "sources": [
+      {
+        "word": "infant",
+        "physical_page": 254,
+        "printed_page": 243
+      },
+      {
+        "word": "youngster",
+        "physical_page": 255,
+        "printed_page": 244
+      },
+      {
+        "word": "teenager",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 12\n场景词群 | 社会角色\n从婴儿到青少年\ninfant  n.  婴儿\nyoungster  n.  年轻人；孩子\nteenager  n.  青少年\n放进句子里\nThe teenager helped a youngster while an adult cared for an infant.\n青少年帮助一个孩子，同时一位成人照看婴儿。\n用法提醒\nteenager 通常指13至19岁的人；youngster 范围更宽。\n雅思应用\n阅读 | 区分年龄阶段用词\n轮到你了\n15岁的角色最适合用本卡哪个词称呼？\n第19章 社会角色 · 原创例句与练习 · 非真题\n我来帮你，这里可以这样涂，会更好看！\n志愿者 15岁",
+    "example_en": "The teenager helped a youngster while an adult cared for an infant.",
+    "example_zh": "青少年帮助一个孩子，同时一位成人照看婴儿。",
+    "examples": [
+      {
+        "en": "The teenager helped a youngster while an adult cared for an infant.",
+        "zh": "青少年帮助一个孩子，同时一位成人照看婴儿。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "teenager 通常指13至19岁的人；youngster 范围更宽。",
+    "scene": "Community festival: adult carefully holds an infant, a school-age youngster paints, fictional 15-year-old teenager helps the youngster. teenager is defined by small 15岁 context on character's story badge, not guessed appearance. Leaders identify different stages; no rigid age boundary for infant.",
+    "palette": "成长明橙、活动草绿。",
+    "ielts": "阅读 | 区分年龄阶段用词",
+    "practice": "15岁的角色最适合用本卡哪个词称呼？",
+    "answer": "teenager",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/infant",
+      "https://dictionary.cambridge.org/dictionary/english/youngster",
+      "https://dictionary.cambridge.org/dictionary/english/teenager"
+    ],
+    "image": "previews/12.webp"
+  },
+  {
+    "id": "13",
+    "page": 13,
+    "title": "adolescence",
+    "kind": "word",
+    "targets": [
+      "adolescence"
+    ],
+    "labels": [
+      {
+        "word": "adolescence",
+        "pos": "n.",
+        "zh": "青春期"
+      }
+    ],
+    "sources": [
+      {
+        "word": "adolescence",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 13\n单词精讲 | 社会角色\nadolescence\n/ˌæd.ə'les.əns/  n.\n青春期\n从儿童逐渐成长为成人的阶段。\n放进句子里\nI became interested in music during adolescence.\n我在青春期开始对音乐感兴趣。\n常用搭配\nduring adolescence  在青春期\nearly adolescence  青春期早期\nthe transition to adolescence  向青春期的过渡\n用法提醒\nadolescence 指阶段；adolescent 可指青少年或作形容词。\n雅思应用\n口语 Part 2 | 描述兴趣的形成\n轮到你了\n用 during adolescence 写一句兴趣变化。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "I became interested in music during adolescence.",
+    "example_zh": "我在青春期开始对音乐感兴趣。",
+    "examples": [
+      {
+        "en": "I became interested in music during adolescence.",
+        "zh": "我在青春期开始对音乐感兴趣。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "during adolescence",
+        "在青春期"
+      ],
+      [
+        "early adolescence",
+        "青春期早期"
+      ],
+      [
+        "the transition to adolescence",
+        "向青春期的过渡"
+      ]
+    ],
+    "notes": "adolescence 指阶段；adolescent 可指青少年或作形容词。",
+    "scene": "A young person's music diary grows through illustrated years: early school sketch, teenage self exploring music and friendships, growing confidence on stage. Main focus on changing interests and identity through a developmental period, no medical anatomy or fixed age boundary.",
+    "palette": "成长日记青蓝、音乐兴趣珊瑚橙。",
+    "ielts": "口语 Part 2 | 描述兴趣的形成",
+    "practice": "用 during adolescence 写一句兴趣变化。",
+    "answer": "I started reading novels during adolescence.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/adolescence"
+    ],
+    "ipa": "/ˌæd.əˈles.əns/",
+    "definition": "从儿童逐渐成长为成人的阶段。",
+    "image": "previews/13.webp"
+  },
+  {
+    "id": "14",
+    "page": 14,
+    "title": "年轻群体与当地人",
+    "kind": "scene",
+    "targets": [
+      "youth",
+      "gang",
+      "folk"
+    ],
+    "labels": [
+      {
+        "word": "youth",
+        "pos": "n.",
+        "zh": "青年（统称）"
+      },
+      {
+        "word": "gang",
+        "pos": "n.",
+        "zh": "一群人"
+      },
+      {
+        "word": "folk",
+        "pos": "n.",
+        "zh": "人们"
+      }
+    ],
+    "sources": [
+      {
+        "word": "youth",
+        "physical_page": 255,
+        "printed_page": 244
+      },
+      {
+        "word": "gang",
+        "physical_page": 255,
+        "printed_page": 244
+      },
+      {
+        "word": "folk",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 14\n场景词群 | 社会角色\n年轻群体与当地人\nyouth  n.  青年（统称）\ngang  n.  一群人\nfolk  n.  人们\n放进句子里\nLocal folk welcomed the youth group and our gang of friends.\n当地人欢迎青年小组和我们这群朋友。\n用法提醒\ngang 不总指犯罪团伙；folk 可表示人们。\n雅思应用\n口语 | 描述社区活动中的人群。\n轮到你了\n用 local folk 写一句社区活动。\n第19章 社会角色 · 原创例句与练习 · 非真题\n青年小组\n我们这群朋友\n当地人\n欢迎你们！一起把社区画得更美！",
+    "example_en": "Local folk welcomed the youth group and our gang of friends.",
+    "example_zh": "当地人欢迎青年小组和我们这群朋友。",
+    "examples": [
+      {
+        "en": "Local folk welcomed the youth group and our gang of friends.",
+        "zh": "当地人欢迎青年小组和我们这群朋友。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "gang 不总指犯罪团伙；folk 可表示人们。",
+    "scene": "Inclusive community mural festival: youth group volunteers, a friendly gang of adult friends carrying paint, local folk of many ages welcome them. Brackets label youth group, gang of friends and wider local folk without criminal coding.",
+    "palette": "社区壁画鲜橙、河岸青绿。",
+    "ielts": "口语 | 描述社区活动中的人群",
+    "practice": "用 local folk 写一句社区活动。",
+    "answer": "Local folk joined the festival.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/youth",
+      "https://dictionary.cambridge.org/dictionary/english/gang",
+      "https://dictionary.cambridge.org/dictionary/english/folk"
+    ],
+    "image": "previews/14.webp"
+  },
+  {
+    "id": "15",
+    "page": 15,
+    "title": "juvenile",
+    "kind": "word",
+    "targets": [
+      "juvenile"
+    ],
+    "labels": [
+      {
+        "word": "juvenile",
+        "pos": "adj.",
+        "zh": "青少年的；幼稚的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "juvenile",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 15\n单词精讲 | 社会角色\njuvenile\n/'dʒu:və.naɪl/  adj.\n青少年的；幼稚的\n可描述青少年相关事物，也可批评行为幼稚。\n放进句子里\nThe library has a collection of juvenile fiction.\n图书馆收藏了一批青少年小说。\n常用搭配\njuvenile fiction  青少年小说\njuvenile literature  青少年文学\njuvenile behaviour  幼稚的行为\n用法提醒\njuvenile 也可表示幼稚的，具体要看搭配。\n雅思应用\n阅读 | 根据名词搭配确定形容词义\n轮到你了\njuvenile fiction 中 juvenile 是幼稚的还是青少年的？\n第19章 社会角色 · 原创例句与练习 · 非真题\nJuvenile Fiction",
+    "example_en": "The library has a collection of juvenile fiction.",
+    "example_zh": "图书馆收藏了一批青少年小说。",
+    "examples": [
+      {
+        "en": "The library has a collection of juvenile fiction.",
+        "zh": "图书馆收藏了一批青少年小说。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "juvenile fiction",
+        "青少年小说"
+      ],
+      [
+        "juvenile literature",
+        "青少年文学"
+      ],
+      [
+        "juvenile behaviour",
+        "幼稚的行为"
+      ]
+    ],
+    "notes": "juvenile 也可表示幼稚的，具体要看搭配。",
+    "scene": "A rich library reading section for young readers with books and interested teenage readers, a clear juvenile fiction shelf context. Tiny secondary vignette shows a fictional older character acting childishly, not young people as criminals.",
+    "palette": "青少年书架亮青、阅读灯暖黄。",
+    "ielts": "阅读 | 根据名词搭配确定形容词义",
+    "practice": "juvenile fiction 中 juvenile 是幼稚的还是青少年的？",
+    "answer": "青少年的。",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/juvenile"
+    ],
+    "ipa": "/ˈdʒuː.və.naɪl/",
+    "definition": "可描述青少年相关事物，也可批评行为幼稚。",
+    "image": "previews/15.webp"
+  },
+  {
+    "id": "16",
+    "page": 16,
+    "title": "twin",
+    "kind": "word",
+    "targets": [
+      "twin"
+    ],
+    "labels": [
+      {
+        "word": "twin",
+        "pos": "n.",
+        "zh": "双胞胎之一"
+      }
+    ],
+    "sources": [
+      {
+        "word": "twin",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 16\n单词精讲 | 社会角色\ntwin\n/twɪn/  n.\n双胞胎之一\n与另一个孩子同胎出生的人之一。\n放进句子里\nThe twins share a birthday but enjoy different hobbies.\n这对双胞胎生日相同，但兴趣不同。\n常用搭配\ntwin sisters  双胞胎姐妹\ntwin brothers  双胞胎兄弟\none of the twins  双胞胎中的一个\n用法提醒\ntwins 指双胞胎；不要求外貌完全一样。\n雅思应用\n口语 | 比较两个人的相同与不同\n轮到你了\n用 twins 和 but 写一句比较。\n第19章 社会角色 · 原创例句与练习 · 非真题\nMay 21\nOur Birth Album",
+    "example_en": "The twins share a birthday but enjoy different hobbies.",
+    "example_zh": "这对双胞胎生日相同，但兴趣不同。",
+    "examples": [
+      {
+        "en": "The twins share a birthday but enjoy different hobbies.",
+        "zh": "这对双胞胎生日相同，但兴趣不同。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "twin sisters",
+        "双胞胎姐妹"
+      ],
+      [
+        "twin brothers",
+        "双胞胎兄弟"
+      ],
+      [
+        "one of the twins",
+        "双胞胎中的一个"
+      ]
+    ],
+    "notes": "twins 指双胞胎；不要求外貌完全一样。",
+    "scene": "Fictional twins with clearly established shared birth album and birthday date, now pursuing different hobbies at the same birthday gathering: one paints, one plays guitar. They need not look identical. Main visual birth connection not matching clothes stereotype.",
+    "palette": "同生日暖金、不同兴趣蓝绿。",
+    "ielts": "口语 | 比较两个人的相同与不同",
+    "practice": "用 twins 和 but 写一句比较。",
+    "answer": "The twins look alike but have different interests.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/twin"
+    ],
+    "ipa": "/twɪn/",
+    "definition": "与另一个孩子同胎出生的人之一。",
+    "image": "previews/16.webp"
+  },
+  {
+    "id": "17",
+    "page": 17,
+    "title": "embryo",
+    "kind": "word",
+    "targets": [
+      "embryo"
+    ],
+    "labels": [
+      {
+        "word": "embryo",
+        "pos": "n.",
+        "zh": "胚胎；萌芽阶段"
+      }
+    ],
+    "sources": [
+      {
+        "word": "embryo",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 17\n单词精讲 | 社会角色\nembryo\n/'em.bri.əʊ/  n.\n胚胎；萌芽阶段\n本义为发育早期的胚胎，也可比喻初步形成的事物。\n放进句子里\nThe community garden project is still in embryo.\n社区花园项目仍处于萌芽阶段。\n常用搭配\nan early embryo  早期胚胎\na plan in embryo  萌芽中的计划\nan idea in embryo  初步形成的想法\n用法提醒\nin embryo 可比喻计划或想法尚未成熟。\n雅思应用\n阅读 | 理解项目发展阶段的比喻\n轮到你了\n用 in embryo 描述一个初步想法。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The community garden project is still in embryo.",
+    "example_zh": "社区花园项目仍处于萌芽阶段。",
+    "examples": [
+      {
+        "en": "The community garden project is still in embryo.",
+        "zh": "社区花园项目仍处于萌芽阶段。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "an early embryo",
+        "早期胚胎"
+      ],
+      [
+        "a plan in embryo",
+        "萌芽中的计划"
+      ],
+      [
+        "an idea in embryo",
+        "初步形成的想法"
+      ]
+    ],
+    "notes": "in embryo 可比喻计划或想法尚未成熟。",
+    "scene": "Community garden idea at an early stage: a tentative pencil plan on paper beside a single sprout, translucent imagined mature garden beyond. This metaphorical scene clearly teaches in embryo, not biology through a plant mislabelled human embryo. No medical diagram.",
+    "palette": "萌芽浅绿、未定稿铅灰。",
+    "ielts": "阅读 | 理解项目发展阶段的比喻",
+    "practice": "用 in embryo 描述一个初步想法。",
+    "answer": "The idea for a reading club is still in embryo.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/embryo"
+    ],
+    "ipa": "/ˈem.bri.əʊ/",
+    "definition": "本义为发育早期的胚胎，也可比喻初步形成的事物。",
+    "image": "previews/17.webp"
+  },
+  {
+    "id": "18",
+    "page": 18,
+    "title": "orphan",
+    "kind": "word",
+    "targets": [
+      "orphan"
+    ],
+    "labels": [
+      {
+        "word": "orphan",
+        "pos": "n.",
+        "zh": "孤儿"
+      }
+    ],
+    "sources": [
+      {
+        "word": "orphan",
+        "physical_page": 254,
+        "printed_page": 243
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 18\n单词精讲 | 社会角色\norphan\n/'ɔ:fən/  n.\n孤儿\n父母已去世的孩子。\n放进句子里\nThe novel follows an orphan who finds a supportive community.\n小说讲述了一个孤儿找到支持自己的社区的故事。\n常用搭配\nbecome an orphan  成为孤儿\na young orphan  年幼的孤儿\ncare for an orphan  照顾孤儿\n用法提醒\n根据语境理解家庭背景，不从外表推断身份。\n雅思应用\n口语 Part 2 | 介绍小说主角\n轮到你了\n用 orphan 介绍一个虚构人物。\n第19章 社会角色 · 原创例句与练习 · 非真题\n父母已去世",
+    "example_en": "The novel follows an orphan who finds a supportive community.",
+    "example_zh": "小说讲述了一个孤儿找到支持自己的社区的故事。",
+    "examples": [
+      {
+        "en": "The novel follows an orphan who finds a supportive community.",
+        "zh": "小说讲述了一个孤儿找到支持自己的社区的故事。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "become an orphan",
+        "成为孤儿"
+      ],
+      [
+        "a young orphan",
+        "年幼的孤儿"
+      ],
+      [
+        "care for an orphan",
+        "照顾孤儿"
+      ]
+    ],
+    "notes": "根据语境理解家庭背景，不从外表推断身份。",
+    "scene": "Respectful fictional novel scene: child protagonist finds support in a community reading room. Story framing explicitly says 父母已去世 in a small memory album caption, without showing death. Do not infer orphan status from sad clothes or poverty. Child has dignity, interests and agency.",
+    "palette": "支持社区暖灯金、书页柔蓝。",
+    "ielts": "口语 Part 2 | 介绍小说主角",
+    "practice": "用 orphan 介绍一个虚构人物。",
+    "answer": "The story follows an orphan who loves reading.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/orphan"
+    ],
+    "ipa": "/ˈɔː.fən/",
+    "definition": "父母已去世的孩子。",
+    "image": "previews/18.webp"
+  },
+  {
+    "id": "19",
+    "page": 19,
+    "title": "widow",
+    "kind": "word",
+    "targets": [
+      "widow"
+    ],
+    "labels": [
+      {
+        "word": "widow",
+        "pos": "n.",
+        "zh": "寡妇；遗孀"
+      }
+    ],
+    "sources": [
+      {
+        "word": "widow",
+        "physical_page": 256,
+        "printed_page": 245
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 19\n单词精讲 | 社会角色\nwidow\n/'wɪd.əʊ/  n.\n寡妇；遗孀\n丈夫去世、尚未再婚的女性。\n放进句子里\nThe memoir describes a widow rebuilding her daily life.\n回忆录描写了一位遗孀重建日常生活。\n常用搭配\nbecome a widow  成为遗孀\na young widow  年轻的遗孀\na war widow  战争遗孀\n用法提醒\nwidower 指妻子去世、尚未再婚的男性。\n雅思应用\n阅读 | 理解回忆录中的家庭背景\n轮到你了\n用 widow 写一句虚构回忆录介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题\n回忆相册\n丈夫已去世",
+    "example_en": "The memoir describes a widow rebuilding her daily life.",
+    "example_zh": "回忆录描写了一位遗孀重建日常生活。",
+    "examples": [
+      {
+        "en": "The memoir describes a widow rebuilding her daily life.",
+        "zh": "回忆录描写了一位遗孀重建日常生活。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "become a widow",
+        "成为遗孀"
+      ],
+      [
+        "a young widow",
+        "年轻的遗孀"
+      ],
+      [
+        "a war widow",
+        "战争遗孀"
+      ]
+    ],
+    "notes": "widower 指妻子去世、尚未再婚的男性。",
+    "scene": "Fictional memoir: adult woman rebuilding a full everyday life through gardening and friends, beside a treasured memory album explicitly captioned 丈夫已去世. Identity is supplied by fictional story, not black clothing or sadness. Respectful dignified composition.",
+    "palette": "回忆相册赭金、新生活叶绿。",
+    "ielts": "阅读 | 理解回忆录中的家庭背景",
+    "practice": "用 widow 写一句虚构回忆录介绍。",
+    "answer": "The memoir follows a widow who opens a bookshop.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/widow"
+    ],
+    "ipa": "/ˈwɪd.əʊ/",
+    "definition": "丈夫去世、尚未再婚的女性。",
+    "image": "previews/19.webp"
+  },
+  {
+    "id": "20",
+    "page": 20,
+    "title": "亲爱的与深爱的",
+    "kind": "contrast",
+    "targets": [
+      "dear",
+      "darling",
+      "beloved"
+    ],
+    "labels": [
+      {
+        "word": "dear",
+        "pos": "adj.",
+        "zh": "亲爱的"
+      },
+      {
+        "word": "darling",
+        "pos": "n.",
+        "zh": "亲爱的人"
+      },
+      {
+        "word": "beloved",
+        "pos": "adj.",
+        "zh": "深爱的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "dear",
+        "physical_page": 255,
+        "printed_page": 244
+      },
+      {
+        "word": "darling",
+        "physical_page": 255,
+        "printed_page": 244
+      },
+      {
+        "word": "beloved",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 20\n词义辨析 | 社会角色\n亲爱的与深爱的\ndear  adj.  亲爱的\ndarling  n.  亲爱的人\nbeloved  adj.  深爱的\n放进句子里\nHe began his letter to his beloved grandmother with Dear Grandma.\n他用 Dear Grandma 开始写给深爱的祖母的信。\n用法提醒\ndear 常用于称呼；darling 可作爱称；beloved 较正式。\n雅思应用\n阅读 | 判断称呼中的语气\n轮到你了\n用 darling 作名词爱称，写一句问候。\n第19章 社会角色 · 原创例句与练习 · 非真题\nDear Grandma,\nDarling.",
+    "example_en": "He began his letter to his beloved grandmother with Dear Grandma.",
+    "example_zh": "他用 Dear Grandma 开始写给深爱的祖母的信。",
+    "examples": [
+      {
+        "en": "He began his letter to his beloved grandmother with Dear Grandma.",
+        "zh": "他用 Dear Grandma 开始写给深爱的祖母的信。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "dear 常用于称呼；darling 可作爱称；beloved 较正式。",
+    "scene": "Illustrated affectionate correspondence: young adult writing Dear Grandma, adult couple greeting one another Darling, and a cherished grandmother portrait inside a memory album. Each target tag explains correct word class; not a list of people all carrying synonyms. Print additional dialogue only Dear Grandma and Darling.",
+    "palette": "信纸奶油金、亲情玫瑰棕。",
+    "ielts": "阅读 | 判断称呼中的语气",
+    "practice": "用 darling 作名词爱称，写一句问候。",
+    "answer": "Good morning, darling.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/dear",
+      "https://dictionary.cambridge.org/dictionary/english/darling",
+      "https://dictionary.cambridge.org/dictionary/english/beloved"
+    ],
+    "image": "previews/20.webp"
+  },
+  {
+    "id": "21",
+    "page": 21,
+    "title": "lover",
+    "kind": "word",
+    "targets": [
+      "lover"
+    ],
+    "labels": [
+      {
+        "word": "lover",
+        "pos": "n.",
+        "zh": "爱好者；恋人"
+      }
+    ],
+    "sources": [
+      {
+        "word": "lover",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 21\n单词精讲 | 社会角色\nlover\n/'lʌv.ə/  n.\n爱好者；恋人\n可指热爱某事的人，也可指恋人。\n放进句子里\nThe garden attracts nature lovers.\n这座花园吸引了自然爱好者。\n常用搭配\na nature lover  自然爱好者\na music lover  音乐爱好者\na lover of art  艺术爱好者\n用法提醒\nnature lover、music lover 等搭配不表示恋人。\n雅思应用\n口语 Part 2 | 描述喜欢去的地方\n轮到你了\n用 nature lover 写一句地点介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The garden attracts nature lovers.",
+    "example_zh": "这座花园吸引了自然爱好者。",
+    "examples": [
+      {
+        "en": "The garden attracts nature lovers.",
+        "zh": "这座花园吸引了自然爱好者。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a nature lover",
+        "自然爱好者"
+      ],
+      [
+        "a music lover",
+        "音乐爱好者"
+      ],
+      [
+        "a lover of art",
+        "艺术爱好者"
+      ]
+    ],
+    "notes": "nature lover、music lover 等搭配不表示恋人。",
+    "scene": "Nature lover in a botanical garden intensely enjoying birdwatching and sketching plants. Rich illustrated garden and observing action show enthusiasm, not merely a person standing. No additional floating object labels.",
+    "palette": "自然观察苔绿、日光金。",
+    "ielts": "口语 Part 2 | 描述喜欢去的地方",
+    "practice": "用 nature lover 写一句地点介绍。",
+    "answer": "This park is ideal for nature lovers.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/lover"
+    ],
+    "ipa": "/ˈlʌv.ə/",
+    "definition": "可指热爱某事的人，也可指恋人。",
+    "image": "previews/21.webp"
+  },
+  {
+    "id": "22",
+    "page": 22,
+    "title": "一户人家与家务",
+    "kind": "scene",
+    "targets": [
+      "household",
+      "chore",
+      "housewife"
+    ],
+    "labels": [
+      {
+        "word": "household",
+        "pos": "n.",
+        "zh": "一家人；一户"
+      },
+      {
+        "word": "chore",
+        "pos": "n.",
+        "zh": "日常家务"
+      },
+      {
+        "word": "housewife",
+        "pos": "n.",
+        "zh": "家庭主妇"
+      }
+    ],
+    "sources": [
+      {
+        "word": "household",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "chore",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "housewife",
+        "physical_page": 256,
+        "printed_page": 245
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 22\n场景词群 | 社会角色\n一户人家与家务\nhousehold  n.  一家人；一户\nchore  n.  日常家务\nhousewife  n.  家庭主妇\n放进句子里\nEveryone in the household shared the chores.\n家里每个人都分担家务。\n用法提醒\nhousehold 指共同生活的一户；homemaker 是较中性的说法。\n雅思应用\n口语 | 描述家务分工\n轮到你了\n用 household 写一句家务分工。\n第19章 社会角色 · 原创例句与练习 · 非真题\n我是一名家庭主妇，负责打理家里的日常生活，也和家人一起分担家务。",
+    "example_en": "Everyone in the household shared the chores.",
+    "example_zh": "家里每个人都分担家务。",
+    "examples": [
+      {
+        "en": "Everyone in the household shared the chores.",
+        "zh": "家里每个人都分担家务。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "household 指共同生活的一户；homemaker 是较中性的说法。",
+    "scene": "Fictional household in a lived-in home sharing chores across genders and ages: adults cook and fold laundry, teenager waters plants. One adult woman explicitly self-described 家庭主妇 in family profile, not inferred from apron. household brackets co-resident household, chore points to cleaning action, housewife points to stated role.",
+    "palette": "日常厨房陶橙、共同生活叶绿。",
+    "ielts": "口语 | 描述家务分工",
+    "practice": "用 household 写一句家务分工。",
+    "answer": "Everyone in our household helps with cooking.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/household",
+      "https://dictionary.cambridge.org/dictionary/english/chore",
+      "https://dictionary.cambridge.org/dictionary/english/housewife"
+    ],
+    "image": "previews/22.webp"
+  },
+  {
+    "id": "23",
+    "page": 23,
+    "title": "主人、客人与礼貌称呼",
+    "kind": "scene",
+    "targets": [
+      "host",
+      "hostess",
+      "guest",
+      "madam"
+    ],
+    "labels": [
+      {
+        "word": "host",
+        "pos": "n.",
+        "zh": "主人；主持人"
+      },
+      {
+        "word": "hostess",
+        "pos": "n.",
+        "zh": "女主人"
+      },
+      {
+        "word": "guest",
+        "pos": "n.",
+        "zh": "客人"
+      },
+      {
+        "word": "madam",
+        "pos": "n.",
+        "zh": "女士（正式称呼）"
+      }
+    ],
+    "sources": [
+      {
+        "word": "host",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "hostess",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "guest",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "madam",
+        "physical_page": 256,
+        "printed_page": 245
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 23\n场景词群 | 社会角色\n主人、客人与礼貌称呼\nhost  n.  主人；主持人\nhostess  n.  女主人\nguest  n.  客人\nmadam  n.  女士（正式称呼）\n放进句子里\nThe host welcomed the guest, and the hostess offered tea.\n主人迎接客人，女主人端来茶。\n用法提醒\nhost 可不限定性别；madam 是正式礼貌称呼。\n雅思应用\n听力 | 理解接待场景中的人物。\n轮到你了\n用 guest 写一句接待场景。\n第19章 社会角色 · 原创例句与练习 · 非真题\nGood evening, madam.",
+    "example_en": "The host welcomed the guest, and the hostess offered tea.",
+    "example_zh": "主人迎接客人，女主人端来茶。",
+    "examples": [
+      {
+        "en": "The host welcomed the guest, and the hostess offered tea.",
+        "zh": "主人迎接客人，女主人端来茶。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "host 可不限定性别；madam 是正式礼貌称呼。",
+    "scene": "Formal fictional garden reception: male host and female hostess welcome an adult female guest at entrance and offer tea. guest leader to arriving person, host and hostess to welcoming people, madam leader to polite speech bubble exactly Good evening, madam. No person is labelled madam as an occupation.",
+    "palette": "花园接待奶油黄、礼仪深蓝。",
+    "ielts": "听力 | 理解接待场景中的人物",
+    "practice": "用 guest 写一句接待场景。",
+    "answer": "The guest thanked the host.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/host",
+      "https://dictionary.cambridge.org/dictionary/english/hostess",
+      "https://dictionary.cambridge.org/dictionary/english/guest",
+      "https://dictionary.cambridge.org/dictionary/english/madam"
+    ],
+    "image": "previews/23.webp"
+  },
+  {
+    "id": "24",
+    "page": 24,
+    "title": "房东与租客",
+    "kind": "scene",
+    "targets": [
+      "landlord",
+      "landlady",
+      "tenant"
+    ],
+    "labels": [
+      {
+        "word": "landlord",
+        "pos": "n.",
+        "zh": "房东"
+      },
+      {
+        "word": "landlady",
+        "pos": "n.",
+        "zh": "女房东"
+      },
+      {
+        "word": "tenant",
+        "pos": "n.",
+        "zh": "租客"
+      }
+    ],
+    "sources": [
+      {
+        "word": "landlord",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "landlady",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "tenant",
+        "physical_page": 256,
+        "printed_page": 245
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 24\n场景词群 | 社会角色\n房东与租客\nlandlord  n.  房东\nlandlady  n.  女房东\ntenant  n.  租客\n放进句子里\nThe tenant met the landlord and the landlady.\n租客见到了房东和女房东。\n用法提醒\nlandlord 可泛指房东；landlady 专指女性房东。\n雅思应用\n听力 | 理解租房对话中的人物。\n轮到你了\n租住别人的房屋，本卡哪个词描述这一角色？\n第19章 社会角色 · 原创例句与练习 · 非真题\nLandlord: This is our flat. You can move in today.\nRENTAL AGREEMENT",
+    "example_en": "The tenant met the landlord and the landlady.",
+    "example_zh": "租客见到了房东和女房东。",
+    "examples": [
+      {
+        "en": "The tenant met the landlord and the landlady.",
+        "zh": "租客见到了房东和女房东。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "landlord 可泛指房东；landlady 专指女性房东。",
+    "scene": "Fictional rental handover: owner couple and arriving adult tenant view flat and hand over keys. Role context established in fictional story, not inferred property law. landlord points to one owner, landlady female owner, tenant arriving resident with suitcase. No eviction/legal procedure.",
+    "palette": "租住空间砖橙、钥匙与合约墨蓝。",
+    "ielts": "听力 | 理解租房对话中的人物",
+    "practice": "租住别人的房屋，本卡哪个词描述这一角色？",
+    "answer": "tenant",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/landlord",
+      "https://dictionary.cambridge.org/dictionary/english/landlady",
+      "https://dictionary.cambridge.org/dictionary/english/tenant"
+    ],
+    "image": "previews/24.webp"
+  },
+  {
+    "id": "25",
+    "page": 25,
+    "title": "旧式称谓要看语境",
+    "kind": "contrast",
+    "targets": [
+      "maid",
+      "maiden",
+      "mistress"
+    ],
+    "labels": [
+      {
+        "word": "maid",
+        "pos": "n.",
+        "zh": "女佣"
+      },
+      {
+        "word": "maiden",
+        "pos": "n.",
+        "zh": "少女（旧式）"
+      },
+      {
+        "word": "mistress",
+        "pos": "n.",
+        "zh": "女主人（旧式）"
+      }
+    ],
+    "sources": [
+      {
+        "word": "maid",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "maiden",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "mistress",
+        "physical_page": 256,
+        "printed_page": 245
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 25\n词义辨析 | 社会角色\n旧式称谓要看语境\nmaid  n.  女佣\nmaiden  n.  少女（旧式）\nmistress  n.  女主人（旧式）\n放进句子里\nThe historical novel describes a maid working in the household.\n这部历史小说描写了一位在这家工作的女佣。\n用法提醒\nmaiden 较旧式；mistress 现代也常指情妇，不宜随意称呼女性。\n雅思应用\n阅读 | 根据时代背景判断称谓\n轮到你了\n描述旧小说中的女佣，maid 还是 maiden 更准确？\n第19章 社会角色 · 原创例句与练习 · 非真题\n我们先确认本周的家务安排，再准备晚餐的物品。",
+    "example_en": "The historical novel describes a maid working in the household.",
+    "example_zh": "这部历史小说描写了一位在这家工作的女佣。",
+    "examples": [
+      {
+        "en": "The historical novel describes a maid working in the household.",
+        "zh": "这部历史小说描写了一位在这家工作的女佣。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "maiden 较旧式；mistress 现代也常指情妇，不宜随意称呼女性。",
+    "scene": "Historical fictional novel spread becomes rich household scene. Respectfully paid female maid carries linen, young unmarried ADULT maiden writes a letter, mistress as historical woman of house reviews household arrangements. Leaders precise, fictional roles stated not inferred clothing. No hierarchy demeaning workers.",
+    "palette": "历史书页赭棕、旧宅雾紫。",
+    "ielts": "阅读 | 根据时代背景判断称谓",
+    "practice": "描述旧小说中的女佣，maid 还是 maiden 更准确？",
+    "answer": "maid",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/maid",
+      "https://dictionary.cambridge.org/dictionary/english/maiden",
+      "https://dictionary.cambridge.org/dictionary/english/mistress"
+    ],
+    "image": "previews/25.webp"
+  },
+  {
+    "id": "26",
+    "page": 26,
+    "title": "顾客、客户与收银员",
+    "kind": "scene",
+    "targets": [
+      "customer",
+      "client",
+      "cashier"
+    ],
+    "labels": [
+      {
+        "word": "customer",
+        "pos": "n.",
+        "zh": "顾客"
+      },
+      {
+        "word": "client",
+        "pos": "n.",
+        "zh": "客户"
+      },
+      {
+        "word": "cashier",
+        "pos": "n.",
+        "zh": "收银员"
+      }
+    ],
+    "sources": [
+      {
+        "word": "customer",
+        "physical_page": 256,
+        "printed_page": 245
+      },
+      {
+        "word": "client",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "cashier",
+        "physical_page": 261,
+        "printed_page": 250
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 26\n场景词群 | 社会角色\n顾客、客户与收银员\ncustomer  n.  顾客\nclient  n.  客户\ncashier  n.  收银员\n放进句子里\nThe cashier helped a customer while the designer spoke to a client.\n收银员帮助一位顾客，同时设计师与客户交谈。\n用法提醒\nclient 常见于专业或定制服务；两词的使用可有重叠。\n雅思应用\n听力 | 区分服务场景中的人物\n轮到你了\n在柜台收款的人，本卡用哪个词？\n第19章 社会角色 · 原创例句与练习 · 非真题\nDesign & Print\nI'd like to buy these ready printed cards.\nThat will be twenty, please.\nLet's discuss your bespoke design project.\nGreat. I have some specific requirements.",
+    "example_en": "The cashier helped a customer while the designer spoke to a client.",
+    "example_zh": "收银员帮助一位顾客，同时设计师与客户交谈。",
+    "examples": [
+      {
+        "en": "The cashier helped a customer while the designer spoke to a client.",
+        "zh": "收银员帮助一位顾客，同时设计师与客户交谈。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "client 常见于专业或定制服务；两词的使用可有重叠。",
+    "scene": "Rich design-and-print shop scene: cashier takes payment from customer buying ready printed cards; designer consults client on a bespoke project at side table. Roles can overlap, no rigid universal distinction. Leaders accurate and complete.",
+    "palette": "店铺纸品珊瑚橙、定制设计青蓝。",
+    "ielts": "听力 | 区分服务场景中的人物",
+    "practice": "在柜台收款的人，本卡用哪个词？",
+    "answer": "cashier",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/customer",
+      "https://dictionary.cambridge.org/dictionary/english/client",
+      "https://dictionary.cambridge.org/dictionary/english/cashier"
+    ],
+    "image": "previews/26.webp"
+  },
+  {
+    "id": "27",
+    "page": 27,
+    "title": "偶遇、追赶与陪伴",
+    "kind": "scene",
+    "targets": [
+      "encounter",
+      "chase",
+      "accompany"
+    ],
+    "labels": [
+      {
+        "word": "encounter",
+        "pos": "n.",
+        "zh": "偶遇"
+      },
+      {
+        "word": "chase",
+        "pos": "v.",
+        "zh": "追赶"
+      },
+      {
+        "word": "accompany",
+        "pos": "v.",
+        "zh": "陪伴"
+      }
+    ],
+    "sources": [
+      {
+        "word": "encounter",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "chase",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "accompany",
+        "physical_page": 257,
+        "printed_page": 246
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 27\n场景词群 | 社会角色\n偶遇、追赶与陪伴\nencounter  n.  偶遇\nchase  v.  追赶\naccompany  v.  陪伴\n放进句子里\nAfter a chance encounter, she accompanied her friend to the museum.\n一次偶遇后，她陪朋友去了博物馆。\n用法提醒\naccompany 后直接接人，通常不用 with。\n雅思应用\n口语 Part 2 | 描述一次意外相遇\n轮到你了\n用 accompany 写一句陪伴他人的经历。\n第19章 社会角色 · 原创例句与练习 · 非真题\n你是林雪？真巧！好久不见！\n太意外了！我们在这儿偶遇了！",
+    "example_en": "After a chance encounter, she accompanied her friend to the museum.",
+    "example_zh": "一次偶遇后，她陪朋友去了博物馆。",
+    "examples": [
+      {
+        "en": "After a chance encounter, she accompanied her friend to the museum.",
+        "zh": "一次偶遇后，她陪朋友去了博物馆。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "accompany 后直接接人，通常不用 with。",
+    "scene": "Three connected moments along a museum park path: adult chases windblown hat, unexpectedly encounters an old friend, then accompanies friend to museum. Curved narrative path rather than duplicate person ambiguity; labels attached to exact meeting/hat chase/together walking.",
+    "palette": "偶遇公园明绿、同行暖黄。",
+    "ielts": "口语 Part 2 | 描述一次意外相遇",
+    "practice": "用 accompany 写一句陪伴他人的经历。",
+    "answer": "I accompanied my friend to the library.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/encounter",
+      "https://dictionary.cambridge.org/dictionary/english/chase",
+      "https://dictionary.cambridge.org/dictionary/english/accompany"
+    ],
+    "image": "previews/27.webp"
+  },
+  {
+    "id": "28",
+    "page": 28,
+    "title": "miss",
+    "kind": "word",
+    "targets": [
+      "miss"
+    ],
+    "labels": [
+      {
+        "word": "miss",
+        "pos": "v.",
+        "zh": "想念；错过；未注意到"
+      }
+    ],
+    "sources": [
+      {
+        "word": "miss",
+        "physical_page": 257,
+        "printed_page": 246
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 28\n单词精讲 | 社会角色\nmiss\n/mɪs/  v.\n想念；错过；未注意到\n可表示因不在身边而想念，也可表示没赶上或没发现。\n放进句子里\nI missed my family during the long trip.\n长途旅行期间，我很想念家人。\n常用搭配\nmiss someone  想念某人\nmiss a bus  没赶上公交车\nmiss a detail  未注意到一个细节\n用法提醒\nmiss 后接名词或动名词，具体词义由语境决定。\n雅思应用\n口语 | 描述离家旅行的感受\n轮到你了\n用 miss 描述旅行中的想念。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "I missed my family during the long trip.",
+    "example_zh": "长途旅行期间，我很想念家人。",
+    "examples": [
+      {
+        "en": "I missed my family during the long trip.",
+        "zh": "长途旅行期间，我很想念家人。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "miss someone",
+        "想念某人"
+      ],
+      [
+        "miss a bus",
+        "没赶上公交车"
+      ],
+      [
+        "miss a detail",
+        "未注意到一个细节"
+      ]
+    ],
+    "notes": "miss 后接名词或动名词，具体词义由语境决定。",
+    "scene": "Traveller away from home looks affectionately at a family photograph in a train compartment; small connected secondary vignette of arriving just after a bus departs. Emotional longing and missed transport visually distinct.",
+    "palette": "思念窗外暮蓝、家人照片暖金。",
+    "ielts": "口语 | 描述离家旅行的感受",
+    "practice": "用 miss 描述旅行中的想念。",
+    "answer": "I missed my friends when I was away.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/miss"
+    ],
+    "ipa": "/mɪs/",
+    "definition": "可表示因不在身边而想念，也可表示没赶上或没发现。",
+    "image": "previews/28.webp"
+  },
+  {
+    "id": "29",
+    "page": 29,
+    "title": "appointment",
+    "kind": "word",
+    "targets": [
+      "appointment"
+    ],
+    "labels": [
+      {
+        "word": "appointment",
+        "pos": "n.",
+        "zh": "预约；约定；任命"
+      }
+    ],
+    "sources": [
+      {
+        "word": "appointment",
+        "physical_page": 257,
+        "printed_page": 246
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 29\n单词精讲 | 社会角色\nappointment\n/ə'pɔɪnt.mənt/  n.\n预约；约定；任命\n可指安排好的会面，也可指任命。\n放进句子里\nI made an appointment to speak to the adviser.\n我预约了与顾问交谈。\n常用搭配\nmake an appointment  预约\nan appointment with an adviser  与顾问的预约\ncancel an appointment  取消预约\n用法提醒\nmake an appointment 表示预约；另有任命之义。\n雅思应用\n听力 | 记录预约时间与会面对象\n轮到你了\n用 make an appointment 写一句学习咨询预约。\n第19章 社会角色 · 原创例句与练习 · 非真题\nMon Tue Wed Thu Fri\n2:30\nAdviser",
+    "example_en": "I made an appointment to speak to the adviser.",
+    "example_zh": "我预约了与顾问交谈。",
+    "examples": [
+      {
+        "en": "I made an appointment to speak to the adviser.",
+        "zh": "我预约了与顾问交谈。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "make an appointment",
+        "预约"
+      ],
+      [
+        "an appointment with an adviser",
+        "与顾问的预约"
+      ],
+      [
+        "cancel an appointment",
+        "取消预约"
+      ]
+    ],
+    "notes": "make an appointment 表示预约；另有任命之义。",
+    "scene": "Student adviser booking desk with clearly agreed calendar time 2:30, adviser and student confirm reserved meeting slot; calendar enlarged but substantial relational action scene, not a generic desk.",
+    "palette": "日程湖蓝、约定时刻暖橙。",
+    "ielts": "听力 | 记录预约时间与会面对象",
+    "practice": "用 make an appointment 写一句学习咨询预约。",
+    "answer": "I made an appointment with the course adviser.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/appointment"
+    ],
+    "ipa": "/əˈpɔɪnt.mənt/",
+    "definition": "可指安排好的会面，也可指任命。",
+    "image": "previews/29.webp"
+  },
+  {
+    "id": "30",
+    "page": 30,
+    "title": "dependent",
+    "kind": "word",
+    "targets": [
+      "dependent"
+    ],
+    "labels": [
+      {
+        "word": "dependent",
+        "pos": "adj.",
+        "zh": "依赖的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "dependent",
+        "physical_page": 257,
+        "printed_page": 246
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 30\n单词精讲 | 社会角色\ndependent\n/dɪ'pen.dənt/  adj.\n依赖的\n需要某人或某物的支持才能维持或进行。\n放进句子里\nThe project is dependent on local volunteers.\n这个项目依赖当地志愿者。\n常用搭配\nbe dependent on  依赖……\nfinancially dependent  经济上依赖的\ndependent on the weather  取决于天气的\n用法提醒\nbe dependent on 表示依赖某人或某物。\n雅思应用\n写作 Task 2 | 分析社区服务的条件\n轮到你了\n用 dependent on 说明项目需要的支持。\n第19章 社会角色 · 原创例句与练习 · 非真题\n闭馆",
+    "example_en": "The project is dependent on local volunteers.",
+    "example_zh": "这个项目依赖当地志愿者。",
+    "examples": [
+      {
+        "en": "The project is dependent on local volunteers.",
+        "zh": "这个项目依赖当地志愿者。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "be dependent on",
+        "依赖……"
+      ],
+      [
+        "financially dependent",
+        "经济上依赖的"
+      ],
+      [
+        "dependent on the weather",
+        "取决于天气的"
+      ]
+    ],
+    "notes": "be dependent on 表示依赖某人或某物。",
+    "scene": "Community library depends on volunteers: first closed quiet doorway, then volunteers arrive with keys and organise reading session, linked causal visual relationship. Main meaning support needed for project to run, not a generic volunteer portrait.",
+    "palette": "闭馆冷蓝、支持到来后的暖金。",
+    "ielts": "写作 Task 2 | 分析社区服务的条件",
+    "practice": "用 dependent on 说明项目需要的支持。",
+    "answer": "The library is dependent on volunteer support.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/dependent"
+    ],
+    "ipa": "/dɪˈpen.dənt/",
+    "definition": "需要某人或某物的支持才能维持或进行。",
+    "image": "previews/30.webp"
+  },
+  {
+    "id": "31",
+    "page": 31,
+    "title": "从求婚到蜜月",
+    "kind": "scene",
+    "targets": [
+      "propose",
+      "engagement",
+      "marry",
+      "wedding",
+      "honeymoon"
+    ],
+    "labels": [
+      {
+        "word": "propose",
+        "pos": "v.",
+        "zh": "求婚"
+      },
+      {
+        "word": "engagement",
+        "pos": "n.",
+        "zh": "订婚"
+      },
+      {
+        "word": "marry",
+        "pos": "v.",
+        "zh": "结婚"
+      },
+      {
+        "word": "wedding",
+        "pos": "n.",
+        "zh": "婚礼"
+      },
+      {
+        "word": "honeymoon",
+        "pos": "n.",
+        "zh": "蜜月"
+      }
+    ],
+    "sources": [
+      {
+        "word": "propose",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "engagement",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "marry",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "wedding",
+        "physical_page": 257,
+        "printed_page": 246
+      },
+      {
+        "word": "honeymoon",
+        "physical_page": 258,
+        "printed_page": 247
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 31\n场景词群 | 社会角色\n从求婚到蜜月\npropose  v.  求婚\nengagement  n.  订婚\nmarry  v.  结婚\nwedding  n.  婚礼\nhoneymoon  n.  蜜月\n放进句子里\nThey announced their engagement, married in spring and went on honeymoon.\n他们宣布订婚，在春天结婚，然后去度蜜月。\n用法提醒\nwedding 指婚礼；marry someone 通常不加 with。\n雅思应用\n口语 Part 2 | 描述一次庆祝活动\n轮到你了\n用 wedding 写一句庆祝活动。\n第19章 社会角色 · 原创例句与练习 · 非真题\nWill you marry me?\nWe're engaged!\nI now marry you.",
+    "example_en": "They announced their engagement, married in spring and went on honeymoon.",
+    "example_zh": "他们宣布订婚，在春天结婚，然后去度蜜月。",
+    "examples": [
+      {
+        "en": "They announced their engagement, married in spring and went on honeymoon.",
+        "zh": "他们宣布订婚，在春天结婚，然后去度蜜月。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "wedding 指婚礼；marry someone 通常不加 with。",
+    "scene": "Fictional adult couple storybook in four large connected moments: asking partner to marry, engagement announcement, wedding ceremony with marry action and wedding event bracket separately, honeymoon train trip. This is one fictional couple's chosen story, not prescribed universal life order. Five generous readable tags.",
+    "palette": "求婚晚霞粉金、婚礼奶油白、旅行海蓝。",
+    "ielts": "口语 Part 2 | 描述一次庆祝活动",
+    "practice": "用 wedding 写一句庆祝活动。",
+    "answer": "The wedding brought the two families together.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/propose",
+      "https://dictionary.cambridge.org/dictionary/english/engagement",
+      "https://dictionary.cambridge.org/dictionary/english/marry",
+      "https://dictionary.cambridge.org/dictionary/english/wedding",
+      "https://dictionary.cambridge.org/dictionary/english/honeymoon"
+    ],
+    "image": "previews/31.webp"
+  },
+  {
+    "id": "32",
+    "page": 32,
+    "title": "分居与离婚",
+    "kind": "contrast",
+    "targets": [
+      "separate",
+      "divorce"
+    ],
+    "labels": [
+      {
+        "word": "separate",
+        "pos": "v.",
+        "zh": "分居"
+      },
+      {
+        "word": "divorce",
+        "pos": "v.",
+        "zh": "离婚"
+      }
+    ],
+    "sources": [
+      {
+        "word": "separate",
+        "physical_page": 258,
+        "printed_page": 247
+      },
+      {
+        "word": "divorce",
+        "physical_page": 258,
+        "printed_page": 247
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 32\n词义辨析 | 社会角色\n分居与离婚\nseparate  v.  分居\ndivorce  v.  离婚\n放进句子里\nThe novel follows a couple who separate and later divorce.\n小说讲述了一对先分居、后来离婚的伴侣。\n用法提醒\nseparate 可表示分居；分居不一定意味着离婚。\n雅思应用\n阅读 | 理解人物关系的变化\n轮到你了\n只知道两人分居，可以直接断定 divorce 吗？\n第19章 社会角色 · 原创例句与练习 · 非真题\n我们现在分居，各自住在自己的家，先冷静一段时间。\n我也觉得分开住一段时间，对我们都更好。\n婚姻篇（已结束）\n是的，我们友好地结束了婚姻，也都准备好迎接新的生活。\n我们已经离婚了。这一段婚姻的故事，也正式画上了句号。现在，我们都在各自开启新的人生篇章。",
+    "example_en": "The novel follows a couple who separate and later divorce.",
+    "example_zh": "小说讲述了一对先分居、后来离婚的伴侣。",
+    "examples": [
+      {
+        "en": "The novel follows a couple who separate and later divorce.",
+        "zh": "小说讲述了一对先分居、后来离婚的伴侣。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "separate 可表示分居；分居不一定意味着离婚。",
+    "scene": "Fictional novel follows an adult couple: first living in separate homes with shared past photo, later their marriage ends in story represented by closed marriage chapter. Clear two narrative stages, not actual legal forms/process/rules. Respectful no blame.",
+    "palette": "分居雨蓝、人生新章淡赭。",
+    "ielts": "阅读 | 理解人物关系的变化",
+    "practice": "只知道两人分居，可以直接断定 divorce 吗？",
+    "answer": "不可以；separate 不一定意味着 divorce。",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/separate",
+      "https://dictionary.cambridge.org/dictionary/english/divorce"
+    ],
+    "image": "previews/32.webp"
+  },
+  {
+    "id": "33",
+    "page": 33,
+    "title": "一个与唯一",
+    "kind": "contrast",
+    "targets": [
+      "single",
+      "sole"
+    ],
+    "labels": [
+      {
+        "word": "single",
+        "pos": "adj.",
+        "zh": "单个的"
+      },
+      {
+        "word": "sole",
+        "pos": "adj.",
+        "zh": "唯一的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "single",
+        "physical_page": 258,
+        "printed_page": 247
+      },
+      {
+        "word": "sole",
+        "physical_page": 258,
+        "printed_page": 247
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 33\n词义辨析 | 社会角色\n一个与唯一\nsingle  adj.  单个的\nsole  adj.  唯一的\n放进句子里\nA single lamp was the sole source of light.\n一盏灯是唯一的光源。\n用法提醒\nsingle 此处强调一个；sole 强调唯一。single 也可指单身。\n雅思应用\n阅读 | 区分数量与排他意义\n轮到你了\n强调唯一来源，single 还是 sole 更合适？\n第19章 社会角色 · 原创例句与练习 · 非真题\n全屋唯一的光源",
+    "example_en": "A single lamp was the sole source of light.",
+    "example_zh": "一盏灯是唯一的光源。",
+    "examples": [
+      {
+        "en": "A single lamp was the sole source of light.",
+        "zh": "一盏灯是唯一的光源。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "single 此处强调一个；sole 强调唯一。single 也可指单身。",
+    "scene": "Atmospheric room lit by exactly one lamp, no windows, candles or other light sources. single leader points to one lamp as a count; sole leader and warm light bracket show it is the entire room's only light source. Rich shadows and lit book carry meaning.",
+    "palette": "唯一灯光暖金、周围深靛蓝。",
+    "ielts": "阅读 | 区分数量与排他意义",
+    "practice": "强调唯一来源，single 还是 sole 更合适？",
+    "answer": "sole",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/single",
+      "https://dictionary.cambridge.org/dictionary/english/sole"
+    ],
+    "image": "previews/33.webp"
+  },
+  {
+    "id": "34",
+    "page": 34,
+    "title": "各自、每个与个人",
+    "kind": "scene",
+    "targets": [
+      "respective",
+      "each",
+      "individual"
+    ],
+    "labels": [
+      {
+        "word": "respective",
+        "pos": "adj.",
+        "zh": "各自的"
+      },
+      {
+        "word": "each",
+        "pos": "det.",
+        "zh": "每个"
+      },
+      {
+        "word": "individual",
+        "pos": "n.",
+        "zh": "个人"
+      }
+    ],
+    "sources": [
+      {
+        "word": "respective",
+        "physical_page": 258,
+        "printed_page": 247
+      },
+      {
+        "word": "each",
+        "physical_page": 258,
+        "printed_page": 247
+      },
+      {
+        "word": "individual",
+        "physical_page": 258,
+        "printed_page": 247
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 34\n场景词群 | 社会角色\n各自、每个与个人\nrespective  adj.  各自的\neach  det.  每个\nindividual  n.  个人\n放进句子里\nThey had their respective tasks. Each individual received a tool.\n他们有各自的任务，每个人都领到一件工具。\n用法提醒\nrespective 强调分别对应；each 后通常接单数可数名词。\n雅思应用\n写作 | 清楚表达分工与个体\n轮到你了\n补全：They returned to their ____ homes.（各自的）\n第19章 社会角色 · 原创例句与练习 · 非真题\n任务：栽种植物\n任务：修剪枝条\n任务：浇水\n工具：小铲\n工具：修枝剪\n工具：洒水壶",
+    "example_en": "They had their respective tasks. Each individual received a tool.",
+    "example_zh": "他们有各自的任务，每个人都领到一件工具。",
+    "examples": [
+      {
+        "en": "They had their respective tasks. Each individual received a tool.",
+        "zh": "他们有各自的任务，每个人都领到一件工具。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "respective 强调分别对应；each 后通常接单数可数名词。",
+    "scene": "Three adult garden volunteers with three clearly corresponding different tasks and one tool each. respective coloured connectors align each person to own task, each brackets separately distributed tool, individual highlights one person among group. Clearly meaningful relationships, no duplicate word list.",
+    "palette": "分别对应的绿、橙、蓝三色细线。",
+    "ielts": "写作 | 清楚表达分工与个体",
+    "practice": "补全：They returned to their ____ homes.（各自的）",
+    "answer": "respective",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/respective",
+      "https://dictionary.cambridge.org/dictionary/english/each",
+      "https://dictionary.cambridge.org/dictionary/english/individual"
+    ],
+    "image": "previews/34.webp"
+  },
+  {
+    "id": "35",
+    "page": 35,
+    "title": "通勤者、社区与成员",
+    "kind": "scene",
+    "targets": [
+      "commuter",
+      "neighbourhood",
+      "member"
+    ],
+    "labels": [
+      {
+        "word": "commuter",
+        "pos": "n.",
+        "zh": "通勤者"
+      },
+      {
+        "word": "neighbourhood",
+        "pos": "n.",
+        "zh": "街区；社区"
+      },
+      {
+        "word": "member",
+        "pos": "n.",
+        "zh": "成员"
+      }
+    ],
+    "sources": [
+      {
+        "word": "commuter",
+        "physical_page": 258,
+        "printed_page": 247
+      },
+      {
+        "word": "neighbourhood",
+        "physical_page": 258,
+        "printed_page": 247
+      },
+      {
+        "word": "member",
+        "physical_page": 258,
+        "printed_page": 247
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 35\n场景词群 | 社会角色\n通勤者、社区与成员\ncommuter  n.  通勤者\nneighbourhood  n.  街区；社区\nmember  n.  成员\n放进句子里\nThe commuter is also a member of a club in her neighbourhood.\n这位通勤者也是她所在社区一家俱乐部的成员。\n用法提醒\ncommuter 指通勤者；member of 表示某组织的成员。\n雅思应用\n口语 | 描述居住的社区\n轮到你了\n用 neighbourhood 写一句社区介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题\n社区俱乐部\n会员卡",
+    "example_en": "The commuter is also a member of a club in her neighbourhood.",
+    "example_zh": "这位通勤者也是她所在社区一家俱乐部的成员。",
+    "examples": [
+      {
+        "en": "The commuter is also a member of a club in her neighbourhood.",
+        "zh": "这位通勤者也是她所在社区一家俱乐部的成员。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "commuter 指通勤者；member of 表示某组织的成员。",
+    "scene": "Rich morning neighbourhood streets: fictional adult commuter boards work bus and also appears at evening community club with membership card; neighbourhood brackets surrounding homes and centre. Connected day-to-evening narrative shows one person can have different roles.",
+    "palette": "清晨城市蓝、社区傍晚金。",
+    "ielts": "口语 | 描述居住的社区",
+    "practice": "用 neighbourhood 写一句社区介绍。",
+    "answer": "My neighbourhood has a lively reading club.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/commuter",
+      "https://dictionary.cambridge.org/dictionary/english/neighbourhood",
+      "https://dictionary.cambridge.org/dictionary/english/member"
+    ],
+    "image": "previews/35.webp"
+  },
+  {
+    "id": "36",
+    "page": 36,
+    "title": "老板、经理与副手",
+    "kind": "scene",
+    "targets": [
+      "boss",
+      "manager",
+      "deputy"
+    ],
+    "labels": [
+      {
+        "word": "boss",
+        "pos": "n.",
+        "zh": "老板；上司"
+      },
+      {
+        "word": "manager",
+        "pos": "n.",
+        "zh": "经理"
+      },
+      {
+        "word": "deputy",
+        "pos": "n.",
+        "zh": "副手"
+      }
+    ],
+    "sources": [
+      {
+        "word": "boss",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "manager",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "deputy",
+        "physical_page": 259,
+        "printed_page": 248
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 36\n场景词群 | 社会角色\n老板、经理与副手\nboss  n.  老板；上司\nmanager  n.  经理\ndeputy  n.  副手\n放进句子里\nThe manager asked her deputy to speak to the boss.\n经理请她的副手与老板交谈。\n用法提醒\nboss 偏口语；具体职责与层级因机构而异。\n雅思应用\n听力 | 理解工作中的职务关系\n轮到你了\nmanager 的副手，本卡用哪个词？\n第19章 社会角色 · 原创例句与练习 · 非真题\nLet's set the overall direction for the opening, such as the theme and the timeline.\nHere is the task folder for the opening. Please take responsibility for these arrangements. I'll step out now to check the supplies.\nNo problem. I'll take responsibility and make sure the tasks are completed on time.",
+    "example_en": "The manager asked her deputy to speak to the boss.",
+    "example_zh": "经理请她的副手与老板交谈。",
+    "examples": [
+      {
+        "en": "The manager asked her deputy to speak to the boss.",
+        "zh": "经理请她的副手与老板交谈。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "boss 偏口语；具体职责与层级因机构而异。",
+    "scene": "Fictional café team prepares opening: boss discusses overall direction with manager, manager hands task folder to deputy who takes responsibility while manager steps out. Labels tie to explicit fictional responsibilities, no universal job hierarchy or gender stereotype.",
+    "palette": "咖啡店铜棕、工作安排青绿。",
+    "ielts": "听力 | 理解工作中的职务关系",
+    "practice": "manager 的副手，本卡用哪个词？",
+    "answer": "deputy",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/boss",
+      "https://dictionary.cambridge.org/dictionary/english/manager",
+      "https://dictionary.cambridge.org/dictionary/english/deputy"
+    ],
+    "image": "previews/36.webp"
+  },
+  {
+    "id": "37",
+    "page": 37,
+    "title": "主管与下属",
+    "kind": "contrast",
+    "targets": [
+      "supervisor",
+      "subordinate"
+    ],
+    "labels": [
+      {
+        "word": "supervisor",
+        "pos": "n.",
+        "zh": "主管"
+      },
+      {
+        "word": "subordinate",
+        "pos": "n.",
+        "zh": "下属"
+      }
+    ],
+    "sources": [
+      {
+        "word": "supervisor",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "subordinate",
+        "physical_page": 259,
+        "printed_page": 248
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 37\n词义辨析 | 社会角色\n主管与下属\nsupervisor  n.  主管\nsubordinate  n.  下属\n放进句子里\nThe supervisor explained the task to his subordinate.\n主管向下属解释任务。\n用法提醒\nsubordinate 较正式；日常表达可根据语境用 team member。\n雅思应用\n听力 | 理解工作安排与责任\n轮到你了\n用 supervisor 写一句任务说明。\n第19章 社会角色 · 原创例句与练习 · 非真题\nThis is your task for the project. Here are the sample materials, and I'll support you if you have any questions.\nI have a question about the timeline. Could you give me some more guidance?",
+    "example_en": "The supervisor explained the task to his subordinate.",
+    "example_zh": "主管向下属解释任务。",
+    "examples": [
+      {
+        "en": "The supervisor explained the task to his subordinate.",
+        "zh": "主管向下属解释任务。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "subordinate 较正式；日常表达可根据语境用 team member。",
+    "scene": "Adult workshop staff in supportive supervision: supervisor explains task with sample materials, subordinate asks questions and gets support. Respectful eye-level composition, authority relationship established by project context not size/age/gender.",
+    "palette": "工作台木棕、协作青蓝。",
+    "ielts": "听力 | 理解工作安排与责任",
+    "practice": "用 supervisor 写一句任务说明。",
+    "answer": "The supervisor explained the new schedule.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/supervisor",
+      "https://dictionary.cambridge.org/dictionary/english/subordinate"
+    ],
+    "image": "previews/37.webp"
+  },
+  {
+    "id": "38",
+    "page": 38,
+    "title": "伙伴、朋友与同事",
+    "kind": "scene",
+    "targets": [
+      "partner",
+      "mate",
+      "colleague"
+    ],
+    "labels": [
+      {
+        "word": "partner",
+        "pos": "n.",
+        "zh": "伙伴"
+      },
+      {
+        "word": "mate",
+        "pos": "n.",
+        "zh": "朋友（英式口语）"
+      },
+      {
+        "word": "colleague",
+        "pos": "n.",
+        "zh": "同事"
+      }
+    ],
+    "sources": [
+      {
+        "word": "partner",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "mate",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "colleague",
+        "physical_page": 259,
+        "printed_page": 248
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 38\n场景词群 | 社会角色\n伙伴、朋友与同事\npartner  n.  伙伴\nmate  n.  朋友（英式口语）\ncolleague  n.  同事\n放进句子里\nMy colleague was also my partner in the workshop.\n我的同事也是我在工作坊中的搭档。\n用法提醒\n同一人可兼有多种关系；mate 常见于英式口语。\n雅思应用\n口语 Part 2 | 描述合作经历\n轮到你了\n用 colleague 和 partner 写一句合作介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题\nHi, mate! It's great to see you here!",
+    "example_en": "My colleague was also my partner in the workshop.",
+    "example_zh": "我的同事也是我在工作坊中的搭档。",
+    "examples": [
+      {
+        "en": "My colleague was also my partner in the workshop.",
+        "zh": "我的同事也是我在工作坊中的搭档。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "同一人可兼有多种关系；mate 常见于英式口语。",
+    "scene": "Creative workshop of adults: two colleagues from same office pair as project partners, one greets a friend mate who visits. Shared pair bracket for partner, workplace connection for colleague, friendly greeting for mate. Roles overlap rather than rigid categories.",
+    "palette": "创意材料明橙、工作空间钴蓝。",
+    "ielts": "口语 Part 2 | 描述合作经历",
+    "practice": "用 colleague 和 partner 写一句合作介绍。",
+    "answer": "My colleague became my partner on the project.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/partner",
+      "https://dictionary.cambridge.org/dictionary/english/mate",
+      "https://dictionary.cambridge.org/dictionary/english/colleague"
+    ],
+    "image": "previews/38.webp"
+  },
+  {
+    "id": "39",
+    "page": 39,
+    "title": "comrade",
+    "kind": "word",
+    "targets": [
+      "comrade"
+    ],
+    "labels": [
+      {
+        "word": "comrade",
+        "pos": "n.",
+        "zh": "同志；共同奋斗的伙伴"
+      }
+    ],
+    "sources": [
+      {
+        "word": "comrade",
+        "physical_page": 259,
+        "printed_page": 248
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 39\n单词精讲 | 社会角色\ncomrade\n/'kɒm.reɪd/  n.\n同志；共同奋斗的伙伴\n共同经历困难或追求某项事业的伙伴。\n放进句子里\nThe memoir describes the writer and his comrades.\n回忆录描写了作者与他的伙伴。\n常用搭配\nan old comrade  一位老伙伴\na comrade in arms  一位战友\ncomrades on the journey  旅途中的伙伴\n用法提醒\ncomrade 常有共同经历或事业的背景，语体需看上下文。\n雅思应用\n阅读 | 理解回忆录中的人物关系\n轮到你了\n用 comrades 写一句虚构回忆录介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The memoir describes the writer and his comrades.",
+    "example_zh": "回忆录描写了作者与他的伙伴。",
+    "examples": [
+      {
+        "en": "The memoir describes the writer and his comrades.",
+        "zh": "回忆录描写了作者与他的伙伴。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "an old comrade",
+        "一位老伙伴"
+      ],
+      [
+        "a comrade in arms",
+        "一位战友"
+      ],
+      [
+        "comrades on the journey",
+        "旅途中的伙伴"
+      ]
+    ],
+    "notes": "comrade 常有共同经历或事业的背景，语体需看上下文。",
+    "scene": "A fictional memoir opens into adults helping one another restore a community garden after hard weather. Shared effort across time, old photograph and present work. No current politics, uniforms or real ideological identity.",
+    "palette": "共同经历赭金、恢复花园墨绿。",
+    "ielts": "阅读 | 理解回忆录中的人物关系",
+    "practice": "用 comrades 写一句虚构回忆录介绍。",
+    "answer": "The writer remembers his old comrades.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/comrade"
+    ],
+    "ipa": "/ˈkɒm.reɪd/",
+    "definition": "共同经历困难或追求某项事业的伙伴。",
+    "image": "previews/39.webp"
+  },
+  {
+    "id": "40",
+    "page": 40,
+    "title": "相识的人与陌生人",
+    "kind": "contrast",
+    "targets": [
+      "acquaintance",
+      "stranger"
+    ],
+    "labels": [
+      {
+        "word": "acquaintance",
+        "pos": "n.",
+        "zh": "相识的人"
+      },
+      {
+        "word": "stranger",
+        "pos": "n.",
+        "zh": "陌生人"
+      }
+    ],
+    "sources": [
+      {
+        "word": "acquaintance",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "stranger",
+        "physical_page": 259,
+        "printed_page": 248
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 40\n词义辨析 | 社会角色\n相识的人与陌生人\nacquaintance  n.  相识的人\nstranger  n.  陌生人\n放进句子里\nShe greeted an acquaintance and introduced herself to a stranger.\n她向一位熟人打招呼，又向一位陌生人作了自我介绍。\n用法提醒\nacquaintance 是相识者，不一定是亲密朋友。\n雅思应用\n口语 | 清楚交代认识程度\n轮到你了\n认识但不熟的人，用本卡哪个词更准确？\n第19章 社会角色 · 原创例句与练习 · 非真题\n书市\nHi! Long time no see!\nHello! I'm Li Mei. It's nice to meet you.",
+    "example_en": "She greeted an acquaintance and introduced herself to a stranger.",
+    "example_zh": "她向一位熟人打招呼，又向一位陌生人作了自我介绍。",
+    "examples": [
+      {
+        "en": "She greeted an acquaintance and introduced herself to a stranger.",
+        "zh": "她向一位熟人打招呼，又向一位陌生人作了自我介绍。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "acquaintance 是相识者，不一定是亲密朋友。",
+    "scene": "Book fair: fictional adult recognises a casually known neighbour and waves, then introduces herself for first time to a previously unknown visitor. Two clear greeting moments showing different prior familiarity, not judged by appearance.",
+    "palette": "书市相识暖金、初见湖蓝。",
+    "ielts": "口语 | 清楚交代认识程度",
+    "practice": "认识但不熟的人，用本卡哪个词更准确？",
+    "answer": "acquaintance",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/acquaintance",
+      "https://dictionary.cambridge.org/dictionary/english/stranger"
+    ],
+    "image": "previews/40.webp"
+  },
+  {
+    "id": "41",
+    "page": 41,
+    "title": "友谊、喜爱与亲密",
+    "kind": "scene",
+    "targets": [
+      "friendship",
+      "affection",
+      "intimate"
+    ],
+    "labels": [
+      {
+        "word": "friendship",
+        "pos": "n.",
+        "zh": "友谊"
+      },
+      {
+        "word": "affection",
+        "pos": "n.",
+        "zh": "喜爱；感情"
+      },
+      {
+        "word": "intimate",
+        "pos": "adj.",
+        "zh": "亲密的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "friendship",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "affection",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "intimate",
+        "physical_page": 255,
+        "printed_page": 244
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 41\n场景词群 | 社会角色\n友谊、喜爱与亲密\nfriendship  n.  友谊\naffection  n.  喜爱；感情\nintimate  adj.  亲密的\n放进句子里\nTheir intimate conversations deepened their friendship and affection.\n他们亲密的交谈加深了友谊与感情。\n用法提醒\nfriendship 指关系；affection 指感情；intimate 强调亲密。\n雅思应用\n口语 Part 2 | 描述一位朋友\n轮到你了\n用 friendship 写一句友谊如何加深。\n第19章 社会角色 · 原创例句与练习 · 非真题\nRemember that trip we took together? It was such a special memory.\nYes, those memories mean so much to me, especially now. Thanks for always being here.",
+    "example_en": "Their intimate conversations deepened their friendship and affection.",
+    "example_zh": "他们亲密的交谈加深了友谊与感情。",
+    "examples": [
+      {
+        "en": "Their intimate conversations deepened their friendship and affection.",
+        "zh": "他们亲密的交谈加深了友谊与感情。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "friendship 指关系；affection 指感情；intimate 强调亲密。",
+    "scene": "Close adult friends at a quiet café: shared memories connect past and present for friendship; warm caring gesture offers comfort for affection; private close conversation for intimate. Nonsexual, respectful, meaningful relationships not decorative hearts alone.",
+    "palette": "亲密谈话暖茶棕、记忆玫瑰紫。",
+    "ielts": "口语 Part 2 | 描述一位朋友",
+    "practice": "用 friendship 写一句友谊如何加深。",
+    "answer": "Our shared interests strengthened our friendship.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/friendship",
+      "https://dictionary.cambridge.org/dictionary/english/affection",
+      "https://dictionary.cambridge.org/dictionary/english/intimate"
+    ],
+    "image": "previews/41.webp"
+  },
+  {
+    "id": "42",
+    "page": 42,
+    "title": "学徒、专家与顾问",
+    "kind": "scene",
+    "targets": [
+      "apprentice",
+      "specialist",
+      "consultant"
+    ],
+    "labels": [
+      {
+        "word": "apprentice",
+        "pos": "n.",
+        "zh": "学徒"
+      },
+      {
+        "word": "specialist",
+        "pos": "n.",
+        "zh": "专家"
+      },
+      {
+        "word": "consultant",
+        "pos": "n.",
+        "zh": "顾问"
+      }
+    ],
+    "sources": [
+      {
+        "word": "apprentice",
+        "physical_page": 259,
+        "printed_page": 248
+      },
+      {
+        "word": "specialist",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "consultant",
+        "physical_page": 260,
+        "printed_page": 249
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 42\n场景词群 | 社会角色\n学徒、专家与顾问\napprentice  n.  学徒\nspecialist  n.  专家\nconsultant  n.  顾问\n放进句子里\nA specialist advised the apprentice, and a consultant reviewed the project.\n专家指导学徒，顾问评估项目。\n用法提醒\nspecialist 强调专门知识；consultant 强调提供建议的角色。\n雅思应用\n听力 | 理解培训与咨询场景\n轮到你了\n正在跟随师傅学习技能的人，用本卡哪个词？\n第19章 社会角色 · 原创例句与练习 · 非真题\nI'll show you how to handle this part, step by step.\n我来一步步示范这一部分的处理方法。\nLet's review the overall project plan together.\n我们一起评估一下整体项目计划吧。",
+    "example_en": "A specialist advised the apprentice, and a consultant reviewed the project.",
+    "example_zh": "专家指导学徒，顾问评估项目。",
+    "examples": [
+      {
+        "en": "A specialist advised the apprentice, and a consultant reviewed the project.",
+        "zh": "专家指导学徒，顾问评估项目。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "specialist 强调专门知识；consultant 强调提供建议的角色。",
+    "scene": "Art restoration studio: adult apprentice learns practical work from experienced specialist; consultant reviews broader project plan with staff. No chemical techniques or procedural instructions. Roles can overlap, no fixed universal hierarchy.",
+    "palette": "修复工作室赭棕、专业图稿青蓝。",
+    "ielts": "听力 | 理解培训与咨询场景",
+    "practice": "正在跟随师傅学习技能的人，用本卡哪个词？",
+    "answer": "apprentice",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/apprentice",
+      "https://dictionary.cambridge.org/dictionary/english/specialist",
+      "https://dictionary.cambridge.org/dictionary/english/consultant"
+    ],
+    "image": "previews/42.webp"
+  },
+  {
+    "id": "43",
+    "page": 43,
+    "title": "银幕角色与电影工作者",
+    "kind": "scene",
+    "targets": [
+      "hero",
+      "heroine",
+      "actress",
+      "director"
+    ],
+    "labels": [
+      {
+        "word": "hero",
+        "pos": "n.",
+        "zh": "男主角；英雄"
+      },
+      {
+        "word": "heroine",
+        "pos": "n.",
+        "zh": "女主角；女英雄"
+      },
+      {
+        "word": "actress",
+        "pos": "n.",
+        "zh": "女演员"
+      },
+      {
+        "word": "director",
+        "pos": "n.",
+        "zh": "导演"
+      }
+    ],
+    "sources": [
+      {
+        "word": "hero",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "heroine",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "actress",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "director",
+        "physical_page": 260,
+        "printed_page": 249
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 43\n场景词群 | 社会角色\n银幕角色与电影工作者\nhero  n.  男主角；英雄\nheroine  n.  女主角；女英雄\nactress  n.  女演员\ndirector  n.  导演\n放进句子里\nThe director discussed the heroine's role with the actress.\n导演与女演员讨论女主角的角色。\n用法提醒\nactress 指演员；heroine 可指女主角。hero 也可泛指英雄。\n雅思应用\n阅读 | 区分作品角色与创作人员\n轮到你了\n女主角是 heroine，扮演她的女演员用哪个词？\n第19章 社会角色 · 原创例句与练习 · 非真题\nLet's talk about the heroine's role in this scene.",
+    "example_en": "The director discussed the heroine's role with the actress.",
+    "example_zh": "导演与女演员讨论女主角的角色。",
+    "examples": [
+      {
+        "en": "The director discussed the heroine's role with the actress.",
+        "zh": "导演与女演员讨论女主角的角色。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "actress 指演员；heroine 可指女主角。hero 也可泛指英雄。",
+    "scene": "Fictional film studio: actress in everyday rehearsal costume discusses screenplay with director behind camera; a large visible storyboard or projection contains fictional hero and heroine as STORY characters, distinct from real performer at work. Precise leaders avoid role/actor confusion.",
+    "palette": "银幕深蓝、片场暖灯金。",
+    "ielts": "阅读 | 区分作品角色与创作人员",
+    "practice": "女主角是 heroine，扮演她的女演员用哪个词？",
+    "answer": "actress",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/hero",
+      "https://dictionary.cambridge.org/dictionary/english/heroine",
+      "https://dictionary.cambridge.org/dictionary/english/actress",
+      "https://dictionary.cambridge.org/dictionary/english/director"
+    ],
+    "image": "previews/43.webp"
+  },
+  {
+    "id": "44",
+    "page": 44,
+    "title": "chancellor",
+    "kind": "word",
+    "targets": [
+      "chancellor"
+    ],
+    "labels": [
+      {
+        "word": "chancellor",
+        "pos": "n.",
+        "zh": "某些高级官员；大学校长"
+      }
+    ],
+    "sources": [
+      {
+        "word": "chancellor",
+        "physical_page": 260,
+        "printed_page": 249
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 44\n单词精讲 | 社会角色\nchancellor\n/'tʃɑ:n.səl.ə/  n.\n某些高级官员；大学校长\n可指某些国家的政府首脑、大臣或大学的领导职务。\n放进句子里\nThe article explains the chancellor's responsibilities.\n文章解释这位大学校长的职责。\n常用搭配\na university chancellor  一位大学校长\nthe German chancellor  德国总理\nthe chancellor's responsibilities  校长的职责\n用法提醒\n具体职务取决于国家或机构，不能一律译成同一个职位。\n雅思应用\n阅读 | 根据机构背景判断职务\n轮到你了\n遇到 chancellor，应先看人物外貌还是机构语境？\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The article explains the chancellor's responsibilities.",
+    "example_zh": "文章解释这位大学校长的职责。",
+    "examples": [
+      {
+        "en": "The article explains the chancellor's responsibilities.",
+        "zh": "文章解释这位大学校长的职责。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a university chancellor",
+        "一位大学校长"
+      ],
+      [
+        "the German chancellor",
+        "德国总理"
+      ],
+      [
+        "the chancellor's responsibilities",
+        "校长的职责"
+      ]
+    ],
+    "notes": "具体职务取决于国家或机构，不能一律译成同一个职位。",
+    "scene": "Fictional university ceremony as main scene, with university leader welcoming graduates; small non-current generic institutional document vignette suggests government context. No named real politician or claimed universal duties. Meaning depends on country and institution.",
+    "palette": "大学礼堂深蓝、仪式金。",
+    "ielts": "阅读 | 根据机构背景判断职务",
+    "practice": "遇到 chancellor，应先看人物外貌还是机构语境？",
+    "answer": "先看国家和机构语境。",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/chancellor"
+    ],
+    "ipa": "/ˈtʃɑːn.səl.ə/",
+    "definition": "可指某些国家的政府首脑、大臣或大学的领导职务。",
+    "image": "previews/44.webp"
+  },
+  {
+    "id": "45",
+    "page": 45,
+    "title": "commander",
+    "kind": "word",
+    "targets": [
+      "commander"
+    ],
+    "labels": [
+      {
+        "word": "commander",
+        "pos": "n.",
+        "zh": "指挥官；司令官"
+      }
+    ],
+    "sources": [
+      {
+        "word": "commander",
+        "physical_page": 260,
+        "printed_page": 249
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 45\n单词精讲 | 社会角色\ncommander\n/kə'mɑ:n.də/  n.\n指挥官；司令官\n负责指挥某支部队或某项行动的人。\n放进句子里\nThe exhibition tells the story of a naval commander.\n展览讲述了一位海军指挥官的故事。\n常用搭配\na naval commander  一位海军指挥官\na military commander  一位军事指挥官\nthe commander's role  指挥官的职责\n用法提醒\ncommander 指指挥者；具体职衔依语境而定。\n雅思应用\n阅读 | 理解历史人物职务\n轮到你了\n用 naval commander 写一句展览介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The exhibition tells the story of a naval commander.",
+    "example_zh": "展览讲述了一位海军指挥官的故事。",
+    "examples": [
+      {
+        "en": "The exhibition tells the story of a naval commander.",
+        "zh": "展览讲述了一位海军指挥官的故事。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a naval commander",
+        "一位海军指挥官"
+      ],
+      [
+        "a military commander",
+        "一位军事指挥官"
+      ],
+      [
+        "the commander's role",
+        "指挥官的职责"
+      ]
+    ],
+    "notes": "commander 指指挥者；具体职衔依语境而定。",
+    "scene": "Fictional naval history museum: adult commander portrait, old ship exterior and crew archive, clearly an exhibition not a tactical map. No weapons operation, real insignia, current conflict or named leader.",
+    "palette": "海军历史深蓝、档案铜金。",
+    "ielts": "阅读 | 理解历史人物职务",
+    "practice": "用 naval commander 写一句展览介绍。",
+    "answer": "The museum has a portrait of a naval commander.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/commander"
+    ],
+    "ipa": "/kəˈmɑːn.də/",
+    "definition": "负责指挥某支部队或某项行动的人。",
+    "image": "previews/45.webp"
+  },
+  {
+    "id": "46",
+    "page": 46,
+    "title": "支持者、代表与议事组织",
+    "kind": "scene",
+    "targets": [
+      "proponent",
+      "committee",
+      "council",
+      "delegate"
+    ],
+    "labels": [
+      {
+        "word": "proponent",
+        "pos": "n.",
+        "zh": "支持者；倡议者"
+      },
+      {
+        "word": "committee",
+        "pos": "n.",
+        "zh": "委员会"
+      },
+      {
+        "word": "council",
+        "pos": "n.",
+        "zh": "议会；理事会"
+      },
+      {
+        "word": "delegate",
+        "pos": "n.",
+        "zh": "代表"
+      }
+    ],
+    "sources": [
+      {
+        "word": "proponent",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "committee",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "council",
+        "physical_page": 260,
+        "printed_page": 249
+      },
+      {
+        "word": "delegate",
+        "physical_page": 260,
+        "printed_page": 249
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 46\n场景词群 | 社会角色\n支持者、代表与议事组织\nproponent  n.  支持者；倡议者\ncommittee  n.  委员会\ncouncil  n.  议会；理事会\ndelegate  n.  代表\n放进句子里\nA delegate presented the committee's proposal to the council.\n一位代表向理事会提交了委员会的提案。\n用法提醒\nproponent of 表示某观点的支持者；两类组织的职责依语境而异。\n雅思应用\n阅读 | 区分个人角色与集体组织\n轮到你了\n代表委员会发言的人，本卡用哪个词？\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "A delegate presented the committee's proposal to the council.",
+    "example_zh": "一位代表向理事会提交了委员会的提案。",
+    "examples": [
+      {
+        "en": "A delegate presented the committee's proposal to the council.",
+        "zh": "一位代表向理事会提交了委员会的提案。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "proponent of 表示某观点的支持者；两类组织的职责依语境而异。",
+    "scene": "Fictional community park proposal meeting: committee at a small project table sends a delegate to a distinct wider council roundtable; proponent supports garden plan with clear thumbs-up to proposal illustration. Organisational brackets for collective bodies; person leader for delegate and proponent. Not a universal governmental hierarchy.",
+    "palette": "公园提案叶绿、议事厅木金。",
+    "ielts": "阅读 | 区分个人角色与集体组织",
+    "practice": "代表委员会发言的人，本卡用哪个词？",
+    "answer": "delegate",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/proponent",
+      "https://dictionary.cambridge.org/dictionary/english/committee",
+      "https://dictionary.cambridge.org/dictionary/english/council",
+      "https://dictionary.cambridge.org/dictionary/english/delegate"
+    ],
+    "image": "previews/46.webp"
+  },
+  {
+    "id": "47",
+    "page": 47,
+    "title": "兽医场景中的人物与记录",
+    "kind": "scene",
+    "targets": [
+      "veterinary",
+      "nurse",
+      "sex",
+      "female"
+    ],
+    "labels": [
+      {
+        "word": "veterinary",
+        "pos": "adj.",
+        "zh": "兽医的"
+      },
+      {
+        "word": "nurse",
+        "pos": "n.",
+        "zh": "护士"
+      },
+      {
+        "word": "sex",
+        "pos": "n.",
+        "zh": "生理性别"
+      },
+      {
+        "word": "female",
+        "pos": "adj.",
+        "zh": "雌性的"
+      }
+    ],
+    "sources": [
+      {
+        "word": "veterinary",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "nurse",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "sex",
+        "physical_page": 253,
+        "printed_page": 242
+      },
+      {
+        "word": "female",
+        "physical_page": 253,
+        "printed_page": 242
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 47\n场景词群 | 社会角色\n兽医场景中的人物与记录\nveterinary  adj.  兽医的\nnurse  n.  护士\nsex  n.  生理性别\nfemale  adj.  雌性的\n放进句子里\nThe veterinary nurse recorded the cat's sex as female.\n兽医诊所的护士把这只猫的性别记录为雌性。\n用法提醒\nveterinary 是形容词；female 此处表示雌性的。\n雅思应用\n听力 | 记录动物档案中的基本信息\n轮到你了\n例句中 veterinary 是名词还是形容词？\n第19章 社会角色 · 原创例句与练习 · 非真题\nVeterinary Clinic\nAnimal record\nSex: female\nveterinary adj. 兽医的",
+    "example_en": "The veterinary nurse recorded the cat's sex as female.",
+    "example_zh": "兽医诊所的护士把这只猫的性别记录为雌性。",
+    "examples": [
+      {
+        "en": "The veterinary nurse recorded the cat's sex as female.",
+        "zh": "兽医诊所的护士把这只猫的性别记录为雌性。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "veterinary 是形容词；female 此处表示雌性的。",
+    "scene": "Fictional veterinary clinic reception with calm cat and adult veterinary nurse recording provided information. Nurse leader to professional; veterinary leader brackets clinic context; sex leader to large cat record field Sex; female leader to provided field value female, not inferred from coat colour. Required exact record text Animal record / Sex: female. No medical procedure or advice.",
+    "palette": "兽医诊所清青、猫咪毛色暖赭。",
+    "ielts": "听力 | 记录动物档案中的基本信息",
+    "practice": "例句中 veterinary 是名词还是形容词？",
+    "answer": "形容词。",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/veterinary",
+      "https://dictionary.cambridge.org/dictionary/english/nurse",
+      "https://dictionary.cambridge.org/dictionary/english/sex",
+      "https://dictionary.cambridge.org/dictionary/english/female"
+    ],
+    "image": "previews/47.webp"
+  },
+  {
+    "id": "48",
+    "page": 48,
+    "title": "counsellor",
+    "kind": "word",
+    "targets": [
+      "counsellor"
+    ],
+    "labels": [
+      {
+        "word": "counsellor",
+        "pos": "n.",
+        "zh": "辅导顾问；咨询顾问"
+      }
+    ],
+    "sources": [
+      {
+        "word": "counsellor",
+        "physical_page": 261,
+        "printed_page": 250
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 48\n单词精讲 | 社会角色\ncounsellor\n/'kaʊn.səl.ə/  n.\n辅导顾问；咨询顾问\n通过交谈提供建议或帮助的人。\n放进句子里\nThe counsellor helped her discuss her study options.\n顾问帮助她讨论学习选择。\n常用搭配\na school counsellor  学校辅导顾问\na careers counsellor  职业顾问\nspeak to a counsellor  与顾问交谈\n用法提醒\n保留英式拼写 counsellor；councillor 则是议员等另一词。\n雅思应用\n听力 | 理解课程咨询中的建议\n轮到你了\n用 counsellor 写一句课程咨询经历。\n第19章 社会角色 · 原创例句与练习 · 非真题\nStudy Pathway\nArts Courses\nScience Courses\nBusiness Courses",
+    "example_en": "The counsellor helped her discuss her study options.",
+    "example_zh": "顾问帮助她讨论学习选择。",
+    "examples": [
+      {
+        "en": "The counsellor helped her discuss her study options.",
+        "zh": "顾问帮助她讨论学习选择。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a school counsellor",
+        "学校辅导顾问"
+      ],
+      [
+        "a careers counsellor",
+        "职业顾问"
+      ],
+      [
+        "speak to a counsellor",
+        "与顾问交谈"
+      ]
+    ],
+    "notes": "保留英式拼写 counsellor；councillor 则是议员等另一词。",
+    "scene": "School careers advice meeting with adult student and counsellor discussing course options using several brochures and a branching study pathway. Supportive conversation, no diagnosis or promised therapeutic outcome.",
+    "palette": "课程咨询湖蓝、选择路径暖橙。",
+    "ielts": "听力 | 理解课程咨询中的建议",
+    "practice": "用 counsellor 写一句课程咨询经历。",
+    "answer": "I spoke to the counsellor about my course options.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/counsellor"
+    ],
+    "ipa": "/ˈkaʊn.səl.ə/",
+    "definition": "通过交谈提供建议或帮助的人。",
+    "image": "previews/48.webp"
+  },
+  {
+    "id": "49",
+    "page": 49,
+    "title": "律师称谓看地区语境",
+    "kind": "contrast",
+    "targets": [
+      "solicitor",
+      "attorney"
+    ],
+    "labels": [
+      {
+        "word": "solicitor",
+        "pos": "n.",
+        "zh": "事务律师（英等地）"
+      },
+      {
+        "word": "attorney",
+        "pos": "n.",
+        "zh": "律师（美常用）"
+      }
+    ],
+    "sources": [
+      {
+        "word": "solicitor",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "attorney",
+        "physical_page": 261,
+        "printed_page": 250
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 49\n词义辨析 | 社会角色\n律师称谓看地区语境\nsolicitor  n.  事务律师（英等地）\nattorney  n.  律师（美常用）\n放进句子里\nThe article uses solicitor in a British context and attorney in an American one.\n文章在英式语境中用 solicitor，在美式语境中用 attorney。\n用法提醒\n地区用词有差异，不应机械理解为高低职级。\n雅思应用\n阅读 | 根据地区背景理解职业名称\n轮到你了\n美式语境中常表示律师的是 solicitor 还是 attorney？\n第19章 社会角色 · 原创例句与练习 · 非真题\n英式语境\n美式语境\nAs your solicitor, I can advise you on your options.\nAs your attorney, I can advise you on your options.",
+    "example_en": "The article uses solicitor in a British context and attorney in an American one.",
+    "example_zh": "文章在英式语境中用 solicitor，在美式语境中用 attorney。",
+    "examples": [
+      {
+        "en": "The article uses solicitor in a British context and attorney in an American one.",
+        "zh": "文章在英式语境中用 solicitor，在美式语境中用 attorney。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "地区用词有差异，不应机械理解为高低职级。",
+    "scene": "Language classroom compares two fictional professional office scenes, explicitly captions 英式语境 and 美式语境. Both people advise clients professionally, no supposed superior rank or rigid difference in rights/permissions. No actual legal rules or documents.",
+    "palette": "英式书房墨绿、美式办公室湖蓝。",
+    "ielts": "阅读 | 根据地区背景理解职业名称",
+    "practice": "美式语境中常表示律师的是 solicitor 还是 attorney？",
+    "answer": "attorney",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/solicitor",
+      "https://dictionary.cambridge.org/dictionary/english/attorney"
+    ],
+    "image": "previews/49.webp"
+  },
+  {
+    "id": "50",
+    "page": 50,
+    "title": "umpire",
+    "kind": "word",
+    "targets": [
+      "umpire"
+    ],
+    "labels": [
+      {
+        "word": "umpire",
+        "pos": "n.",
+        "zh": "裁判员"
+      }
+    ],
+    "sources": [
+      {
+        "word": "umpire",
+        "physical_page": 261,
+        "printed_page": 250
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 50\n单词精讲 | 社会角色\numpire\n/'ʌm.paɪə/  n.\n裁判员\n在网球、板球等运动中执行裁判职责的人。\n放进句子里\nThe umpire watched the match from a high chair.\n裁判员坐在高椅上观看比赛。\n常用搭配\na chair umpire  主裁判\na baseball umpire  棒球裁判员\nthe umpire's decision  裁判员的判定\n用法提醒\n并非所有运动都用 umpire，需结合具体项目。\n雅思应用\n听力 | 理解体育比赛中的人物\n轮到你了\n用 umpire 写一句网球比赛场景。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The umpire watched the match from a high chair.",
+    "example_zh": "裁判员坐在高椅上观看比赛。",
+    "examples": [
+      {
+        "en": "The umpire watched the match from a high chair.",
+        "zh": "裁判员坐在高椅上观看比赛。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a chair umpire",
+        "主裁判"
+      ],
+      [
+        "a baseball umpire",
+        "棒球裁判员"
+      ],
+      [
+        "the umpire's decision",
+        "裁判员的判定"
+      ]
+    ],
+    "notes": "并非所有运动都用 umpire，需结合具体项目。",
+    "scene": "Fictional tennis match with umpire on elevated chair watching court and players, exact role explained by observation and chair position. No real athlete, result or current tournament; no technical rule claims.",
+    "palette": "网球草绿、裁判椅钴蓝。",
+    "ielts": "听力 | 理解体育比赛中的人物",
+    "practice": "用 umpire 写一句网球比赛场景。",
+    "answer": "The umpire watched the players carefully.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/umpire"
+    ],
+    "ipa": "/ˈʌm.paɪə/",
+    "definition": "在网球、板球等运动中执行裁判职责的人。",
+    "image": "previews/50.webp"
+  },
+  {
+    "id": "51",
+    "page": 51,
+    "title": "社区里的职业",
+    "kind": "scene",
+    "targets": [
+      "fireman",
+      "gardener",
+      "fisherman",
+      "butcher"
+    ],
+    "labels": [
+      {
+        "word": "fireman",
+        "pos": "n.",
+        "zh": "消防员"
+      },
+      {
+        "word": "gardener",
+        "pos": "n.",
+        "zh": "园丁"
+      },
+      {
+        "word": "fisherman",
+        "pos": "n.",
+        "zh": "渔民"
+      },
+      {
+        "word": "butcher",
+        "pos": "n.",
+        "zh": "肉贩；屠夫"
+      }
+    ],
+    "sources": [
+      {
+        "word": "fireman",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "gardener",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "fisherman",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "butcher",
+        "physical_page": 261,
+        "printed_page": 250
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 51\n场景词群 | 社会角色\n社区里的职业\nfireman  n.  消防员\ngardener  n.  园丁\nfisherman  n.  渔民\nbutcher  n.  肉贩；屠夫\n放进句子里\nThe gardener worked near the market as the fisherman brought in his catch.\n渔民带来渔获时，园丁正在市场附近工作。\n用法提醒\nfireman 现代也常用 firefighter；gardener 指园丁。\n雅思应用\n听力 | 识别社区职业与工作场所\n轮到你了\n照看花园的人，本卡用哪个词？\n第19章 社会角色 · 原创例句与练习 · 非真题\nI've brought a fresh catch this morning.\n我今天带来了新鲜的渔获。\nGreat! I'll prepare some cuts for the market.\n太好了！我来切好一些肉品供市场销售。",
+    "example_en": "The gardener worked near the market as the fisherman brought in his catch.",
+    "example_zh": "渔民带来渔获时，园丁正在市场附近工作。",
+    "examples": [
+      {
+        "en": "The gardener worked near the market as the fisherman brought in his catch.",
+        "zh": "渔民带来渔获时，园丁正在市场附近工作。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "fireman 现代也常用 firefighter；gardener 指园丁。",
+    "scene": "Rich neighbourhood morning panorama: fictional male fireman checks station vehicle exterior without procedures, gardener tends public plants, fisherman arrives with catch baskets, butcher serves pre-cut meat in shop. No gore, dangerous operations or assumption that all jobs are male; gardener and butcher can be women. Leaders precise in connected street scene.",
+    "palette": "消防站砖红、花园鲜绿、鱼市海蓝。",
+    "ielts": "听力 | 识别社区职业与工作场所",
+    "practice": "照看花园的人，本卡用哪个词？",
+    "answer": "gardener",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/fireman",
+      "https://dictionary.cambridge.org/dictionary/english/gardener",
+      "https://dictionary.cambridge.org/dictionary/english/fisherman",
+      "https://dictionary.cambridge.org/dictionary/english/butcher"
+    ],
+    "image": "previews/51.webp"
+  },
+  {
+    "id": "52",
+    "page": 52,
+    "title": "理发师与一次理发",
+    "kind": "scene",
+    "targets": [
+      "barber",
+      "haircut"
+    ],
+    "labels": [
+      {
+        "word": "barber",
+        "pos": "n.",
+        "zh": "理发师"
+      },
+      {
+        "word": "haircut",
+        "pos": "n.",
+        "zh": "理发；发型"
+      }
+    ],
+    "sources": [
+      {
+        "word": "barber",
+        "physical_page": 261,
+        "printed_page": 250
+      },
+      {
+        "word": "haircut",
+        "physical_page": 261,
+        "printed_page": 250
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 52\n场景词群 | 社会角色\n理发师与一次理发\nbarber  n.  理发师\nhaircut  n.  理发；发型\n放进句子里\nThe barber gave him a neat haircut.\n理发师给他剪了一个整齐的发型。\n用法提醒\nhaircut 是名词；have a haircut 表示理发。\n雅思应用\n听力 | 理解生活服务预约\n轮到你了\n补全：I need to have a ____.（理发）\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The barber gave him a neat haircut.",
+    "example_zh": "理发师给他剪了一个整齐的发型。",
+    "examples": [
+      {
+        "en": "The barber gave him a neat haircut.",
+        "zh": "理发师给他剪了一个整齐的发型。",
+        "original": true
+      }
+    ],
+    "collocations": [],
+    "notes": "haircut 是名词；have a haircut 表示理发。",
+    "scene": "Fictional barbershop, barber at work with safe ordinary scissors, before-and-after hairstyle visible in mirror/photo and satisfied adult customer. barber points to worker; haircut brackets new hairstyle and service result, not a verb tag.",
+    "palette": "理发店铜棕、镜面清青。",
+    "ielts": "听力 | 理解生活服务预约",
+    "practice": "补全：I need to have a ____.（理发）",
+    "answer": "haircut",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/barber",
+      "https://dictionary.cambridge.org/dictionary/english/haircut"
+    ],
+    "image": "previews/52.webp"
+  },
+  {
+    "id": "53",
+    "page": 53,
+    "title": "groom",
+    "kind": "word",
+    "targets": [
+      "groom"
+    ],
+    "labels": [
+      {
+        "word": "groom",
+        "pos": "n.",
+        "zh": "马夫；新郎"
+      }
+    ],
+    "sources": [
+      {
+        "word": "groom",
+        "physical_page": 262,
+        "printed_page": 251
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 53\n单词精讲 | 社会角色\ngroom\n/ɡru:m/  n.\n马夫；新郎\n可指照料马匹的人，也可指婚礼中的新郎。\n放进句子里\nThe groom brushed the horse before the show.\n马夫在表演前给马刷毛。\n常用搭配\na head groom  马房主管\nthe bride and groom  新娘与新郎\ngroom a horse  给马梳毛\n用法提醒\n根据语境区分马夫与新郎；groom 也可作动词表示梳理。\n雅思应用\n阅读 | 根据动作判断一词多义\n轮到你了\n例句中的 groom 是新郎还是马夫？\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The groom brushed the horse before the show.",
+    "example_zh": "马夫在表演前给马刷毛。",
+    "examples": [
+      {
+        "en": "The groom brushed the horse before the show.",
+        "zh": "马夫在表演前给马刷毛。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "a head groom",
+        "马房主管"
+      ],
+      [
+        "the bride and groom",
+        "新娘与新郎"
+      ],
+      [
+        "groom a horse",
+        "给马梳毛"
+      ]
+    ],
+    "notes": "根据语境区分马夫与新郎；groom 也可作动词表示梳理。",
+    "scene": "Main fictional horse show stable: professional adult groom brushes a calm horse, purposeful horse care. Small clearly separate wedding photo shows bride and groom, indicating different contextual meaning. No sexual or manipulative sense, no procedure instructions.",
+    "palette": "马厩栗棕、婚礼相片暖金。",
+    "ielts": "阅读 | 根据动作判断一词多义",
+    "practice": "例句中的 groom 是新郎还是马夫？",
+    "answer": "马夫。",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/groom"
+    ],
+    "ipa": "/ɡruːm/",
+    "definition": "可指照料马匹的人，也可指婚礼中的新郎。",
+    "image": "previews/53.webp"
+  },
+  {
+    "id": "54",
+    "page": 54,
+    "title": "toil",
+    "kind": "word",
+    "targets": [
+      "toil"
+    ],
+    "labels": [
+      {
+        "word": "toil",
+        "pos": "v.",
+        "zh": "辛勤劳作"
+      }
+    ],
+    "sources": [
+      {
+        "word": "toil",
+        "physical_page": 262,
+        "printed_page": 251
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 54\n单词精讲 | 社会角色\ntoil\n/tɔɪl/  v.\n辛勤劳作\n持续付出艰苦的体力或脑力劳动。\n放进句子里\nThey toiled for weeks to restore the garden.\n他们辛勤劳作数周，修复了花园。\n常用搭配\ntoil in the fields  在田间辛勤劳作\nyears of toil  多年的辛劳\nthe toil of daily life  日常生活的辛劳\n用法提醒\ntoil 也可作名词，表示辛劳。\n雅思应用\n写作 | 描述持续投入与变化\n轮到你了\n用 toil 写一句修复花园的经历。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "They toiled for weeks to restore the garden.",
+    "example_zh": "他们辛勤劳作数周，修复了花园。",
+    "examples": [
+      {
+        "en": "They toiled for weeks to restore the garden.",
+        "zh": "他们辛勤劳作数周，修复了花园。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "toil in the fields",
+        "在田间辛勤劳作"
+      ],
+      [
+        "years of toil",
+        "多年的辛劳"
+      ],
+      [
+        "the toil of daily life",
+        "日常生活的辛劳"
+      ]
+    ],
+    "notes": "toil 也可作名词，表示辛劳。",
+    "scene": "Adults work hard over several weeks to restore a community garden after bad weather, mud on boots and visible progress from damaged beds to thriving garden. Effort and passage of time, not exploitation spectacle. No specific dangerous technique.",
+    "palette": "劳作泥土棕、恢复后的鲜绿。",
+    "ielts": "写作 | 描述持续投入与变化",
+    "practice": "用 toil 写一句修复花园的经历。",
+    "answer": "The volunteers toiled in the garden all weekend.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/toil"
+    ],
+    "ipa": "/tɔɪl/",
+    "definition": "持续付出艰苦的体力或脑力劳动。",
+    "image": "previews/54.webp"
+  },
+  {
+    "id": "55",
+    "page": 55,
+    "title": "hostage",
+    "kind": "word",
+    "targets": [
+      "hostage"
+    ],
+    "labels": [
+      {
+        "word": "hostage",
+        "pos": "n.",
+        "zh": "人质"
+      }
+    ],
+    "sources": [
+      {
+        "word": "hostage",
+        "physical_page": 262,
+        "printed_page": 251
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 55\n单词精讲 | 社会角色\nhostage\n/'hɒs.tɪdʒ/  n.\n人质\n被扣押以迫使他人答应条件的人。\n放进句子里\nThe novel ends with the hostage returning home.\n小说以人质回到家中结束。\n常用搭配\nfree a hostage  释放人质\nhold someone hostage  扣押某人作为人质\nthe release of a hostage  一名人质的获释\n用法提醒\n关注语境与人物处境，不把身份当作外貌特征。\n雅思应用\n阅读 | 理解故事中的人物处境\n轮到你了\n用 hostage 写一句虚构小说结局。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The novel ends with the hostage returning home.",
+    "example_zh": "小说以人质回到家中结束。",
+    "examples": [
+      {
+        "en": "The novel ends with the hostage returning home.",
+        "zh": "小说以人质回到家中结束。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "free a hostage",
+        "释放人质"
+      ],
+      [
+        "hold someone hostage",
+        "扣押某人作为人质"
+      ],
+      [
+        "the release of a hostage",
+        "一名人质的获释"
+      ]
+    ],
+    "notes": "关注语境与人物处境，不把身份当作外貌特征。",
+    "scene": "Fictional novel ending: adult former hostage returns home to family in relief. Small non-graphic closed-door memory silhouette establishes captivity in story; no restraints, guns, ransom instructions or real news. No inferring real victim identity from appearance.",
+    "palette": "被困回忆冷灰蓝、回家重逢暖金。",
+    "ielts": "阅读 | 理解故事中的人物处境",
+    "practice": "用 hostage 写一句虚构小说结局。",
+    "answer": "The hostage returns home at the end of the story.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/hostage"
+    ],
+    "ipa": "/ˈhɒs.tɪdʒ/",
+    "definition": "被扣押以迫使他人答应条件的人。",
+    "image": "previews/55.webp"
+  },
+  {
+    "id": "56",
+    "page": 56,
+    "title": "beggar",
+    "kind": "word",
+    "targets": [
+      "beggar"
+    ],
+    "labels": [
+      {
+        "word": "beggar",
+        "pos": "n.",
+        "zh": "乞讨者"
+      }
+    ],
+    "sources": [
+      {
+        "word": "beggar",
+        "physical_page": 262,
+        "printed_page": 251
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 56\n单词精讲 | 社会角色\nbeggar\n/'beɡ.ə/  n.\n乞讨者\n向别人乞求钱或食物的人。\n放进句子里\nThe novel gives a voice to a beggar in the city.\n小说让城市里的一位乞讨者发出自己的声音。\n常用搭配\nhelp a beggar  帮助一位乞讨者\na beggar in the street  街上的乞讨者\nbeg for food  乞求食物\n用法提醒\nbeggar 指乞讨者，不等同于所有无家可归者。\n雅思应用\n阅读 | 理解文学中的社会处境\n轮到你了\n用 beggar 写一句虚构人物介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The novel gives a voice to a beggar in the city.",
+    "example_zh": "小说让城市里的一位乞讨者发出自己的声音。",
+    "examples": [
+      {
+        "en": "The novel gives a voice to a beggar in the city.",
+        "zh": "小说让城市里的一位乞讨者发出自己的声音。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "help a beggar",
+        "帮助一位乞讨者"
+      ],
+      [
+        "a beggar in the street",
+        "街上的乞讨者"
+      ],
+      [
+        "beg for food",
+        "乞求食物"
+      ]
+    ],
+    "notes": "beggar 指乞讨者，不等同于所有无家可归者。",
+    "scene": "Respectful historical novel scene: adult asks passers-by for food in a city street; another adult listens at eye level. Rich personal dignity, not dirty caricature or coins being thrown. Fictional story establishes begging action, do not label all homeless people beggars.",
+    "palette": "历史街巷灰赭、倾听援助暖橙。",
+    "ielts": "阅读 | 理解文学中的社会处境",
+    "practice": "用 beggar 写一句虚构人物介绍。",
+    "answer": "The story is told by a beggar in the old city.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/beggar"
+    ],
+    "ipa": "/ˈbeɡ.ə/",
+    "definition": "向别人乞求钱或食物的人。",
+    "image": "previews/56.webp"
+  },
+  {
+    "id": "57",
+    "page": 57,
+    "title": "slave",
+    "kind": "word",
+    "targets": [
+      "slave"
+    ],
+    "labels": [
+      {
+        "word": "slave",
+        "pos": "n.",
+        "zh": "奴隶"
+      }
+    ],
+    "sources": [
+      {
+        "word": "slave",
+        "physical_page": 262,
+        "printed_page": 251
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 57\n单词精讲 | 社会角色\nslave\n/sleɪv/  n.\n奴隶\n被剥夺自由、被当作财产对待的人。\n放进句子里\nThe exhibition tells the story of a person who was kept as a slave.\n展览讲述了一个被当作奴隶的人。\n常用搭配\nbe kept as a slave  被当作奴隶\nthe slave trade  奴隶贸易\nan enslaved person  被奴役的人\n用法提醒\n也可用 enslaved person，突出被奴役的处境。\n雅思应用\n阅读 | 理解历史叙事中的人物处境\n轮到你了\n用 kept as a slave 写一句历史展览介绍。\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The exhibition tells the story of a person who was kept as a slave.",
+    "example_zh": "展览讲述了一个被当作奴隶的人。",
+    "examples": [
+      {
+        "en": "The exhibition tells the story of a person who was kept as a slave.",
+        "zh": "展览讲述了一个被当作奴隶的人。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "be kept as a slave",
+        "被当作奴隶"
+      ],
+      [
+        "the slave trade",
+        "奴隶贸易"
+      ],
+      [
+        "an enslaved person",
+        "被奴役的人"
+      ]
+    ],
+    "notes": "也可用 enslaved person，突出被奴役的处境。",
+    "scene": "Historical museum narrative: dignified diverse adults denied freedom in a historical work compound, closed gate and archival objects show oppression; modern visitors reflect. No gore, bodily restraints, racial caricature or endorsement. Person-centred, no fabricated named event/statistic.",
+    "palette": "被剥夺自由的灰褐、档案见证的琥珀金。",
+    "ielts": "阅读 | 理解历史叙事中的人物处境",
+    "practice": "用 kept as a slave 写一句历史展览介绍。",
+    "answer": "The exhibition describes people who were kept as slaves.",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/slave"
+    ],
+    "ipa": "/sleɪv/",
+    "definition": "被剥夺自由、被当作财产对待的人。",
+    "image": "previews/57.webp"
+  },
+  {
+    "id": "58",
+    "page": 58,
+    "title": "coward",
+    "kind": "word",
+    "targets": [
+      "coward"
+    ],
+    "labels": [
+      {
+        "word": "coward",
+        "pos": "n.",
+        "zh": "胆小鬼；懦夫"
+      }
+    ],
+    "sources": [
+      {
+        "word": "coward",
+        "physical_page": 262,
+        "printed_page": 251
+      }
+    ],
+    "display_text": "IELTS 词汇手记 | 58\n单词精讲 | 社会角色\ncoward\n/'kaʊ.əd/  n.\n胆小鬼；懦夫\n因害怕而退缩的人，是带贬义的评价。\n放进句子里\nThe narrator calls the character a coward.\n叙述者称这个角色为懦夫。\n常用搭配\ncall someone a coward  称某人为懦夫\nact like a coward  表现得像个懦夫\ncowardly behaviour  怯懦的行为\n用法提醒\ncoward 带贬义，要辨认评价者和叙述语气。\n雅思应用\n阅读 | 区分人物事实与叙述评价\n轮到你了\ncoward 是中性身份称谓，还是带评价色彩的词？\n第19章 社会角色 · 原创例句与练习 · 非真题",
+    "example_en": "The narrator calls the character a coward.",
+    "example_zh": "叙述者称这个角色为懦夫。",
+    "examples": [
+      {
+        "en": "The narrator calls the character a coward.",
+        "zh": "叙述者称这个角色为懦夫。",
+        "original": true
+      }
+    ],
+    "collocations": [
+      [
+        "call someone a coward",
+        "称某人为懦夫"
+      ],
+      [
+        "act like a coward",
+        "表现得像个懦夫"
+      ],
+      [
+        "cowardly behaviour",
+        "怯懦的行为"
+      ]
+    ],
+    "notes": "coward 带贬义，要辨认评价者和叙述语气。",
+    "scene": "Fictional illustrated stage story: character hides behind a curtain instead of admitting his own mistake while another character faces the conversation. Narrator's evaluative viewpoint is explicit, not a judgement that every fear or sensible safety choice is cowardice.",
+    "palette": "退缩阴影靛紫、面对错误的舞台暖金。",
+    "ielts": "阅读 | 区分人物事实与叙述评价",
+    "practice": "coward 是中性身份称谓，还是带评价色彩的词？",
+    "answer": "带贬义评价色彩。",
+    "reference_urls": [
+      "https://dictionary.cambridge.org/dictionary/english/coward"
+    ],
+    "ipa": "/ˈkaʊ.əd/",
+    "definition": "因害怕而退缩的人，是带贬义的评价。",
+    "image": "previews/58.webp"
+  }
+]
