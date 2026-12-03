@@ -1,8 +1,8 @@
 {
   "title": "IELTS 插画词汇手记",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "repository": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards",
-  "release_tag": "v2026.12.03-ch20",
+  "release_tag": "v2026.12.04-ch21",
   "chapters": [
     {
       "chapter": 1,
@@ -11104,9 +11104,1445 @@
           "preview": "previews/105.webp"
         }
       ]
+    },
+    {
+      "chapter": 21,
+      "title": "身心健康",
+      "status": "chapter_complete",
+      "cards": 144,
+      "headwords": 416,
+      "path": "chapters/ch21-身心健康",
+      "pdf": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.04-ch21/ch21-learning-cards.pdf",
+      "download": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.04-ch21/ch21-study-pack.zip",
+      "index": [
+        {
+          "number": 1,
+          "title": "感受、情绪与脾气",
+          "words": [
+            "feel",
+            "mood",
+            "emotion",
+            "temper"
+          ],
+          "preview": "previews/001.webp"
+        },
+        {
+          "number": 2,
+          "title": "性格与具体特质",
+          "words": [
+            "character",
+            "personality",
+            "trait"
+          ],
+          "preview": "previews/002.webp"
+        },
+        {
+          "number": 3,
+          "title": "从诚实行为理解美德",
+          "words": [
+            "virtue",
+            "honesty",
+            "sincere",
+            "trustworthy"
+          ],
+          "preview": "previews/003.webp"
+        },
+        {
+          "number": 4,
+          "title": "外貌特征与身高",
+          "words": [
+            "feature",
+            "stature"
+          ],
+          "preview": "previews/004.webp"
+        },
+        {
+          "number": 5,
+          "title": "人类与身体组织",
+          "words": [
+            "human",
+            "flesh",
+            "mankind"
+          ],
+          "preview": "previews/005.webp"
+        },
+        {
+          "number": 6,
+          "title": "骨架里的整体与部分",
+          "words": [
+            "skeleton",
+            "bone",
+            "backbone",
+            "skull"
+          ],
+          "preview": "previews/006.webp"
+        },
+        {
+          "number": 7,
+          "title": "大脑、思维与身心",
+          "words": [
+            "brain",
+            "mind",
+            "physical",
+            "mental"
+          ],
+          "preview": "previews/007.webp"
+        },
+        {
+          "number": 8,
+          "title": "肖像里的面部定位",
+          "words": [
+            "cheek",
+            "forehead",
+            "brow",
+            "eyelash"
+          ],
+          "preview": "previews/008.webp"
+        },
+        {
+          "number": 9,
+          "title": "嘴与下颌的不同位置",
+          "words": [
+            "mouth",
+            "lip",
+            "tongue",
+            "chin",
+            "jaw"
+          ],
+          "preview": "previews/009.webp"
+        },
+        {
+          "number": 10,
+          "title": "理发镜前的三个部位",
+          "words": [
+            "neck",
+            "beard",
+            "shoulder"
+          ],
+          "preview": "previews/010.webp"
+        },
+        {
+          "number": 11,
+          "title": "手臂的关节与四肢",
+          "words": [
+            "limb",
+            "elbow",
+            "wrist"
+          ],
+          "preview": "previews/011.webp"
+        },
+        {
+          "number": 12,
+          "title": "手掌、拇指与握拳",
+          "words": [
+            "palm",
+            "thumb",
+            "finger",
+            "fist"
+          ],
+          "preview": "previews/012.webp"
+        },
+        {
+          "number": 13,
+          "title": "胸腹与腰部",
+          "words": [
+            "chest",
+            "rib",
+            "abdomen",
+            "waist"
+          ],
+          "preview": "previews/013.webp"
+        },
+        {
+          "number": 14,
+          "title": "消化器官的定位",
+          "words": [
+            "organ",
+            "liver",
+            "stomach",
+            "intestine"
+          ],
+          "preview": "previews/014.webp"
+        },
+        {
+          "number": 15,
+          "title": "肺与肾：位置和系统",
+          "words": [
+            "lung",
+            "kidney"
+          ],
+          "preview": "previews/015.webp"
+        },
+        {
+          "number": 16,
+          "title": "womb",
+          "words": [
+            "womb"
+          ],
+          "preview": "previews/016.webp"
+        },
+        {
+          "number": 17,
+          "title": "腺体与激素的联系",
+          "words": [
+            "gland",
+            "hormone"
+          ],
+          "preview": "previews/017.webp"
+        },
+        {
+          "number": 18,
+          "title": "心腔与动脉",
+          "words": [
+            "chamber",
+            "artery"
+          ],
+          "preview": "previews/018.webp"
+        },
+        {
+          "number": 19,
+          "title": "肌肉与关节的配合",
+          "words": [
+            "muscle",
+            "joint"
+          ],
+          "preview": "previews/019.webp"
+        },
+        {
+          "number": 20,
+          "title": "坐姿与下肢定位",
+          "words": [
+            "thigh",
+            "knee",
+            "lap"
+          ],
+          "preview": "previews/020.webp"
+        },
+        {
+          "number": 21,
+          "title": "踝、脚跟与脚趾",
+          "words": [
+            "ankle",
+            "heel",
+            "toe"
+          ],
+          "preview": "previews/021.webp"
+        },
+        {
+          "number": 22,
+          "title": "pore",
+          "words": [
+            "pore"
+          ],
+          "preview": "previews/022.webp"
+        },
+        {
+          "number": 23,
+          "title": "刺激、神经与冲动",
+          "words": [
+            "stimulus",
+            "nerve",
+            "impulse"
+          ],
+          "preview": "previews/023.webp"
+        },
+        {
+          "number": 24,
+          "title": "pulse",
+          "words": [
+            "pulse"
+          ],
+          "preview": "previews/024.webp"
+        },
+        {
+          "number": 25,
+          "title": "视觉与视力",
+          "words": [
+            "sense",
+            "sight",
+            "eyesight",
+            "blind"
+          ],
+          "preview": "previews/025.webp"
+        },
+        {
+          "number": 26,
+          "title": "看得见、视觉的与模糊的",
+          "words": [
+            "view",
+            "visual",
+            "visible",
+            "vague"
+          ],
+          "preview": "previews/026.webp"
+        },
+        {
+          "number": 27,
+          "title": "aural",
+          "words": [
+            "aural"
+          ],
+          "preview": "previews/027.webp"
+        },
+        {
+          "number": 28,
+          "title": "dental",
+          "words": [
+            "dental"
+          ],
+          "preview": "previews/028.webp"
+        },
+        {
+          "number": 29,
+          "title": "安静、醒着与睡着",
+          "words": [
+            "quiet",
+            "awake",
+            "asleep"
+          ],
+          "preview": "previews/029.webp"
+        },
+        {
+          "number": 30,
+          "title": "哈欠、小睡与打盹",
+          "words": [
+            "yawn",
+            "nap",
+            "doze"
+          ],
+          "preview": "previews/030.webp"
+        },
+        {
+          "number": 31,
+          "title": "习惯、生活方式与节律",
+          "words": [
+            "habit",
+            "lifestyle",
+            "biorhythm"
+          ],
+          "preview": "previews/031.webp"
+        },
+        {
+          "number": 32,
+          "title": "immune",
+          "words": [
+            "immune"
+          ],
+          "preview": "previews/032.webp"
+        },
+        {
+          "number": 33,
+          "title": "设备停摆的几种说法",
+          "words": [
+            "cripple",
+            "paralyse",
+            "disable"
+          ],
+          "preview": "previews/033.webp"
+        },
+        {
+          "number": 34,
+          "title": "dumb",
+          "words": [
+            "dumb"
+          ],
+          "preview": "previews/034.webp"
+        },
+        {
+          "number": 35,
+          "title": "理智安排与夸张口语",
+          "words": [
+            "sane",
+            "insane",
+            "mad",
+            "crazy"
+          ],
+          "preview": "previews/035.webp"
+        },
+        {
+          "number": 36,
+          "title": "dwarf",
+          "words": [
+            "dwarf"
+          ],
+          "preview": "previews/036.webp"
+        },
+        {
+          "number": 37,
+          "title": "lame",
+          "words": [
+            "lame"
+          ],
+          "preview": "previews/037.webp"
+        },
+        {
+          "number": 38,
+          "title": "出生前后的人生记录",
+          "words": [
+            "pregnancy",
+            "born"
+          ],
+          "preview": "previews/038.webp"
+        },
+        {
+          "number": 39,
+          "title": "condom",
+          "words": [
+            "condom"
+          ],
+          "preview": "previews/039.webp"
+        },
+        {
+          "number": 40,
+          "title": "clone",
+          "words": [
+            "clone"
+          ],
+          "preview": "previews/040.webp"
+        },
+        {
+          "number": 41,
+          "title": "症状、疾病与感染",
+          "words": [
+            "symptom",
+            "disease",
+            "illness",
+            "infection"
+          ],
+          "preview": "previews/041.webp"
+        },
+        {
+          "number": 42,
+          "title": "疼痛、不适与呻吟",
+          "words": [
+            "pain",
+            "sore",
+            "moan",
+            "suffering"
+          ],
+          "preview": "previews/042.webp"
+        },
+        {
+          "number": 43,
+          "title": "diabetes",
+          "words": [
+            "diabetes"
+          ],
+          "preview": "previews/043.webp"
+        },
+        {
+          "number": 44,
+          "title": "hypertension",
+          "words": [
+            "hypertension"
+          ],
+          "preview": "previews/044.webp"
+        },
+        {
+          "number": 45,
+          "title": "超重与肥胖：相关而不同",
+          "words": [
+            "overweight",
+            "obesity"
+          ],
+          "preview": "previews/045.webp"
+        },
+        {
+          "number": 46,
+          "title": "insomnia",
+          "words": [
+            "insomnia"
+          ],
+          "preview": "previews/046.webp"
+        },
+        {
+          "number": 47,
+          "title": "头晕、快晕倒与失去知觉",
+          "words": [
+            "dizzy",
+            "faint",
+            "unconscious"
+          ],
+          "preview": "previews/047.webp"
+        },
+        {
+          "number": 48,
+          "title": "allergy",
+          "words": [
+            "allergy"
+          ],
+          "preview": "previews/048.webp"
+        },
+        {
+          "number": 49,
+          "title": "心肌梗死与脑卒中",
+          "words": [
+            "heart attack",
+            "stroke"
+          ],
+          "preview": "previews/049.webp"
+        },
+        {
+          "number": 50,
+          "title": "cancer",
+          "words": [
+            "cancer"
+          ],
+          "preview": "previews/050.webp"
+        },
+        {
+          "number": 51,
+          "title": "arthritis",
+          "words": [
+            "arthritis"
+          ],
+          "preview": "previews/051.webp"
+        },
+        {
+          "number": 52,
+          "title": "小丘疹、肿块与肿胀",
+          "words": [
+            "pimple",
+            "lump",
+            "swell"
+          ],
+          "preview": "previews/052.webp"
+        },
+        {
+          "number": 53,
+          "title": "喉咙与峡谷的语境",
+          "words": [
+            "throat",
+            "gorge"
+          ],
+          "preview": "previews/053.webp"
+        },
+        {
+          "number": 54,
+          "title": "交流中的举止与态度",
+          "words": [
+            "manner",
+            "attitude",
+            "polite",
+            "friendly"
+          ],
+          "preview": "previews/054.webp"
+        },
+        {
+          "number": 55,
+          "title": "过量安排与不利影响",
+          "words": [
+            "excessive",
+            "overwork",
+            "detriment",
+            "adverse"
+          ],
+          "preview": "previews/055.webp"
+        },
+        {
+          "number": 56,
+          "title": "坏了的机器与无效的票",
+          "words": [
+            "broken",
+            "invalid"
+          ],
+          "preview": "previews/056.webp"
+        },
+        {
+          "number": 57,
+          "title": "patient",
+          "words": [
+            "patient"
+          ],
+          "preview": "previews/057.webp"
+        },
+        {
+          "number": 58,
+          "title": "dysfunction",
+          "words": [
+            "dysfunction"
+          ],
+          "preview": "previews/058.webp"
+        },
+        {
+          "number": 59,
+          "title": "历史展览中的传染病名",
+          "words": [
+            "plague",
+            "flu"
+          ],
+          "preview": "previews/059.webp"
+        },
+        {
+          "number": 60,
+          "title": "头痛与哽咽的描述",
+          "words": [
+            "headache",
+            "choke"
+          ],
+          "preview": "previews/060.webp"
+        },
+        {
+          "number": 61,
+          "title": "受伤的动词与名词",
+          "words": [
+            "injure",
+            "injury",
+            "hurt"
+          ],
+          "preview": "previews/061.webp"
+        },
+        {
+          "number": 62,
+          "title": "伤口、淤伤与疤痕",
+          "words": [
+            "wound",
+            "bleed",
+            "bruise",
+            "scar"
+          ],
+          "preview": "previews/062.webp"
+        },
+        {
+          "number": 63,
+          "title": "痛苦经历与悲叹",
+          "words": [
+            "trauma",
+            "sorrow",
+            "lament",
+            "agony"
+          ],
+          "preview": "previews/063.webp"
+        },
+        {
+          "number": 64,
+          "title": "死亡、逝世与终有一死",
+          "words": [
+            "death",
+            "demise",
+            "mortal"
+          ],
+          "preview": "previews/064.webp"
+        },
+        {
+          "number": 65,
+          "title": "致命与注定失败的语气",
+          "words": [
+            "fatal",
+            "lethal",
+            "doom"
+          ],
+          "preview": "previews/065.webp"
+        },
+        {
+          "number": 66,
+          "title": "corpus",
+          "words": [
+            "corpus"
+          ],
+          "preview": "previews/066.webp"
+        },
+        {
+          "number": 67,
+          "title": "疲倦的不同说法",
+          "words": [
+            "tire",
+            "exhaust",
+            "fatigue",
+            "weary"
+          ],
+          "preview": "previews/067.webp"
+        },
+        {
+          "number": 68,
+          "title": "微弱、减弱与不舒服",
+          "words": [
+            "feeble",
+            "weaken",
+            "uncomfortable"
+          ],
+          "preview": "previews/068.webp"
+        },
+        {
+          "number": 69,
+          "title": "急性与慢性的时间含义",
+          "words": [
+            "acute",
+            "chronic"
+          ],
+          "preview": "previews/069.webp"
+        },
+        {
+          "number": 70,
+          "title": "从医院到社区诊所",
+          "words": [
+            "hospital",
+            "clinic",
+            "health care",
+            "medical"
+          ],
+          "preview": "previews/070.webp"
+        },
+        {
+          "number": 71,
+          "title": "医生、外科与手术",
+          "words": [
+            "physician",
+            "surgeon",
+            "operation"
+          ],
+          "preview": "previews/071.webp"
+        },
+        {
+          "number": 72,
+          "title": "治疗不等于治愈",
+          "words": [
+            "therapy",
+            "treatment",
+            "cure",
+            "heal"
+          ],
+          "preview": "previews/072.webp"
+        },
+        {
+          "number": 73,
+          "title": "卫生条件与清洁习惯",
+          "words": [
+            "hygiene",
+            "sanitary",
+            "precaution"
+          ],
+          "preview": "previews/073.webp"
+        },
+        {
+          "number": 74,
+          "title": "检查、处方与药房",
+          "words": [
+            "check",
+            "prescription",
+            "pharmacy",
+            "medicine"
+          ],
+          "preview": "previews/074.webp"
+        },
+        {
+          "number": 75,
+          "title": "检查、注射与接种",
+          "words": [
+            "X-ray",
+            "injection",
+            "vaccinate"
+          ],
+          "preview": "previews/075.webp"
+        },
+        {
+          "number": 76,
+          "title": "隔离与分开：语境有别",
+          "words": [
+            "quarantine",
+            "isolate",
+            "segregate"
+          ],
+          "preview": "previews/076.webp"
+        },
+        {
+          "number": 77,
+          "title": "移植与治疗性目的",
+          "words": [
+            "transplant",
+            "curative"
+          ],
+          "preview": "previews/077.webp"
+        },
+        {
+          "number": 78,
+          "title": "药物、药片与剂量",
+          "words": [
+            "drug",
+            "pill",
+            "dose",
+            "remedy"
+          ],
+          "preview": "previews/078.webp"
+        },
+        {
+          "number": 79,
+          "title": "抗生素与具体药物名称",
+          "words": [
+            "antibiotic",
+            "penicillin",
+            "morphine"
+          ],
+          "preview": "previews/079.webp"
+        },
+        {
+          "number": 80,
+          "title": "acupuncture",
+          "words": [
+            "acupuncture"
+          ],
+          "preview": "previews/080.webp"
+        },
+        {
+          "number": 81,
+          "title": "恢复、重新开始与精神一振",
+          "words": [
+            "recovery",
+            "resume",
+            "refresh",
+            "fitness"
+          ],
+          "preview": "previews/081.webp"
+        },
+        {
+          "number": 82,
+          "title": "宽慰、缓解与放松",
+          "words": [
+            "relief",
+            "relieve",
+            "alleviate",
+            "ease",
+            "relax"
+          ],
+          "preview": "previews/082.webp"
+        },
+        {
+          "number": 83,
+          "title": "平常、常见与日常",
+          "words": [
+            "normal",
+            "common",
+            "usual",
+            "mundane"
+          ],
+          "preview": "previews/083.webp"
+        },
+        {
+          "number": 84,
+          "title": "面对未来的两种预期",
+          "words": [
+            "optimistic",
+            "pessimistic",
+            "positive",
+            "negative"
+          ],
+          "preview": "previews/084.webp"
+        },
+        {
+          "number": 85,
+          "title": "参与意愿与投入程度",
+          "words": [
+            "passive",
+            "enthusiastic",
+            "indifferent",
+            "apathetic"
+          ],
+          "preview": "previews/085.webp"
+        },
+        {
+          "number": 86,
+          "title": "评估成果是否令人满意",
+          "words": [
+            "satisfactory",
+            "unsatisfactory",
+            "desirable",
+            "negligible"
+          ],
+          "preview": "previews/086.webp"
+        },
+        {
+          "number": 87,
+          "title": "快乐的几种表达",
+          "words": [
+            "happiness",
+            "joy",
+            "delight",
+            "pleasure"
+          ],
+          "preview": "previews/087.webp"
+        },
+        {
+          "number": 88,
+          "title": "幽默、笑话与笑声",
+          "words": [
+            "merry",
+            "fun",
+            "joke",
+            "laughter",
+            "humorous"
+          ],
+          "preview": "previews/088.webp"
+        },
+        {
+          "number": 89,
+          "title": "使人高兴、鼓舞与欢喜",
+          "words": [
+            "please",
+            "cheer",
+            "rejoice"
+          ],
+          "preview": "previews/089.webp"
+        },
+        {
+          "number": 90,
+          "title": "令人兴奋的体验",
+          "words": [
+            "exciting",
+            "thrill",
+            "exhilarate"
+          ],
+          "preview": "previews/090.webp"
+        },
+        {
+          "number": 91,
+          "title": "渴望参与与准备就绪",
+          "words": [
+            "keen",
+            "zeal",
+            "eager",
+            "ready"
+          ],
+          "preview": "previews/091.webp"
+        },
+        {
+          "number": 92,
+          "title": "喜爱、亲切与帮忙",
+          "words": [
+            "lovely",
+            "fond",
+            "favour"
+          ],
+          "preview": "previews/092.webp"
+        },
+        {
+          "number": 93,
+          "title": "意外、吃惊与惊叹",
+          "words": [
+            "surprising",
+            "startle",
+            "amazing",
+            "astound"
+          ],
+          "preview": "previews/093.webp"
+        },
+        {
+          "number": 94,
+          "title": "忙乱、艰苦与费力",
+          "words": [
+            "hectic",
+            "arduous",
+            "strenuous"
+          ],
+          "preview": "previews/094.webp"
+        },
+        {
+          "number": 95,
+          "title": "好客、慷慨与温和",
+          "words": [
+            "hospitable",
+            "generous",
+            "liberal",
+            "gentle"
+          ],
+          "preview": "previews/095.webp"
+        },
+        {
+          "number": 96,
+          "title": "谦逊与自豪可以并存",
+          "words": [
+            "humble",
+            "modest",
+            "proud"
+          ],
+          "preview": "previews/096.webp"
+        },
+        {
+          "number": 97,
+          "title": "坦率、直接与认真",
+          "words": [
+            "frank",
+            "direct",
+            "earnest"
+          ],
+          "preview": "previews/097.webp"
+        },
+        {
+          "number": 98,
+          "title": "神秘事物激起好奇",
+          "words": [
+            "mysterious",
+            "curious",
+            "weird"
+          ],
+          "preview": "previews/098.webp"
+        },
+        {
+          "number": 99,
+          "title": "勇敢与旧式性别印象",
+          "words": [
+            "daring",
+            "manly",
+            "stereotype"
+          ],
+          "preview": "previews/099.webp"
+        },
+        {
+          "number": 100,
+          "title": "认真评估与理性选择",
+          "words": [
+            "rational",
+            "seriously",
+            "careful"
+          ],
+          "preview": "previews/100.webp"
+        },
+        {
+          "number": 101,
+          "title": "严格、严厉与严谨",
+          "words": [
+            "stern",
+            "strict",
+            "rigorous",
+            "severe"
+          ],
+          "preview": "previews/101.webp"
+        },
+        {
+          "number": 102,
+          "title": "浪漫时刻与私人空间",
+          "words": [
+            "romantic",
+            "freedom",
+            "private"
+          ],
+          "preview": "previews/102.webp"
+        },
+        {
+          "number": 103,
+          "title": "关心、体贴与同情",
+          "words": [
+            "concern",
+            "considerate",
+            "thoughtful",
+            "sympathetic"
+          ],
+          "preview": "previews/103.webp"
+        },
+        {
+          "number": 104,
+          "title": "主动进取与信心",
+          "words": [
+            "confidence",
+            "enterprising",
+            "promising"
+          ],
+          "preview": "previews/104.webp"
+        },
+        {
+          "number": 105,
+          "title": "道歉的行为与名词",
+          "words": [
+            "apologise",
+            "apology",
+            "mercy"
+          ],
+          "preview": "previews/105.webp"
+        },
+        {
+          "number": 106,
+          "title": "钦佩与感激",
+          "words": [
+            "admire",
+            "grateful",
+            "gratitude",
+            "remarkable"
+          ],
+          "preview": "previews/106.webp"
+        },
+        {
+          "number": 107,
+          "title": "如画景色与可靠建议",
+          "words": [
+            "picturesque",
+            "awesome",
+            "sound"
+          ],
+          "preview": "previews/107.webp"
+        },
+        {
+          "number": 108,
+          "title": "结实、强健与精巧脆弱",
+          "words": [
+            "tough",
+            "robust",
+            "sturdy",
+            "delicate"
+          ],
+          "preview": "previews/108.webp"
+        },
+        {
+          "number": 109,
+          "title": "坚定支持与温和表达",
+          "words": [
+            "steadfast",
+            "tender",
+            "temperate"
+          ],
+          "preview": "previews/109.webp"
+        },
+        {
+          "number": 110,
+          "title": "缺乏经验、幼稚与不知道",
+          "words": [
+            "naive",
+            "childish",
+            "ignorant"
+          ],
+          "preview": "previews/110.webp"
+        },
+        {
+          "number": 111,
+          "title": "liable",
+          "words": [
+            "liable"
+          ],
+          "preview": "previews/111.webp"
+        },
+        {
+          "number": 112,
+          "title": "愉快、活泼与显著特征",
+          "words": [
+            "agreeable",
+            "lively",
+            "prominent"
+          ],
+          "preview": "previews/112.webp"
+        },
+        {
+          "number": 113,
+          "title": "相互理解与似曾相识",
+          "words": [
+            "mutual",
+            "resemble",
+            "similar",
+            "familiar"
+          ],
+          "preview": "previews/113.webp"
+        },
+        {
+          "number": 114,
+          "title": "肉眼与光秃的树枝",
+          "words": [
+            "naked",
+            "bare"
+          ],
+          "preview": "previews/114.webp"
+        },
+        {
+          "number": 115,
+          "title": "直觉、自发与含蓄表达",
+          "words": [
+            "intuition",
+            "spontaneous",
+            "implicit"
+          ],
+          "preview": "previews/115.webp"
+        },
+        {
+          "number": 116,
+          "title": "错觉、想象与幻想",
+          "words": [
+            "illusion",
+            "imaginary",
+            "fancy"
+          ],
+          "preview": "previews/116.webp"
+        },
+        {
+          "number": 117,
+          "title": "故事里的命运与运气",
+          "words": [
+            "fate",
+            "fortune"
+          ],
+          "preview": "previews/117.webp"
+        },
+        {
+          "number": 118,
+          "title": "失去后的悲伤与哀悼",
+          "words": [
+            "grief",
+            "grieve",
+            "mourn",
+            "sadness"
+          ],
+          "preview": "previews/118.webp"
+        },
+        {
+          "number": 119,
+          "title": "低落、难受与窘境",
+          "words": [
+            "miserable",
+            "wretched",
+            "distress",
+            "gloomy"
+          ],
+          "preview": "previews/119.webp"
+        },
+        {
+          "number": 120,
+          "title": "失望、气馁与受挫",
+          "words": [
+            "disappoint",
+            "discourage",
+            "frustrating",
+            "bother"
+          ],
+          "preview": "previews/120.webp"
+        },
+        {
+          "number": 121,
+          "title": "愤怒的程度与表情",
+          "words": [
+            "anger",
+            "furious",
+            "rage",
+            "frown"
+          ],
+          "preview": "previews/121.webp"
+        },
+        {
+          "number": 122,
+          "title": "恼人的小麻烦",
+          "words": [
+            "irritate",
+            "vex",
+            "nuisance",
+            "troublesome"
+          ],
+          "preview": "previews/122.webp"
+        },
+        {
+          "number": 123,
+          "title": "厌恶、憎恨与敌意",
+          "words": [
+            "hate",
+            "hatred",
+            "disgust",
+            "hostile"
+          ],
+          "preview": "previews/123.webp"
+        },
+        {
+          "number": 124,
+          "title": "无聊与不愉快的体验",
+          "words": [
+            "bore",
+            "awful",
+            "unpleasant"
+          ],
+          "preview": "previews/124.webp"
+        },
+        {
+          "number": 125,
+          "title": "侮辱、不友善与愤慨",
+          "words": [
+            "insult",
+            "unkind",
+            "indignant"
+          ],
+          "preview": "previews/125.webp"
+        },
+        {
+          "number": 126,
+          "title": "radical",
+          "words": [
+            "radical"
+          ],
+          "preview": "previews/126.webp"
+        },
+        {
+          "number": 127,
+          "title": "剧本里的恶意与粗俗",
+          "words": [
+            "wicked",
+            "vicious",
+            "vulgar",
+            "mean",
+            "nasty"
+          ],
+          "preview": "previews/127.webp"
+        },
+        {
+          "number": 128,
+          "title": "自我与自私、贪心的区别",
+          "words": [
+            "ego",
+            "selfish",
+            "greedy"
+          ],
+          "preview": "previews/128.webp"
+        },
+        {
+          "number": 129,
+          "title": "草率、粗心与动作笨拙",
+          "words": [
+            "rash",
+            "careless",
+            "awkward",
+            "clumsy"
+          ],
+          "preview": "previews/129.webp"
+        },
+        {
+          "number": 130,
+          "title": "变化无常与不稳定",
+          "words": [
+            "volatile",
+            "unstable"
+          ],
+          "preview": "previews/130.webp"
+        },
+        {
+          "number": 131,
+          "title": "不安、焦虑与胆怯",
+          "words": [
+            "anxiety",
+            "restless",
+            "uneasy",
+            "fear",
+            "timid"
+          ],
+          "preview": "previews/131.webp"
+        },
+        {
+          "number": 132,
+          "title": "持续打扰与过分惹眼",
+          "words": [
+            "harass",
+            "obtrusive"
+          ],
+          "preview": "previews/132.webp"
+        },
+        {
+          "number": 133,
+          "title": "闹腾、荒唐与淘气",
+          "words": [
+            "fuss",
+            "ridiculous",
+            "stupid",
+            "naughty"
+          ],
+          "preview": "previews/133.webp"
+        },
+        {
+          "number": 134,
+          "title": "羡慕与嫉妒的重叠",
+          "words": [
+            "envy",
+            "jealous"
+          ],
+          "preview": "previews/134.webp"
+        },
+        {
+          "number": 135,
+          "title": "怀疑与审慎求证",
+          "words": [
+            "doubt",
+            "suspicion",
+            "sceptical"
+          ],
+          "preview": "previews/135.webp"
+        },
+        {
+          "number": 136,
+          "title": "不合适、不愿意与犹豫",
+          "words": [
+            "unsuitable",
+            "unwilling",
+            "reluctant",
+            "hesitate"
+          ],
+          "preview": "previews/136.webp"
+        },
+        {
+          "number": 137,
+          "title": "弄混与未察觉",
+          "words": [
+            "confuse",
+            "oblivious"
+          ],
+          "preview": "previews/137.webp"
+        },
+        {
+          "number": 138,
+          "title": "内疚、羞愧、遗憾与尴尬",
+          "words": [
+            "guilty",
+            "ashamed",
+            "regret",
+            "repent",
+            "embarrass"
+          ],
+          "preview": "previews/138.webp"
+        },
+        {
+          "number": 139,
+          "title": "叹息与流泪",
+          "words": [
+            "sigh",
+            "weep"
+          ],
+          "preview": "previews/139.webp"
+        },
+        {
+          "number": 140,
+          "title": "宽容与忍受的对象",
+          "words": [
+            "tolerance",
+            "endure"
+          ],
+          "preview": "previews/140.webp"
+        },
+        {
+          "number": 141,
+          "title": "狡猾与巧妙的语气",
+          "words": [
+            "sly",
+            "cunning"
+          ],
+          "preview": "previews/141.webp"
+        },
+        {
+          "number": 142,
+          "title": "arbitrary",
+          "words": [
+            "arbitrary"
+          ],
+          "preview": "previews/142.webp"
+        },
+        {
+          "number": 143,
+          "title": "懒散与迟缓并非同一回事",
+          "words": [
+            "slothful",
+            "sluggish"
+          ],
+          "preview": "previews/143.webp"
+        },
+        {
+          "number": 144,
+          "title": "僵硬规则与固执态度",
+          "words": [
+            "rigid",
+            "stubborn"
+          ],
+          "preview": "previews/144.webp"
+        }
+      ]
     }
   ],
-  "total_cards": 1073,
-  "chapter_coverage_items": 3206,
-  "counting_note": "3,206 为各章词头覆盖项相加，跨章不去重。第 1–20 章均已完成。"
+  "total_cards": 1217,
+  "chapter_coverage_items": 3622,
+  "counting_note": "3,622 为各章词头覆盖项相加，跨章不去重。第 1–21 章均已完成。"
 }
