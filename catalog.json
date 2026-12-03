@@ -1,8 +1,8 @@
 {
   "title": "IELTS 插画词汇手记",
   "updated": "2026-12-03",
-  "repository": "https://github.com/Eva-Lau/ielts-illustrated-vocabulary-cards",
-  "release_tag": "v2026.12.03-ch19",
+  "repository": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards",
+  "release_tag": "v2026.12.03-ch20",
   "chapters": [
     {
       "chapter": 1,
@@ -10089,9 +10089,1024 @@
           "preview": "previews/58.webp"
         }
       ]
+    },
+    {
+      "chapter": 20,
+      "title": "行为动作",
+      "status": "chapter_complete",
+      "cards": 105,
+      "headwords": 268,
+      "path": "chapters/ch20-行为动作",
+      "pdf": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.03-ch20/ch20-learning-cards.pdf",
+      "download": "https://github.com/almostcorn/ielts-illustrated-vocabulary-cards/releases/download/v2026.12.03-ch20/ch20-study-pack.zip",
+      "index": [
+        {
+          "number": 1,
+          "title": "善意落在行动里",
+          "words": [
+            "act",
+            "behave",
+            "deed"
+          ],
+          "preview": "previews/001.webp"
+        },
+        {
+          "number": 2,
+          "title": "accustom",
+          "words": [
+            "accustom"
+          ],
+          "preview": "previews/002.webp"
+        },
+        {
+          "number": 3,
+          "title": "同一次替换，两种表达",
+          "words": [
+            "replace",
+            "substitute"
+          ],
+          "preview": "previews/003.webp"
+        },
+        {
+          "number": 4,
+          "title": "听见消息后的回应",
+          "words": [
+            "react",
+            "respond",
+            "reply"
+          ],
+          "preview": "previews/004.webp"
+        },
+        {
+          "number": 5,
+          "title": "reflect",
+          "words": [
+            "reflect"
+          ],
+          "preview": "previews/005.webp"
+        },
+        {
+          "number": 6,
+          "title": "承载重量，给予支持",
+          "words": [
+            "bear",
+            "support"
+          ],
+          "preview": "previews/006.webp"
+        },
+        {
+          "number": 7,
+          "title": "adopt",
+          "words": [
+            "adopt"
+          ],
+          "preview": "previews/007.webp"
+        },
+        {
+          "number": 8,
+          "title": "照料一座花园",
+          "words": [
+            "nourish",
+            "mow",
+            "replenish"
+          ],
+          "preview": "previews/008.webp"
+        },
+        {
+          "number": 9,
+          "title": "吸入与呼出",
+          "words": [
+            "intake",
+            "exhale"
+          ],
+          "preview": "previews/009.webp"
+        },
+        {
+          "number": 10,
+          "title": "revive",
+          "words": [
+            "revive"
+          ],
+          "preview": "previews/010.webp"
+        },
+        {
+          "number": 11,
+          "title": "获救、生还与恢复",
+          "words": [
+            "rescue",
+            "survive",
+            "recover"
+          ],
+          "preview": "previews/011.webp"
+        },
+        {
+          "number": 12,
+          "title": "长时间看，也有不同神情",
+          "words": [
+            "glare",
+            "gaze",
+            "stare"
+          ],
+          "preview": "previews/012.webp"
+        },
+        {
+          "number": 13,
+          "title": "短暂一瞥与仔细探看",
+          "words": [
+            "glance",
+            "glimpse",
+            "peep",
+            "peer"
+          ],
+          "preview": "previews/013.webp"
+        },
+        {
+          "number": 14,
+          "title": "contemplate",
+          "words": [
+            "contemplate"
+          ],
+          "preview": "previews/014.webp"
+        },
+        {
+          "number": 15,
+          "title": "承诺可以怎样表达",
+          "words": [
+            "vow",
+            "oath",
+            "pledge",
+            "promise",
+            "swear"
+          ],
+          "preview": "previews/015.webp"
+        },
+        {
+          "number": 16,
+          "title": "演出现场的声音",
+          "words": [
+            "whistle",
+            "clap",
+            "applaud"
+          ],
+          "preview": "previews/016.webp"
+        },
+        {
+          "number": 17,
+          "title": "让团队知道发生了什么",
+          "words": [
+            "notify",
+            "contact",
+            "explain",
+            "mention"
+          ],
+          "preview": "previews/017.webp"
+        },
+        {
+          "number": 18,
+          "title": "陈述、理由与争执",
+          "words": [
+            "assert",
+            "argument",
+            "dispute",
+            "quarrel"
+          ],
+          "preview": "previews/018.webp"
+        },
+        {
+          "number": 19,
+          "title": "赶快、加速与催促",
+          "words": [
+            "hurry",
+            "hasten",
+            "urge"
+          ],
+          "preview": "previews/019.webp"
+        },
+        {
+          "number": 20,
+          "title": "戏剧里的三种说话行为",
+          "words": [
+            "scold",
+            "curse",
+            "preach"
+          ],
+          "preview": "previews/020.webp"
+        },
+        {
+          "number": 21,
+          "title": "夸耀、奉承与取笑",
+          "words": [
+            "boast",
+            "flatter",
+            "tease",
+            "mock"
+          ],
+          "preview": "previews/021.webp"
+        },
+        {
+          "number": 22,
+          "title": "人与人之间的小动作",
+          "words": [
+            "touch",
+            "hug",
+            "tap",
+            "kneel"
+          ],
+          "preview": "previews/022.webp"
+        },
+        {
+          "number": 23,
+          "title": "接住、抓住与迅速夺取",
+          "words": [
+            "catch",
+            "grab",
+            "snatch"
+          ],
+          "preview": "previews/023.webp"
+        },
+        {
+          "number": 24,
+          "title": "握紧与理解",
+          "words": [
+            "grasp",
+            "grip"
+          ],
+          "preview": "previews/024.webp"
+        },
+        {
+          "number": 25,
+          "title": "沿路前进与改变方向",
+          "words": [
+            "overtake",
+            "follow",
+            "deviate",
+            "reverse"
+          ],
+          "preview": "previews/025.webp"
+        },
+        {
+          "number": 26,
+          "title": "把杂乱变成整洁",
+          "words": [
+            "mess",
+            "scatter",
+            "clear",
+            "dispose"
+          ],
+          "preview": "previews/026.webp"
+        },
+        {
+          "number": 27,
+          "title": "包好礼物，再解开",
+          "words": [
+            "fold",
+            "wrap",
+            "fasten",
+            "undo"
+          ],
+          "preview": "previews/027.webp"
+        },
+        {
+          "number": 28,
+          "title": "模型修理中的手部动作",
+          "words": [
+            "twist",
+            "loosen",
+            "insert",
+            "detach"
+          ],
+          "preview": "previews/028.webp"
+        },
+        {
+          "number": 29,
+          "title": "发痒与抓挠",
+          "words": [
+            "itch",
+            "scratch"
+          ],
+          "preview": "previews/029.webp"
+        },
+        {
+          "number": 30,
+          "title": "清洁旧物的四个动作",
+          "words": [
+            "wipe",
+            "scrape",
+            "polish",
+            "peel"
+          ],
+          "preview": "previews/030.webp"
+        },
+        {
+          "number": 31,
+          "title": "分开与砸碎",
+          "words": [
+            "split",
+            "smash"
+          ],
+          "preview": "previews/031.webp"
+        },
+        {
+          "number": 32,
+          "title": "摇摆、摇动与振动",
+          "words": [
+            "sway",
+            "shake",
+            "vibrate"
+          ],
+          "preview": "previews/032.webp"
+        },
+        {
+          "number": 33,
+          "title": "舞步与旋转",
+          "words": [
+            "whirl",
+            "rotate",
+            "shuffle"
+          ],
+          "preview": "previews/033.webp"
+        },
+        {
+          "number": 34,
+          "title": "reel",
+          "words": [
+            "reel"
+          ],
+          "preview": "previews/034.webp"
+        },
+        {
+          "number": 35,
+          "title": "从碰撞到组合",
+          "words": [
+            "collide",
+            "connect",
+            "combine",
+            "bond",
+            "integrate"
+          ],
+          "preview": "previews/035.webp"
+        },
+        {
+          "number": 36,
+          "title": "穿透与刺穿",
+          "words": [
+            "penetrate",
+            "pierce"
+          ],
+          "preview": "previews/036.webp"
+        },
+        {
+          "number": 37,
+          "title": "倾斜、斜坡与侧身",
+          "words": [
+            "tilt",
+            "incline",
+            "lean",
+            "sideways"
+          ],
+          "preview": "previews/037.webp"
+        },
+        {
+          "number": 38,
+          "title": "让小船移动",
+          "words": [
+            "tow",
+            "trail",
+            "steer",
+            "propel"
+          ],
+          "preview": "previews/038.webp"
+        },
+        {
+          "number": 39,
+          "title": "摆放、范围与分类",
+          "words": [
+            "arrange",
+            "range",
+            "sort",
+            "assort"
+          ],
+          "preview": "previews/039.webp"
+        },
+        {
+          "number": 40,
+          "title": "操控材料，施加力量",
+          "words": [
+            "manipulate",
+            "exert"
+          ],
+          "preview": "previews/040.webp"
+        },
+        {
+          "number": 41,
+          "title": "仪式、祝福与敬拜",
+          "words": [
+            "baptise",
+            "bless",
+            "worship"
+          ],
+          "preview": "previews/041.webp"
+        },
+        {
+          "number": 42,
+          "title": "下注与冒险的比喻",
+          "words": [
+            "bet",
+            "stake",
+            "gamble"
+          ],
+          "preview": "previews/042.webp"
+        },
+        {
+          "number": 43,
+          "title": "吸引、着迷与诱惑",
+          "words": [
+            "attract",
+            "mesmerise",
+            "allure",
+            "tempt"
+          ],
+          "preview": "previews/043.webp"
+        },
+        {
+          "number": 44,
+          "title": "挂在心上的事与难忘的糟糕经历",
+          "words": [
+            "obsess",
+            "nightmare"
+          ],
+          "preview": "previews/044.webp"
+        },
+        {
+          "number": 45,
+          "title": "惊叹与困惑",
+          "words": [
+            "amaze",
+            "astonish",
+            "marvel",
+            "bewilder"
+          ],
+          "preview": "previews/045.webp"
+        },
+        {
+          "number": 46,
+          "title": "把人纳入，让人参与",
+          "words": [
+            "involve",
+            "participate"
+          ],
+          "preview": "previews/046.webp"
+        },
+        {
+          "number": 47,
+          "title": "令人烦恼与令人受伤",
+          "words": [
+            "annoy",
+            "upset",
+            "indignity",
+            "contempt"
+          ],
+          "preview": "previews/047.webp"
+        },
+        {
+          "number": 48,
+          "title": "irony",
+          "words": [
+            "irony"
+          ],
+          "preview": "previews/048.webp"
+        },
+        {
+          "number": 49,
+          "title": "疏于照料、无视与不知道",
+          "words": [
+            "neglect",
+            "disregard",
+            "ignorance"
+          ],
+          "preview": "previews/049.webp"
+        },
+        {
+          "number": 50,
+          "title": "bias",
+          "words": [
+            "bias"
+          ],
+          "preview": "previews/050.webp"
+        },
+        {
+          "number": 51,
+          "title": "expel",
+          "words": [
+            "expel"
+          ],
+          "preview": "previews/051.webp"
+        },
+        {
+          "number": 52,
+          "title": "恐惧反应与撤离",
+          "words": [
+            "terrify",
+            "panic",
+            "flee",
+            "evacuate"
+          ],
+          "preview": "previews/052.webp"
+        },
+        {
+          "number": 53,
+          "title": "revenge",
+          "words": [
+            "revenge"
+          ],
+          "preview": "previews/053.webp"
+        },
+        {
+          "number": 54,
+          "title": "小说中的三种违法行为",
+          "words": [
+            "kidnap",
+            "hijack",
+            "smuggle"
+          ],
+          "preview": "previews/054.webp"
+        },
+        {
+          "number": 55,
+          "title": "作证与被定罪",
+          "words": [
+            "testify",
+            "convict"
+          ],
+          "preview": "previews/055.webp"
+        },
+        {
+          "number": 56,
+          "title": "strangle",
+          "words": [
+            "strangle"
+          ],
+          "preview": "previews/056.webp"
+        },
+        {
+          "number": 57,
+          "title": "严重伤亡与大规模损失",
+          "words": [
+            "massacre",
+            "decimation"
+          ],
+          "preview": "previews/057.webp"
+        },
+        {
+          "number": 58,
+          "title": "介入与阻碍",
+          "words": [
+            "intervene",
+            "impede"
+          ],
+          "preview": "previews/058.webp"
+        },
+        {
+          "number": 59,
+          "title": "bait",
+          "words": [
+            "bait"
+          ],
+          "preview": "previews/059.webp"
+        },
+        {
+          "number": 60,
+          "title": "引起反应与激怒",
+          "words": [
+            "induce",
+            "provoke"
+          ],
+          "preview": "previews/060.webp"
+        },
+        {
+          "number": 61,
+          "title": "分工、分发与寄送",
+          "words": [
+            "designate",
+            "assign",
+            "distribute",
+            "despatch"
+          ],
+          "preview": "previews/061.webp"
+        },
+        {
+          "number": 62,
+          "title": "改变外表与隐藏事物",
+          "words": [
+            "disguise",
+            "conceal"
+          ],
+          "preview": "previews/062.webp"
+        },
+        {
+          "number": 63,
+          "title": "拒绝与排除",
+          "words": [
+            "refuse",
+            "exclude"
+          ],
+          "preview": "previews/063.webp"
+        },
+        {
+          "number": 64,
+          "title": "保证、安慰与说服",
+          "words": [
+            "assure",
+            "reassure",
+            "convince"
+          ],
+          "preview": "previews/064.webp"
+        },
+        {
+          "number": 65,
+          "title": "承担任务与规定条件",
+          "words": [
+            "undertake",
+            "stipulate"
+          ],
+          "preview": "previews/065.webp"
+        },
+        {
+          "number": 66,
+          "title": "愿望、志向与思念",
+          "words": [
+            "wish",
+            "aspire",
+            "desire",
+            "yearn"
+          ],
+          "preview": "previews/066.webp"
+        },
+        {
+          "number": 67,
+          "title": "invoke",
+          "words": [
+            "invoke"
+          ],
+          "preview": "previews/067.webp"
+        },
+        {
+          "number": 68,
+          "title": "尝试、努力与履行",
+          "words": [
+            "attempt",
+            "strive",
+            "effort",
+            "fulfil"
+          ],
+          "preview": "previews/068.webp"
+        },
+        {
+          "number": 69,
+          "title": "loom",
+          "words": [
+            "loom"
+          ],
+          "preview": "previews/069.webp"
+        },
+        {
+          "number": 70,
+          "title": "启动、开始与开展",
+          "words": [
+            "launch",
+            "commence",
+            "conduct"
+          ],
+          "preview": "previews/070.webp"
+        },
+        {
+          "number": 71,
+          "title": "探索可能与利用资源",
+          "words": [
+            "explore",
+            "exploit"
+          ],
+          "preview": "previews/071.webp"
+        },
+        {
+          "number": 72,
+          "title": "解决问题与应对困难",
+          "words": [
+            "tackle",
+            "cope",
+            "resort"
+          ],
+          "preview": "previews/072.webp"
+        },
+        {
+          "number": 73,
+          "title": "编辑与取消",
+          "words": [
+            "omit",
+            "delete",
+            "erase",
+            "cancel"
+          ],
+          "preview": "previews/073.webp"
+        },
+        {
+          "number": 74,
+          "title": "修复旧物与纠正错误",
+          "words": [
+            "restore",
+            "rectify"
+          ],
+          "preview": "previews/074.webp"
+        },
+        {
+          "number": 75,
+          "title": "redeem",
+          "words": [
+            "redeem"
+          ],
+          "preview": "previews/075.webp"
+        },
+        {
+          "number": 76,
+          "title": "offset",
+          "words": [
+            "offset"
+          ],
+          "preview": "previews/076.webp"
+        },
+        {
+          "number": 77,
+          "title": "寻找、取得与找回",
+          "words": [
+            "seek",
+            "obtain",
+            "gain",
+            "retrieve"
+          ],
+          "preview": "previews/077.webp"
+        },
+        {
+          "number": 78,
+          "title": "提供物资、帮助与服务",
+          "words": [
+            "supply",
+            "offer",
+            "render"
+          ],
+          "preview": "previews/078.webp"
+        },
+        {
+          "number": 79,
+          "title": "扩大、放大与增补",
+          "words": [
+            "enlarge",
+            "magnify",
+            "augment"
+          ],
+          "preview": "previews/079.webp"
+        },
+        {
+          "number": 80,
+          "title": "放大声音与减弱声音",
+          "words": [
+            "amplify",
+            "muffle"
+          ],
+          "preview": "previews/080.webp"
+        },
+        {
+          "number": 81,
+          "title": "exaggerate",
+          "words": [
+            "exaggerate"
+          ],
+          "preview": "previews/081.webp"
+        },
+        {
+          "number": 82,
+          "title": "prolong",
+          "words": [
+            "prolong"
+          ],
+          "preview": "previews/082.webp"
+        },
+        {
+          "number": 83,
+          "title": "uphold",
+          "words": [
+            "uphold"
+          ],
+          "preview": "previews/083.webp"
+        },
+        {
+          "number": 84,
+          "title": "备份与更新",
+          "words": [
+            "backup",
+            "update"
+          ],
+          "preview": "previews/084.webp"
+        },
+        {
+          "number": 85,
+          "title": "raise",
+          "words": [
+            "raise"
+          ],
+          "preview": "previews/085.webp"
+        },
+        {
+          "number": 86,
+          "title": "液体怎样流出来",
+          "words": [
+            "leak",
+            "spill",
+            "seep",
+            "ooze"
+          ],
+          "preview": "previews/086.webp"
+        },
+        {
+          "number": 87,
+          "title": "沟渠、饱和与容纳",
+          "words": [
+            "trench",
+            "saturate",
+            "contain"
+          ],
+          "preview": "previews/087.webp"
+        },
+        {
+          "number": 88,
+          "title": "请求谅解与原谅",
+          "words": [
+            "excuse",
+            "forgive"
+          ],
+          "preview": "previews/088.webp"
+        },
+        {
+          "number": 89,
+          "title": "regard",
+          "words": [
+            "regard"
+          ],
+          "preview": "previews/089.webp"
+        },
+        {
+          "number": 90,
+          "title": "引起兴趣与触发变化",
+          "words": [
+            "cause",
+            "arouse",
+            "trigger"
+          ],
+          "preview": "previews/090.webp"
+        },
+        {
+          "number": 91,
+          "title": "为了谁，想实现什么",
+          "words": [
+            "sake",
+            "purpose",
+            "objective"
+          ],
+          "preview": "previews/091.webp"
+        },
+        {
+          "number": 92,
+          "title": "核实、明确与传授",
+          "words": [
+            "verify",
+            "specify",
+            "enlighten",
+            "impart"
+          ],
+          "preview": "previews/092.webp"
+        },
+        {
+          "number": 93,
+          "title": "认可、印象与难堪",
+          "words": [
+            "deserve",
+            "impress",
+            "mortify"
+          ],
+          "preview": "previews/093.webp"
+        },
+        {
+          "number": 94,
+          "title": "落下、沉下与骤降",
+          "words": [
+            "drop",
+            "sink",
+            "plummet"
+          ],
+          "preview": "previews/094.webp"
+        },
+        {
+          "number": 95,
+          "title": "overshadow",
+          "words": [
+            "overshadow"
+          ],
+          "preview": "previews/095.webp"
+        },
+        {
+          "number": 96,
+          "title": "从邀请到告别",
+          "words": [
+            "invite",
+            "welcome",
+            "greet",
+            "salute",
+            "farewell"
+          ],
+          "preview": "previews/096.webp"
+        },
+        {
+          "number": 97,
+          "title": "庆祝与祝贺",
+          "words": [
+            "celebrate",
+            "congratulate"
+          ],
+          "preview": "previews/097.webp"
+        },
+        {
+          "number": 98,
+          "title": "相符与一致",
+          "words": [
+            "correspond",
+            "accord"
+          ],
+          "preview": "previews/098.webp"
+        },
+        {
+          "number": 99,
+          "title": "attribute",
+          "words": [
+            "attribute"
+          ],
+          "preview": "previews/099.webp"
+        },
+        {
+          "number": 100,
+          "title": "回忆、提醒与回顾",
+          "words": [
+            "recall",
+            "recollect",
+            "remind",
+            "retrospect"
+          ],
+          "preview": "previews/100.webp"
+        },
+        {
+          "number": 101,
+          "title": "复述故事与重复内容",
+          "words": [
+            "retell",
+            "repeat"
+          ],
+          "preview": "previews/101.webp"
+        },
+        {
+          "number": 102,
+          "title": "surmount",
+          "words": [
+            "surmount"
+          ],
+          "preview": "previews/102.webp"
+        },
+        {
+          "number": 103,
+          "title": "pervade",
+          "words": [
+            "pervade"
+          ],
+          "preview": "previews/103.webp"
+        },
+        {
+          "number": 104,
+          "title": "识别差别与作出区分",
+          "words": [
+            "distinguish",
+            "differentiate"
+          ],
+          "preview": "previews/104.webp"
+        },
+        {
+          "number": 105,
+          "title": "bully",
+          "words": [
+            "bully"
+          ],
+          "preview": "previews/105.webp"
+        }
+      ]
     }
   ],
-  "total_cards": 968,
-  "chapter_coverage_items": 2938,
-  "counting_note": "2,938 为各章词头覆盖项相加，跨章不去重。第 1–19 章均已完成。"
+  "total_cards": 1073,
+  "chapter_coverage_items": 3206,
+  "counting_note": "3,206 为各章词头覆盖项相加，跨章不去重。第 1–20 章均已完成。"
 }
